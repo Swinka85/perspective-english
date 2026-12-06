@@ -525,12 +525,15 @@
 </style>
 <style>
 /* Three volume covers */
-.volume-books-covers{min-width:290px}
+.volume1-cover-wrap{justify-content:center}
+.volume-books-covers{width:245px;min-width:245px;margin:0 auto}
+.volume-books-covers .volume1-cover{width:125px;max-width:none}
 .volume-books-covers .volume-book-one{left:0;right:auto;top:24px;transform:rotate(-6deg);z-index:1}
-.volume-books-covers .volume-book-two{left:76px;right:auto;top:12px;transform:rotate(-1deg);z-index:2}
-.volume-books-covers .volume-book-three{left:152px;right:auto;top:0;transform:rotate(4deg);z-index:3}
+.volume-books-covers .volume-book-two{left:60px;right:auto;top:12px;transform:rotate(-1deg);z-index:2}
+.volume-books-covers .volume-book-three{left:120px;right:auto;top:0;transform:rotate(4deg);z-index:3}
 @media (max-width:760px){
-.volume-books-covers{width:270px;min-width:0}
+.volume1-cover-wrap{justify-content:flex-start}
+.volume-books-covers{width:270px;min-width:0;margin:0}
 .volume-books-covers .volume1-cover{width:112px}
 .volume-books-covers .volume-book-two{left:76px}
 .volume-books-covers .volume-book-three{left:152px}
