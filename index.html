@@ -710,26 +710,29 @@
     .book-covers {
       position: relative;
       width: 100%;
-      max-width: 500px;
-      height: 335px;
+      max-width: 640px;
+      height: 340px;
       margin-left: auto;
       isolation: isolate;
     }
 
     .book-covers img {
       position: absolute;
-      width: 31%;
+      width: 24%;
       height: auto;
       box-shadow: 0 16px 32px rgba(0,0,0,.19);
     }
 
-    /* Three paired levels, with both volumes visible for each level. */
-    .book-covers .book-a1 { left: 0%; top: 64px; transform: rotate(-9deg); z-index: 1; }
-    .book-covers .book-a2 { left: 11%; top: 36px; transform: rotate(-5deg); z-index: 2; }
-    .book-covers .book-b1 { left: 34%; top: 42px; transform: rotate(-4deg); z-index: 3; }
-    .book-covers .book-b2 { left: 44%; top: 15px; transform: rotate(3deg); z-index: 6; }
-    .book-covers .book-c1 { right: 10%; top: 40px; transform: rotate(5deg); z-index: 4; }
-    .book-covers .book-c2 { right: 0%; top: 66px; transform: rotate(9deg); z-index: 5; }
+    /* Three levels, each a fan of Volumes One, Two and Three (newest in front). */
+    .book-covers .book-a1 { left: 0%; top: 74px; transform: rotate(-10deg); z-index: 1; }
+    .book-covers .book-a2 { left: 8.5%; top: 54px; transform: rotate(-7deg);  z-index: 2; }
+    .book-covers .book-a3 { left: 17%; top: 36px; transform: rotate(-4deg);  z-index: 3; }
+    .book-covers .book-b1 { left: 30%; top: 30px; transform: rotate(-3deg);  z-index: 4; }
+    .book-covers .book-b2 { left: 38%; top: 16px; transform: rotate(0deg);   z-index: 5; }
+    .book-covers .book-b3 { left: 46%; top: 4px; transform: rotate(3deg);   z-index: 9; }
+    .book-covers .book-c1 { left: 59%; top: 36px; transform: rotate(4deg);   z-index: 6; }
+    .book-covers .book-c2 { left: 67.5%; top: 54px; transform: rotate(7deg);   z-index: 7; }
+    .book-covers .book-c3 { left: 76%; top: 74px; transform: rotate(10deg);  z-index: 8; }
 
     /* ========================================================
        PERSPECTIVE DIFFERENCE
@@ -990,16 +993,18 @@
 
       .book-covers {
         width: 100%;
-        max-width: 360px;
-        height: 245px;
+        max-width: 380px;
+        height: 250px;
         margin: 0 auto;
       }
 
-      .book-covers img { width: 31%; }
-      .book-covers .book-a1 { top: 50px; }
-      .book-covers .book-a2 { top: 29px; }
-      .book-covers .book-b1 { top: 32px; }
-      .book-covers .book-b2 { top: 10px; }
+      .book-covers img { width: 24%; }
+      .book-covers .book-a1, .book-covers .book-c3 { top: 50px; }
+      .book-covers .book-a2, .book-covers .book-c2 { top: 36px; }
+      .book-covers .book-a3, .book-covers .book-c1 { top: 23px; }
+      .book-covers .book-b1 { top: 21px; }
+      .book-covers .book-b2 { top: 11px; }
+      .book-covers .book-b3 { top: 3px; }
       .book-covers .book-c1 { top: 30px; }
       .book-covers .book-c2 { top: 51px; }
 
@@ -1438,7 +1443,7 @@
       </h2>
 
       <p>
-        Six ready-to-teach discussion book collections across A1–A2, B1–B2 and C1–C2. Each volume includes a Student Book, complete Teacher's Edition, lesson PDFs, presentations and article audio. Volume One now also includes a Semester Pack: a 15-week plan, plus midterm and final exams that grade in minutes.
+        Nine ready-to-teach discussion books: three volumes at A1–A2, B1–B2 and C1–C2. Each volume includes a Student Book, complete Teacher's Edition, lesson PDFs, presentations and article audio. Volume One now also includes a Semester Pack: a 15-week plan, plus midterm and final exams that grade in minutes.
       </p>
 
       <div style="display:flex;flex-wrap:wrap;gap:0 10px">
@@ -1456,13 +1461,16 @@
     </div>
 
 
-    <div class="book-covers" aria-label="Six Perspective Discussion Books: Volumes One and Two at Beginner, Intermediate and Advanced levels">
+    <div class="book-covers" aria-label="Nine Perspective Discussion Books: Volumes One, Two and Three at Beginner, Intermediate and Advanced levels">
       <img class="book-a1" src="images/volume1-a-preview-01.webp" alt="Volume One A1–A2 Beginner" loading="lazy">
       <img class="book-a2" src="images/volume2-a1-a2-preview-01.webp" alt="Volume Two A1–A2 Beginner" loading="lazy">
+      <img class="book-a3" src="images/volume3-a1-a2-preview-01.webp" alt="Volume Three A1–A2 Beginner" loading="lazy">
       <img class="book-b1" src="images/volume1-image.webp" alt="Volume One B1–B2 Intermediate" loading="lazy">
       <img class="book-b2" src="images/volume2-image.webp" alt="Volume Two B1–B2 Intermediate" loading="lazy">
+      <img class="book-b3" src="images/volume3-image.webp" alt="Volume Three B1–B2 Intermediate" loading="lazy">
       <img class="book-c1" src="images/volume1-c-preview-01.webp" alt="Volume One C1–C2 Advanced" loading="lazy">
       <img class="book-c2" src="images/volume2-c1-c2-preview-01.webp" alt="Volume Two C1–C2 Advanced" loading="lazy">
+      <img class="book-c3" src="images/volume3-c1-c2-preview-01.webp" alt="Volume Three C1–C2 Advanced" loading="lazy">
     </div>
 
 
