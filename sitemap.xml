@@ -361,6 +361,12 @@
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://perspectiveenglish.com/perspective-discussion-book-volume-three.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://perspectiveenglish.com/critical-thinking-activities-esl.html</loc>
     <lastmod>2026-07-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -1231,8 +1237,20 @@
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://perspectiveenglish.com/perspective-discussion-book-volume-three-a1-a2.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://perspectiveenglish.com/perspective-discussion-book-volume-two-c1-c2.html</loc>
     <lastmod>2026-10-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://perspectiveenglish.com/perspective-discussion-book-volume-three-c1-c2.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
