@@ -523,6 +523,25 @@
 <style>
 @media (max-width: 680px) { .pack-contents .pack-content-item:last-child { grid-column: 1 / -1; justify-content: center; } }
 </style>
+<style>
+/* Three volume covers */
+.volume-books-covers{min-width:290px}
+.volume-books-covers .volume-book-one{left:0;right:auto;top:24px;transform:rotate(-6deg);z-index:1}
+.volume-books-covers .volume-book-two{left:76px;right:auto;top:12px;transform:rotate(-1deg);z-index:2}
+.volume-books-covers .volume-book-three{left:152px;right:auto;top:0;transform:rotate(4deg);z-index:3}
+@media (max-width:760px){
+.volume-books-covers{width:270px;min-width:0}
+.volume-books-covers .volume1-cover{width:112px}
+.volume-books-covers .volume-book-two{left:76px}
+.volume-books-covers .volume-book-three{left:152px}
+}
+@media (max-width:380px){
+.volume-books-covers{width:240px}
+.volume-books-covers .volume1-cover{width:100px}
+.volume-books-covers .volume-book-two{left:68px}
+.volume-books-covers .volume-book-three{left:136px}
+}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -607,12 +626,12 @@
 <div class="volume1-promo-inner">
 <div class="volume1-promo-copy">
 <p class="volume1-kicker">PERSPECTIVE: THE DISCUSSION BOOK</p>
-<h2>Volumes One &amp; Two</h2>
-<p>Two ready-to-teach English discussion books for C1–C2 learners, built around complex ideas and thought-provoking real-world topics. Each volume includes a professionally designed Student Book with a vocabulary reference at the back, a complete Teacher's Edition, individual lesson PDFs, 20 PowerPoint presentations and article audio.</p>
+<h2>Volumes One, Two &amp; Three</h2>
+<p>Three ready-to-teach English discussion books for C1–C2 learners, built around complex ideas and thought-provoking real-world topics. Each volume includes a professionally designed Student Book with a vocabulary reference at the back, a complete Teacher's Edition, individual lesson PDFs, 20 PowerPoint presentations and article audio.</p>
 <div aria-label="Each volume includes" class="volume1-meta">
 <span>20 complete lessons</span>
 <span>CEFR C1–C2</span>
-<span>45–60 minutes each</span>
+<span>60–75 minutes each</span>
 <span>Student Book + vocabulary reference</span>
 <span>Teacher's Edition included</span>
 <span>Individual lesson PDFs</span>
@@ -624,6 +643,7 @@
 <div class="volume-books-covers">
 <img alt="Perspective The Discussion Book Volume One C1–C2 Advanced cover" class="volume1-cover volume-book-one" src="images/volume1-c-preview-01.webp"/>
 <img alt="Perspective The Discussion Book Volume Two C1–C2 Advanced cover" class="volume1-cover volume-book-two" src="images/volume2-c1-c2-preview-01.webp"/>
+<img alt="Perspective The Discussion Book Volume Three C1–C2 Advanced cover" class="volume1-cover volume-book-three" src="images/volume3-c1-c2-preview-01.webp"/>
 </div>
 </div>
 </div>

@@ -555,6 +555,25 @@
 <style>
 @media (max-width: 680px) { .pack-contents .pack-content-item:last-child { grid-column: 1 / -1; justify-content: center; } }
 </style>
+<style>
+/* Three volume covers */
+.volume-books-covers{min-width:290px}
+.volume-books-covers .volume-book-one{left:0;right:auto;top:24px;transform:rotate(-6deg);z-index:1}
+.volume-books-covers .volume-book-two{left:76px;right:auto;top:12px;transform:rotate(-1deg);z-index:2}
+.volume-books-covers .volume-book-three{left:152px;right:auto;top:0;transform:rotate(4deg);z-index:3}
+@media (max-width:760px){
+.volume-books-covers{width:270px;min-width:0}
+.volume-books-covers .volume1-cover{width:112px}
+.volume-books-covers .volume-book-two{left:76px}
+.volume-books-covers .volume-book-three{left:152px}
+}
+@media (max-width:380px){
+.volume-books-covers{width:240px}
+.volume-books-covers .volume1-cover{width:100px}
+.volume-books-covers .volume-book-two{left:68px}
+.volume-books-covers .volume-book-three{left:136px}
+}
+</style>
 </head>
 
 <body>
@@ -693,12 +712,12 @@
     </aside>
 
     <!-- DISCUSSION BOOKS PROMO -->
-    <aside class="volume1-promo" aria-label="Perspective Discussion Books Volumes One and Two">
+    <aside class="volume1-promo" aria-label="Perspective Discussion Books Volumes One, Two and Three">
       <div class="volume1-promo-inner">
         <div class="volume1-promo-copy">
           <p class="volume1-kicker">PERSPECTIVE: THE DISCUSSION BOOK</p>
-          <h2>Volumes One &amp; Two</h2>
-          <p>Two ready-to-teach English discussion books for B1–B2 learners, built around the topics people actually want to talk about. Each volume includes a professionally designed Student Book with a vocabulary reference at the back, a complete Teacher's Edition, individual lesson PDFs, 20 PowerPoint presentations and article audio.</p>
+          <h2>Volumes One, Two &amp; Three</h2>
+          <p>Three ready-to-teach English discussion books for B1–B2 learners, built around the topics people actually want to talk about. Each volume includes a professionally designed Student Book with a vocabulary reference at the back, a complete Teacher's Edition, individual lesson PDFs, 20 PowerPoint presentations and article audio.</p>
           <div class="volume1-meta" aria-label="Each discussion book volume includes">
             <span>20 complete lessons</span>
             <span>CEFR B1–B2</span>
@@ -716,6 +735,7 @@
         <div class="volume1-cover-wrap volume-books-covers">
           <img class="volume1-cover volume-book-one" src="images/volume1-image.webp" alt="Perspective The Discussion Book Volume One cover">
           <img class="volume1-cover volume-book-two" src="images/volume2-image.webp" alt="Perspective The Discussion Book Volume Two cover">
+<img alt="Perspective The Discussion Book Volume Three cover" class="volume1-cover volume-book-three" src="images/volume3-image.webp">
         </div>
       </div>
     </aside>

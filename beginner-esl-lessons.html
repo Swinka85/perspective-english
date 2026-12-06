@@ -518,6 +518,25 @@
 <style>
 @media (max-width: 680px) { .pack-contents .pack-content-item:last-child { grid-column: 1 / -1; justify-content: center; } }
 </style>
+<style>
+/* Three volume covers */
+.volume-books-covers{min-width:290px}
+.volume-books-covers .volume-book-one{left:0;right:auto;top:24px;transform:rotate(-6deg);z-index:1}
+.volume-books-covers .volume-book-two{left:76px;right:auto;top:12px;transform:rotate(-1deg);z-index:2}
+.volume-books-covers .volume-book-three{left:152px;right:auto;top:0;transform:rotate(4deg);z-index:3}
+@media (max-width:760px){
+.volume-books-covers{width:270px;min-width:0}
+.volume-books-covers .volume1-cover{width:112px}
+.volume-books-covers .volume-book-two{left:76px}
+.volume-books-covers .volume-book-three{left:152px}
+}
+@media (max-width:380px){
+.volume-books-covers{width:240px}
+.volume-books-covers .volume1-cover{width:100px}
+.volume-books-covers .volume-book-two{left:68px}
+.volume-books-covers .volume-book-three{left:136px}
+}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -604,8 +623,8 @@
 <div class="volume1-promo-inner">
 <div class="volume1-promo-copy">
 <p class="volume1-kicker">PERSPECTIVE: THE DISCUSSION BOOK</p>
-<h2>Volumes One &amp; Two</h2>
-<p>Two ready-to-teach English discussion books for A1–A2 learners, built around real-world topics that get students talking. Each volume includes a professionally designed Student Book with a vocabulary reference at the back, a complete Teacher's Edition, individual lesson PDFs, 20 PowerPoint presentations and article audio.</p>
+<h2>Volumes One, Two &amp; Three</h2>
+<p>Three ready-to-teach English discussion books for A1–A2 learners, built around real-world topics that get students talking. Each volume includes a professionally designed Student Book with a vocabulary reference at the back, a complete Teacher's Edition, individual lesson PDFs, 20 PowerPoint presentations and article audio.</p>
 <div aria-label="Each volume includes" class="volume1-meta">
 <span>20 complete lessons</span>
 <span>CEFR A1–A2</span>
@@ -621,6 +640,7 @@
 <div class="volume-books-covers">
 <img alt="Perspective The Discussion Book Volume One A1–A2 Beginner cover" class="volume1-cover volume-book-one" src="images/volume1-a-preview-01.webp"/>
 <img alt="Perspective The Discussion Book Volume Two A1–A2 Beginner cover" class="volume1-cover volume-book-two" src="images/volume2-a1-a2-preview-01.webp"/>
+<img alt="Perspective The Discussion Book Volume Three A1–A2 Beginner cover" class="volume1-cover volume-book-three" src="images/volume3-a1-a2-preview-01.webp"/>
 </div>
 </div>
 </div>
