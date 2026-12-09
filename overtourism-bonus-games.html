@@ -101,6 +101,9 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 
 
 
+.lv{display:flex;gap:6px;flex-wrap:wrap}.lv a{color:#fff;font-weight:800;font-size:12px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:5px 10px}.lv a.on{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.top{flex-wrap:wrap;gap:8px}
+@media(max-width:520px){.brand{display:none}}
 /* Postcards look */
 #sb .phone{background:#fff;border-radius:10px;padding:10px;transform:rotate(1.2deg);box-shadow:0 24px 60px rgba(0,0,0,.55)}
 #sb .pscreen{border-radius:4px;background:#fbf6e9 repeating-linear-gradient(180deg,transparent 0 38px,rgba(26,42,94,.08) 38px 40px);color:#1e3a8a}
@@ -235,7 +238,7 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 <body>
 <div class="bg"></div>
 <canvas id="conf"></canvas>
-<div class="top"><span class="brand">PERSPECTIVE</span><a href="overtourism-practice-room.html">← Practice Room</a></div>
+<div class="top"><span class="brand">PERSPECTIVE</span><nav class="lv"><a href="overtourism-bonus-games-a1-a2.html">A1–A2</a><a href="overtourism-bonus-games.html" class="on">B1–B2</a><a href="overtourism-bonus-games-c1-c2.html">C1–C2</a></nav><a href="overtourism-practice-room.html">← Practice Room</a></div>
 
 <section class="screen on" id="menu">
 <div class="hero"><img src="images/ot-menu.webp" alt="A canal city at sunrise as the first tourists arrive"><div class="txt">
