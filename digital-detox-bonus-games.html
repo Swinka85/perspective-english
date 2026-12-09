@@ -99,6 +99,55 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 @media(max-width:860px){.sbwrap{grid-template-columns:1fr;gap:14px}.scene{aspect-ratio:16/9}.pscreen{min-height:340px}}
 @media(max-width:640px){.games{grid-template-columns:1fr}.hero{min-height:360px}.hero .kick{font-size:11px;letter-spacing:2px}.hero .txt{padding:20px}}
 
+
+/* Notification Rush */
+.nrwrap{display:grid;grid-template-columns:minmax(0,420px) minmax(0,280px);gap:28px;justify-content:center;align-items:start}
+.nphone{background:#0b1229;border-radius:44px;padding:12px;box-shadow:0 28px 70px rgba(0,0,0,.65),inset 0 0 0 2px rgba(255,255,255,.1)}
+.nscreen{position:relative;height:min(740px,calc(100vh - 140px));min-height:600px;border-radius:34px;overflow:hidden;background:url(images/dd-bonus-5.webp) center/cover;display:flex;flex-direction:column;padding:12px 14px 16px}
+.nscreen::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,45,.35),rgba(10,18,45,.15) 35%,rgba(10,18,45,.85));pointer-events:none}
+.nscreen>*{position:relative}
+.nstatus{display:flex;justify-content:space-between;font-weight:800;font-size:14px;padding:2px 10px}
+.nbat{display:flex;align-items:center;gap:6px}
+.batt{width:28px;height:13px;border:2px solid #fff;border-radius:4px;padding:1px;position:relative}
+.batt::after{content:"";position:absolute;right:-5px;top:3px;width:3px;height:5px;background:#fff;border-radius:0 2px 2px 0}
+#nBat{display:block;height:100%;width:100%;background:#22c55e;border-radius:1px;transition:width .4s,background .4s}
+.nclock{font-size:72px;font-weight:300;text-align:center;line-height:1;margin-top:18px;letter-spacing:-2px;text-shadow:0 2px 20px rgba(0,0,0,.4)}
+.ndate{text-align:center;font-weight:700;font-size:15px;opacity:.9;margin-bottom:14px}
+.nstage{flex:1;position:relative}
+.notif{position:absolute;left:0;right:0;top:0;background:rgba(255,255,255,.93);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#0f172a;border-radius:20px;padding:12px 14px 14px;box-shadow:0 12px 30px rgba(0,0,0,.35);animation:nin .45s cubic-bezier(.2,1.3,.4,1)}
+@keyframes nin{from{transform:translateY(-120%) scale(.9);opacity:0}}
+.notif.out{animation:nout .45s forwards}.notif.outl{animation:noutl .5s forwards}
+@keyframes nout{to{transform:translateX(120%);opacity:0}}@keyframes noutl{to{transform:translateY(40px) scale(.9);opacity:0}}
+.notif.ok{box-shadow:0 0 0 4px #22c55e,0 12px 30px rgba(0,0,0,.35)}.notif.no{box-shadow:0 0 0 4px #ef4444,0 12px 30px rgba(0,0,0,.35);animation:shake .35s}
+.nhead{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.nav{width:38px;height:38px;border-radius:11px;flex:none;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center}
+.nav.round{border-radius:50%}
+.nhead b{font-size:15px;display:block}.nhead small{font-size:12px;color:#64748b}
+.nhead .now{margin-left:auto;font-size:12px;color:#64748b;align-self:flex-start}
+.nmsg{font-size:17px;line-height:1.4}
+.nmsg q{font-weight:700}.nmsg .gap{display:inline-block;min-width:70px;border-bottom:3px solid #94a3b8;text-align:center;font-weight:800;color:#0f766e}
+.nwhy{margin-top:8px;font-size:14px;color:#334155;background:#f1f5f9;border-radius:10px;padding:8px 10px}
+.nbar{height:5px;border-radius:5px;background:#e2e8f0;margin-top:10px;overflow:hidden}.nbar i{display:block;height:100%;background:#0ea5e9;width:100%}
+.nbar i.low{background:#ef4444}
+.nkeys{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nk{min-height:54px;border:0;border-radius:16px;background:rgba(255,255,255,.92);color:#0f172a;font-weight:800;font-size:17px;cursor:pointer;font-family:var(--body);box-shadow:0 4px 0 rgba(0,0,0,.25);transition:transform .08s}
+.nk:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.nk.right{background:#22c55e;color:#fff}.nk.wrong{background:#ef4444;color:#fff}
+.nk.t{background:#22c55e;color:#fff}.nk.f{background:#ef4444;color:#fff}
+.nover{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;padding:26px;background:rgba(10,18,45,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);text-align:center;z-index:5}
+.nover.on{display:flex;animation:in .35s ease}
+.nover h2{font-family:var(--display);font-size:40px;margin:6px 0}
+.nover p{margin:6px 0;opacity:.95}
+.nbig{font-size:64px;line-height:1}
+.nstats{display:flex;justify-content:center;gap:10px;margin:12px 0}
+.nstats span{background:rgba(255,255,255,.14);border-radius:12px;padding:8px 12px;font-weight:800}
+.nrev{text-align:left;max-height:200px;overflow:auto;background:rgba(255,255,255,.1);border-radius:12px;padding:8px 12px;font-size:14px;margin:8px 0}
+.nrev div{padding:5px 0;border-bottom:1px solid rgba(255,255,255,.12)}.nrev b{color:var(--gold)}
+.nside{background:rgba(255,255,255,.1);border-radius:20px;padding:18px 20px;backdrop-filter:blur(6px)}
+.nside h3{font-family:var(--display);font-size:24px;margin:0 0 8px}.nside ol{padding-left:20px;line-height:1.7;margin:0}
+.nbest{margin-top:14px;font-size:15px}
+@media(max-width:760px){.nrwrap{grid-template-columns:1fr}.nside{display:none}.nphone{border-radius:36px;padding:8px}.nscreen{border-radius:28px;height:calc(100svh - 120px);min-height:560px}.nclock{font-size:58px;margin-top:10px}}
+
 /* Detox Days */
 .feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);background:linear-gradient(135deg,#0f766e,#14532d)}
 .feat .ph{aspect-ratio:auto;min-height:240px;position:relative}
@@ -178,7 +227,7 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 <button class="gcard feat" data-go="dd"><span class="ph" style="background-image:url(images/dd-detox-desk-1.webp)"></span><span class="badge">🔍 SOLO OR CLASS · 10 MIN</span><span class="inner"><span class="new">NEW</span><h2>Detox Days</h2><p>Slide from Day 1 to Day 30. Tap what changed in three scenes and answer with the lesson’s words.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 
 <button class="gcard g1" data-go="sb"><span class="ph" style="background-image:url(images/dd-bonus-builder.webp)"></span><span class="badge">💬 SOLO · 5 MIN</span><span class="inner"><h2>Sentence Builder</h2><p>Rebuild 7 sentences from the lesson, one message at a time.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
-<button class="gcard g2" data-go="si"><span class="ph" style="background-image:url(images/dd-bonus-sayit.webp)"></span><span class="badge">👥 PAIRS · ONE PHONE</span><span class="inner"><h2>Say It Without Saying It</h2><p>Explain the lesson’s words. Your partner guesses. 60 seconds each.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+<button class="gcard g2" data-go="nr"><span class="ph" style="background-image:url(images/dd-bonus-2.webp)"></span><span class="badge">🔔 SOLO · 5 MIN</span><span class="inner"><h2>Notification Rush</h2><p>20 notifications. Answer each one before it times out, or your battery dies.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 </div>
 </section>
 
@@ -198,28 +247,17 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 <label class="toggle"><input type="checkbox" id="hard"> ⏱️ Challenge mode: 30 seconds a sentence <span id="tm"></span></label>
 </section>
 
-<section class="screen" id="si">
-<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill" id="turnpill">Player 1 explains</span></div>
-<div id="siSetup" class="center">
-<div class="siimg"><img src="images/dd-bonus-sayit.webp" alt="Two students laughing while one explains a word"></div>
-<div class="bigmsg">Grab a partner</div>
-<p class="lead" style="margin:0 auto">Player 1 holds the phone and explains the word <b>without saying it</b>. Player 2 guesses. Then swap!</p>
-<label class="toggle"><input type="checkbox" id="chal"> Add the C1–C2 expressions (harder)</label>
-<div class="actions"><button class="btn gold" id="siStart">Start ▶</button></div>
-</div>
-<div id="siPlay" hidden>
-<div class="players"><div class="pl p1" id="pl1">Player 1<b id="s1">0</b></div><div class="pl p2" id="pl2">Player 2<b id="s2">0</b></div></div>
-<div class="ringwrap"><svg width="110" height="110"><circle cx="55" cy="55" r="48" stroke="rgba(255,255,255,.15)" stroke-width="10" fill="none"/><circle id="ring" cx="55" cy="55" r="48" stroke="#ffd54a" stroke-width="10" fill="none" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="0"/></svg><div class="num" id="sec">60</div></div>
-<div class="flash"><div class="fc" id="fc">
-<div class="face front"><div class="dont">Explain it · don’t say it</div><div class="word" id="word"></div><div class="hint" id="hint"></div></div>
-<div class="face back2"><div class="word">✓ Nice!</div></div>
+<section class="screen" id="nr">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">⭐ <span id="nrScore">0</span></span><span class="pill">🔥 <span id="nrCombo">×1</span></span><span class="pill"><span id="nrProg">0</span>/20</span></div>
+<div class="nrwrap">
+<div class="nphone"><div class="nscreen" id="nscreen">
+<div class="nstatus"><span id="nTime">10:30</span><span class="nbat"><span id="nBatTxt">100%</span><span class="batt"><span id="nBat"></span></span></span></div>
+<div class="nclock" id="nClock">10:30</div><div class="ndate">Wednesday · Digital Detox</div>
+<div class="nstage" id="nStage"></div>
+<div class="nkeys" id="nKeys"></div>
+<div class="nover" id="nOver"></div>
 </div></div>
-<div class="actions"><button class="btn gold" id="got">✓ Got it</button><button class="btn glass" id="skip">Skip ↷</button><button class="btn glass" id="help">💡 Hint</button></div>
-</div>
-<div id="siSwap" class="center" hidden>
-<div class="bigmsg" id="swTitle"></div>
-<p class="lead" id="swText" style="margin:0 auto"></p>
-<div class="actions"><button class="btn gold" id="swGo"></button></div>
+<aside class="nside"><h3>How to play</h3><ol><li>A notification slides in.</li><li>Tap the right answer before its bar runs out.</li><li>Each miss drains <b>25%</b> of your battery.</li><li>Clear all 20 to finish your detox!</li></ol><div class="nbest">Best score: <b id="nBest">–</b></div></aside>
 </div>
 </section>
 
@@ -251,7 +289,7 @@ const BONUS={
 };
 const $=id=>document.getElementById(id);
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo(0,0);if(id!=='sb')stopT();if(id!=='si')stopClock()}
+function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo(0,0);if(id!=='sb')stopT();if(id!=='nr')nrStop()}
 document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
 const cv=$('conf'),cx=cv.getContext('2d');let parts=[];function size(){cv.width=innerWidth;cv.height=innerHeight}size();addEventListener('resize',size);
 function confetti(n=80){const c=['#ffd54a','#22c55e','#38bdf8','#f472b6','#fff'],start=!parts.length;for(let i=0;i<n;i++)parts.push({x:innerWidth/2,y:innerHeight/2.2,vx:(Math.random()-.5)*14,vy:Math.random()*-12-4,s:Math.random()*7+4,c:c[i%5],r:Math.random()*6,l:90});if(start)tick()}
@@ -278,19 +316,63 @@ function startT(){stopT();if(!$('hard').checked){$('tm').textContent='';return}l
 function stopT(){if(T){clearInterval(T);T=null}}
 $('hard').onchange=()=>{if(!locked)startT()};
 render();
-let pool=[],player=1,sc=[0,0],C=null,t=60,word=null,rounds=0;
-function nextWord(){if(!pool.length)pool=shuffle(BONUS.words.concat($('chal').checked?BONUS.challenge:[]));word=pool.pop();$('word').textContent=word.w;$('hint').textContent=''}
-function ring(){$('ring').style.strokeDashoffset=301.6*(1-t/60);$('ring').style.stroke=t<=10?'#ef4444':player===1?'#38bdf8':'#f472b6';$('sec').textContent=t}
-function startRound(){$('siSetup').hidden=true;$('siSwap').hidden=true;$('siPlay').hidden=false;$('pl1').classList.toggle('turn',player===1);$('pl2').classList.toggle('turn',player===2);$('turnpill').textContent=`Player ${player} explains`;t=60;ring();nextWord();C=setInterval(()=>{t--;ring();if(t<=0){stopClock();endRound()}},1000)}
-function stopClock(){if(C){clearInterval(C);C=null}}
-function endRound(){rounds++;$('siPlay').hidden=true;$('siSwap').hidden=false;
- if(rounds<2){player=2;$('swTitle').textContent=`⏰ Time! Player 1 scored ${sc[0]}`;$('swText').textContent='Pass the phone. Now Player 2 explains and Player 1 guesses.';$('swGo').textContent='Start Player 2 ▶'}
- else{$('swTitle').textContent=sc[0]===sc[1]?'🤝 It’s a draw!':`🏆 Player ${sc[0]>sc[1]?1:2} wins!`;$('swText').textContent=`Player 1: ${sc[0]} · Player 2: ${sc[1]}`;$('swGo').textContent='Play again ↺';confetti(160)}}
-$('siStart').onclick=()=>{player=1;sc=[0,0];rounds=0;$('s1').textContent=0;$('s2').textContent=0;pool=[];startRound()};
-$('swGo').onclick=()=>{if(rounds>=2){$('siSwap').hidden=true;$('siSetup').hidden=false;$('turnpill').textContent='Player 1 explains';return}startRound()};
-$('got').onclick=()=>{sc[player-1]++;$('s'+player).textContent=sc[player-1];$('fc').classList.add('flip');setTimeout(()=>{nextWord();$('fc').classList.remove('flip')},420)};
-$('skip').onclick=nextWord;
-$('help').onclick=()=>{$('hint').textContent='💡 '+word.h};
+{
+const W5=[{w:"notification",d:"an alert or message from an app"},{w:"constant",d:"happening all the time, without stopping"},{w:"distraction",d:"something that takes your attention away"},{w:"intentional",d:"done deliberately, on purpose"},{w:"disconnect",d:"to stop being connected; to go offline"}];
+const A5=[{w:"screen",d:"the flat part of a phone or computer that shows pictures"},{w:"habit",d:"something you do often, without thinking"},{w:"focus",d:"to give all your attention to one thing"},{w:"rule",d:"something that tells you what you must or must not do"},{w:"boring",d:"not interesting"}];
+const GAPS=[["The","constant","buzzing makes it hard to focus."],["My phone sends me a","notification","every few minutes."],["I turn off my phone to avoid","distraction","while I study."],["A digital detox is about making","intentional","choices."],["Sometimes it feels good to","disconnect","for a whole day."]];
+const TF=[["A digital detox means throwing your phone away.",false,"It means small, intentional choices."],["Heavy phone use has been linked to less sleep.",true,"Research links heavy phone use to less sleep."],["The article says that technology is the enemy.",false,"“Still, technology is not the enemy.”"],["Phones can be useful in an emergency.",true,"The same device can call for help in an emergency."],["The article says the goal is to stop using technology completely.",false,"The goal is to use it more intentionally."]];
+const PEOPLE=[["Ji-ho","dd-detox-desk-1",44,40],["Min-jun","dd-detox-bed-1",62,32],["Mom","dd-detox-dinner-30",36,28],["Soo-ah","dd-bonus-3",50,30],["Dad","dd-detox-dinner-30",58,24],["Hana","dd-bonus-sayit",28,32]];
+const APPS={news:["#ef4444",'<path d="M7 8h14v12H7z M10 11h8M10 14h8M10 17h5" stroke="#fff" stroke-width="2" fill="none"/>'],dict:["#7c3aed",'<path d="M9 7h9a2 2 0 0 1 2 2v12H11a2 2 0 0 1-2-2z M9 19a2 2 0 0 1 2-2h9" stroke="#fff" stroke-width="2" fill="none"/>'],group:["#0ea5e9",'<path d="M6 9h16v9H12l-4 3v-3H6z" fill="#fff"/>']};
+const $=id=>document.getElementById(id),shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ALL=W5.concat(A5).map(x=>x.w);
+const opts=(ans,pool)=>shuf([ans].concat(shuf(pool.filter(w=>w!==ans)).slice(0,3)));
+function build(){const q=[];
+ shuf(A5).slice(0,3).forEach(x=>q.push({k:"def",a:x.w,d:x.d,o:opts(x.w,A5.map(y=>y.w))}));
+ shuf(W5).forEach(x=>q.push({k:"def",a:x.w,d:x.d,o:opts(x.w,W5.map(y=>y.w))}));
+ const mid=shuf(GAPS.map(g=>({k:"gap",a:g[1],g,o:opts(g[1],W5.map(y=>y.w))})).concat(TF.map(t=>({k:"tf",a:t[1],t}))));
+ q.push(...mid);
+ shuf(A5).slice(0,2).forEach(x=>q.push({k:"def",a:x.w,d:x.d,o:opts(x.w,ALL)}));
+ return q}
+let Q=[],qi=0,bat=100,score=0,combo=0,best=0,miss=[],T=null,tleft=0,tmax=0,busy=false,clk=null,mins=30;
+try{best=+localStorage.getItem('nrBest')||0}catch(e){}
+const showBest=()=>$('nBest').textContent=best?best:'–';showBest();
+function setBat(){$('nBat').style.width=bat+'%';$('nBat').style.background=bat>50?'#22c55e':bat>25?'#f59e0b':'#ef4444';$('nBatTxt').textContent=bat+'%'}
+function hud(){$('nrScore').textContent=score;$('nrCombo').textContent='×'+(combo>=6?3:combo>=3?2:1);$('nrProg').textContent=qi}
+function tick(){mins++;const h=10+Math.floor(mins/60),m=String(mins%60).padStart(2,'0');$('nTime').textContent=$('nClock').textContent=h+':'+m}
+function over(html){$('nOver').innerHTML=html;$('nOver').classList.add('on')}
+function intro(){over(`<div class="nbig">🔔</div><h2>Notification Rush</h2><p>Your phone won’t stop buzzing! Answer each notification before its bar runs out.</p><p>Every miss costs <b>25%</b> battery. Clear all <b>20</b> to finish your detox.</p><div class="actions"><button class="btn gold" id="nGo">Start ▶</button></div>`);$('nGo').onclick=start}
+function start(){$('nOver').classList.remove('on');Q=build();qi=0;bat=100;score=0;combo=0;miss=[];mins=30;tick();setBat();hud();$('nStage').innerHTML='';nrStop();clk=setInterval(tick,6000);next()}
+function av(i){const p=PEOPLE[i%PEOPLE.length];return [p[0],`<span class="nav round" style="background-image:url(images/${p[1]}.webp);background-size:450%;background-position:${p[2]}% ${p[3]}%"></span>`]}
+function app(k){const a=APPS[k];return `<span class="nav" style="background:${a[0]}"><svg width="28" height="28" viewBox="0 0 28 28">${a[1]}</svg></span>`}
+function next(){if(bat<=0)return end(false);if(qi>=Q.length)return end(true);
+ const q=Q[qi];busy=false;let head,msg;
+ if(q.k==="def"){const [n,a]=av(qi);head=`${a}<div><b>${n}</b><small>Messages</small></div>`;msg=`What’s the word for <q>${q.d}</q>? 🤔`}
+ else if(q.k==="gap"){head=`${app('group')}<div><b>Study group</b><small>Ms. Lee: Finish the sentence!</small></div>`;msg=`${q.g[0]} <span class="gap" id="nGap">?</span> ${q.g[2]}`}
+ else{head=`${app('news')}<div><b>Daily News</b><small>True or false?</small></div>`;msg=`<q>${q.t[0]}</q>`}
+ const el=document.createElement('div');el.className='notif';el.innerHTML=`<div class="nhead">${head}<span class="now">now</span></div><div class="nmsg">${msg}</div><div class="nbar"><i id="nBar"></i></div>`;
+ $('nStage').innerHTML='';$('nStage').appendChild(el);
+ $('nKeys').innerHTML=q.k==="tf"?`<button class="nk t" data-v="true">True</button><button class="nk f" data-v="false">False</button>`:q.o.map(o=>`<button class="nk" data-v="${o}">${o}</button>`).join('');
+ $('nKeys').querySelectorAll('.nk').forEach(b=>b.onclick=()=>answer(b));
+ tmax=tleft=Math.max(8,15-qi*.35);clearInterval(T);T=setInterval(()=>{tleft-=.1;const w=Math.max(0,tleft/tmax*100);const bar=$('nBar');if(bar){bar.style.width=w+'%';bar.classList.toggle('low',w<30)}if(tleft<=0)answer(null)},100)}
+function answer(b){if(busy)return;busy=true;clearInterval(T);const q=Q[qi],el=$('nStage').firstChild,v=b?b.dataset.v:null,ok=v===String(q.a);
+ $('nKeys').querySelectorAll('.nk').forEach(k=>{k.disabled=true;if(k.dataset.v===String(q.a)&&q.k!=="tf")k.classList.add('right')});
+ if(b&&!ok&&q.k!=="tf")b.classList.add('wrong');
+ if(q.k==="gap"&&$('nGap'))$('nGap').textContent=q.a;
+ if(q.k==="tf"){const w=document.createElement('div');w.className='nwhy';w.textContent=(q.a?'✓ True. ':'✗ False. ')+q.t[2];el.appendChild(w)}
+ if(ok){combo++;const mult=combo>=6?3:combo>=3?2:1;score+=Math.round((100+tleft*10)*mult);el.classList.add('ok');if(combo===3||combo===6)confetti(50)}
+ else{combo=0;bat-=25;setBat();el.classList.add('no');if(navigator.vibrate)try{navigator.vibrate(120)}catch(e){};miss.push(q.k==="def"?`<b>${q.a}</b>: ${q.d}`:q.k==="gap"?`${q.g[0]} <b>${q.a}</b> ${q.g[2]}`:`<b>${q.a?'True':'False'}</b>: ${q.t[0]}`)}
+ qi++;hud();
+ setTimeout(()=>{el.classList.add(ok?'out':'outl');setTimeout(next,ok?380:420)},q.k==="tf"?1700:ok?550:1300)}
+function end(win){nrStop();if(score>best){best=score;try{localStorage.setItem('nrBest',best)}catch(e){}showBest()}
+ const right=qi-miss.length;
+ over(`<div class="nbig">${win?'🌿':'🪫'}</div><h2>${win?'Detox complete!':'Battery dead!'}</h2><p>${win?'You cleared all 20 notifications.':'Too many notifications got away from you.'}</p>
+ <div class="nstats"><span>⭐ ${score}</span><span>✓ ${right}/${qi}</span><span>🔋 ${Math.max(bat,0)}%</span></div>
+ ${miss.length?`<p><b>Review these:</b></p><div class="nrev">${miss.map(m=>`<div>${m}</div>`).join('')}</div>`:'<p>Perfect: not a single miss! 🏆</p>'}
+ <div class="actions"><button class="btn gold" id="nAgain">Play again ↺</button></div>`);$('nAgain').onclick=start;if(win)confetti(160)}
+window.nrStop=()=>{clearInterval(T);clearInterval(clk)};
+document.querySelector('[data-go="nr"]').addEventListener('click',()=>{nrStop();intro()});
+intro();
+}
 
 {
 const DD=[
