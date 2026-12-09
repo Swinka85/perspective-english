@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Detox Bonus Games (B1–B2) | Perspective English</title>
+<meta name="description" content="Two free bonus games for the Digital Detox ESL lesson. No sign-up.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1a2a5e;--deep:#0f1a3d;--gold:#ffd54a;--good:#22c55e;--bad:#ef4444;--p1:#38bdf8;--p2:#f472b6;--display:"Playfair Display",Georgia,serif;--body:"Open Sans",Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:var(--body);color:#fff;background:var(--deep);-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+.bg{position:fixed;inset:0;background:url(images/dd-bonus-menu.webp) center/cover;filter:blur(6px) brightness(.45);transform:scale(1.05);z-index:-1}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,61,.55),rgba(15,26,61,.92))}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;max-width:900px;margin:0 auto}
+.brand{font-family:var(--display);letter-spacing:5px;font-size:16px}
+.top a{color:#fff;font-size:14px;opacity:.85}
+.screen{display:none;max-width:900px;margin:0 auto;padding:6px 18px 40px}
+.screen.on{display:block;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:800}
+.title{font-family:var(--display);font-size:clamp(36px,8vw,60px);line-height:1.05;margin:8px 0 10px}
+.lead{font-size:17px;opacity:.9;max-width:560px;line-height:1.5}
+.games{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.hero{position:relative;border-radius:24px;overflow:hidden;min-height:340px;display:flex;align-items:flex-end;box-shadow:0 18px 50px rgba(0,0,0,.5);margin-top:6px}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,61,.05) 0%,rgba(15,26,61,.6) 50%,rgba(15,26,61,.96) 100%)}
+.hero .txt{position:relative;z-index:1;padding:28px}
+.gcard{position:relative;border:0;border-radius:22px;padding:0;overflow:hidden;cursor:pointer;text-align:left;color:#fff;display:flex;flex-direction:column;background:#1a2a5e;box-shadow:0 14px 40px rgba(0,0,0,.45);transition:transform .15s;font-family:var(--body)}
+.gcard:hover{transform:translateY(-4px)}
+.gcard .ph{display:block;aspect-ratio:16/10;background-size:cover;background-position:center;transition:transform .4s}.gcard:hover .ph{transform:scale(1.04)}
+.g2{background:linear-gradient(135deg,#5b21b6,#be185d)}
+.gcard .inner{position:relative;padding:18px 22px 22px;display:flex;flex-direction:column;flex:1}
+.badge{display:inline-block;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:800;letter-spacing:1px;;position:absolute;top:14px;left:14px;z-index:1;background:rgba(15,26,61,.6)}
+.gcard h2{font-family:var(--display);font-size:30px;margin:0 0 6px}
+.gcard p{margin:0 0 14px;opacity:.9;font-size:15px}
+.play{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--deep);font-weight:800;border-radius:999px;padding:10px 18px;align-self:flex-start}
+.hud{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 0 14px}
+.back{background:rgba(255,255,255,.14);border:0;color:#fff;border-radius:999px;padding:9px 14px;font-weight:700;cursor:pointer;min-height:40px;font-family:var(--body)}
+.pill{background:rgba(255,255,255,.14);border-radius:999px;padding:8px 14px;font-weight:800;font-size:14px}
+.dots{display:flex;gap:6px;justify-content:center;margin:4px 0 16px}
+.dot{width:26px;height:6px;border-radius:6px;background:rgba(255,255,255,.22)}
+.dot.ok{background:var(--good)}.dot.no{background:var(--bad)}.dot.now{background:var(--gold)}
+.phone{max-width:420px;margin:0 auto;background:#0b1229;border-radius:38px;padding:14px;box-shadow:0 24px 60px rgba(0,0,0,.6),inset 0 0 0 2px rgba(255,255,255,.08)}
+.pscreen{background:linear-gradient(180deg,#eef2fb,#dfe6f5);border-radius:28px;min-height:430px;padding:16px 14px;color:#1a2a5e;display:flex;flex-direction:column}
+.chathead{display:flex;align-items:center;gap:10px;border-bottom:1px solid #c9d3ea;padding-bottom:10px;margin-bottom:12px}
+.avatar{width:36px;height:36px;border-radius:50%;background:url(images/dd-bonus-menu.webp) center/cover;border:2px solid #fff}
+.chathead b{font-size:15px}.chathead span{font-size:12px;color:#5b6785;display:block}
+.prompt{align-self:flex-start;background:#fff;border-radius:18px 18px 18px 4px;padding:10px 14px;font-size:15px;max-width:85%;box-shadow:0 2px 6px rgba(26,42,94,.08)}
+.bubble{align-self:flex-end;margin-top:12px;background:var(--navy);color:#fff;border-radius:18px 18px 4px 18px;padding:10px;min-height:52px;min-width:60%;max-width:100%;display:flex;flex-wrap:wrap;gap:6px;transition:background .25s}
+.bubble.empty::before{content:"Tap the words below…";opacity:.55;font-size:14px;padding:4px}
+.bubble.good{background:var(--good)}.bubble.bad{background:var(--bad);animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.bubble .w{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:10px;padding:7px 10px;font-size:16px;font-weight:700;cursor:pointer;font-family:var(--body)}
+.keys{margin-top:auto;padding-top:16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.keys .w{background:#fff;color:var(--navy);border:0;border-radius:12px;padding:10px 13px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 0 #b8c3de;min-height:44px;transition:transform .1s;font-family:var(--body)}
+.keys .w:active{transform:translateY(2px);box-shadow:0 1px 0 #b8c3de}
+.fb{text-align:center;min-height:24px;font-weight:800;margin-top:10px;font-size:15px}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.btn{border:0;border-radius:999px;padding:12px 22px;font-weight:800;font-size:15px;cursor:pointer;min-height:46px;font-family:var(--body)}
+.btn.gold{background:var(--gold);color:var(--deep)}
+.btn.glass{background:rgba(255,255,255,.16);color:#fff}
+.btn:disabled{opacity:.35;cursor:default}
+.toggle{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:14px;font-size:14px;opacity:.9}
+.players{display:flex;gap:12px;justify-content:center}
+.pl{flex:1;max-width:190px;border-radius:18px;padding:10px;text-align:center;background:rgba(255,255,255,.1);border:3px solid transparent;transition:all .2s}
+.pl b{display:block;font-size:34px;line-height:1}
+.pl.p1.turn{border-color:var(--p1);background:rgba(56,189,248,.18)}
+.pl.p2.turn{border-color:var(--p2);background:rgba(244,114,182,.18)}
+.ringwrap{position:relative;width:110px;height:110px;margin:14px auto 6px}
+.ringwrap svg{transform:rotate(-90deg)}
+.ringwrap .num{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800}
+.flash{perspective:1000px;max-width:520px;margin:10px auto 0}
+.fc{position:relative;height:230px;transition:transform .45s;transform-style:preserve-3d}
+.fc.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.front{background:#fff;color:var(--navy)}
+.back2{background:linear-gradient(135deg,#7c3aed,#db2777);transform:rotateY(180deg)}
+.dont{font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:800;color:#8a93ad}
+.word{font-family:var(--display);font-size:clamp(38px,9vw,58px);line-height:1.05;margin:8px 0}
+.hint{font-size:15px;color:#5b6785;min-height:22px}
+.center{text-align:center}
+.bigmsg{font-family:var(--display);font-size:clamp(30px,7vw,44px);margin:20px 0 8px}
+canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
+.foot{max-width:900px;margin:0 auto;padding:0 18px 30px;font-size:14px;opacity:.85}
+.foot a{color:var(--gold)}
+.sbwrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center}
+.scene{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/2;box-shadow:0 18px 50px rgba(0,0,0,.5);background:#0b1229}
+.scene img{width:100%;height:100%;object-fit:cover;display:block;animation:in .4s ease}
+.scene .tag{position:absolute;left:14px;top:14px;background:rgba(15,26,61,.7);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:800}
+.siimg{max-width:560px;margin:10px auto 0;border-radius:22px;overflow:hidden;aspect-ratio:3/2;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.siimg img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:860px){.sbwrap{grid-template-columns:1fr;gap:14px}.scene{aspect-ratio:16/9}.pscreen{min-height:340px}}
+@media(max-width:640px){.games{grid-template-columns:1fr}.hero{min-height:360px}.hero .kick{font-size:11px;letter-spacing:2px}.hero .txt{padding:20px}}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<canvas id="conf"></canvas>
+<div class="top"><span class="brand">PERSPECTIVE</span><a href="digital-detox-practice-room.html">← Practice Room</a></div>
+
+<section class="screen on" id="menu">
+<div class="hero"><img src="images/dd-bonus-menu.webp" alt="Friends talking in a café with their phones in a pile on the table"><div class="txt">
+<div class="kick">Bonus games · Digital Detox · B1–B2</div>
+<div class="title">Ready to play?</div>
+<div class="lead">Two quick games with the words and sentences from this lesson. Free, no sign-up.</div></div></div>
+<div class="games">
+<button class="gcard g1" data-go="sb"><span class="ph" style="background-image:url(images/dd-bonus-builder.webp)"></span><span class="badge">💬 SOLO · 5 MIN</span><span class="inner"><h2>Sentence Builder</h2><p>Rebuild 7 sentences from the lesson, one message at a time.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+<button class="gcard g2" data-go="si"><span class="ph" style="background-image:url(images/dd-bonus-sayit.webp)"></span><span class="badge">👥 PAIRS · ONE PHONE</span><span class="inner"><h2>Say It Without Saying It</h2><p>Explain the lesson’s words. Your partner guesses. 60 seconds each.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+</div>
+</section>
+
+<section class="screen" id="sb">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">🔥 Streak <span id="streak">0</span></span><span class="pill">⭐ <span id="score">0</span>/7</span></div>
+<div class="dots" id="dots"></div>
+<div class="sbwrap"><div class="scene"><img id="scene" src="images/dd-bonus-1.webp" alt=""><span class="tag" id="sceneTag">Sentence 1 of 7</span></div>
+<div class="phone"><div class="pscreen">
+<div class="chathead"><span class="avatar"></span><div><b>Digital Detox</b><span id="sbN">online</span></div></div>
+<div class="prompt">Look at the photo and rebuild my message! Tap the words in order. 📱</div>
+<div class="bubble empty" id="bubble"></div>
+<div class="fb" id="fb"></div>
+<div class="keys" id="keys"></div>
+</div></div></div>
+<div class="actions"><button class="btn gold" id="check">Send ➤</button><button class="btn glass" id="show">Show answer</button><button class="btn glass" id="next">Next →</button></div>
+<label class="toggle"><input type="checkbox" id="hard"> ⏱️ Challenge mode: 30 seconds a sentence <span id="tm"></span></label>
+</section>
+
+<section class="screen" id="si">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill" id="turnpill">Player 1 explains</span></div>
+<div id="siSetup" class="center">
+<div class="siimg"><img src="images/dd-bonus-sayit.webp" alt="Two students laughing while one explains a word"></div>
+<div class="bigmsg">Grab a partner</div>
+<p class="lead" style="margin:0 auto">Player 1 holds the phone and explains the word <b>without saying it</b>. Player 2 guesses. Then swap!</p>
+<label class="toggle"><input type="checkbox" id="chal"> Add the C1–C2 expressions (harder)</label>
+<div class="actions"><button class="btn gold" id="siStart">Start ▶</button></div>
+</div>
+<div id="siPlay" hidden>
+<div class="players"><div class="pl p1" id="pl1">Player 1<b id="s1">0</b></div><div class="pl p2" id="pl2">Player 2<b id="s2">0</b></div></div>
+<div class="ringwrap"><svg width="110" height="110"><circle cx="55" cy="55" r="48" stroke="rgba(255,255,255,.15)" stroke-width="10" fill="none"/><circle id="ring" cx="55" cy="55" r="48" stroke="#ffd54a" stroke-width="10" fill="none" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="0"/></svg><div class="num" id="sec">60</div></div>
+<div class="flash"><div class="fc" id="fc">
+<div class="face front"><div class="dont">Explain it · don’t say it</div><div class="word" id="word"></div><div class="hint" id="hint"></div></div>
+<div class="face back2"><div class="word">✓ Nice!</div></div>
+</div></div>
+<div class="actions"><button class="btn gold" id="got">✓ Got it</button><button class="btn glass" id="skip">Skip ↷</button><button class="btn glass" id="help">💡 Hint</button></div>
+</div>
+<div id="siSwap" class="center" hidden>
+<div class="bigmsg" id="swTitle"></div>
+<p class="lead" id="swText" style="margin:0 auto"></p>
+<div class="actions"><button class="btn gold" id="swGo"></button></div>
+</div>
+</section>
+
+<div class="foot">These games use the language from the <a href="digital-detox-esl-lesson.html">Digital Detox lesson</a>. Want the article, audio, worksheet, slides and teacher guide? <a href="digital-detox-esl-lesson.html#buy">See the full lesson →</a></div>
+
+<script>
+const BONUS={
+ sentences:["The constant buzzing makes it hard to focus.","My phone sends me a notification every few minutes.","I turn off my phone to avoid distraction while I study.","A digital detox is about making intentional choices.","Sometimes it feels good to disconnect for a whole day.","Heavy phone use has been linked to less sleep.","Phones can be useful in an emergency."],
+ words:[{w:"notification",h:"an alert or message from an app"},{w:"constant",h:"happening all the time, without stopping"},{w:"distraction",h:"something that takes your attention away"},{w:"intentional",h:"done deliberately, on purpose"},{w:"disconnect",h:"to stop being connected; to go offline"},{w:"screen",h:"the flat part of a phone or computer that shows pictures"},{w:"habit",h:"something you do often, without thinking"},{w:"focus",h:"to give all your attention to one thing"},{w:"rule",h:"something that tells you what you must or must not do"},{w:"boring",h:"not interesting"}],
+ alts:["A student at his desk, frustrated, with his phone lighting up beside him","A phone on a café table covered in notifications","A student in a library switching off her phone","A family putting their phones in a basket before dinner","Three friends hiking on a mountain trail","A young man in bed at 2 a.m., looking at his phone","A woman with a flat tire calling for help on her phone"],
+ challenge:[{w:"go cold turkey",h:"to stop something suddenly and completely"},{w:"by design",h:"done on purpose, planned that way"},{w:"a quick fix",h:"an easy answer that only helps for a short time"},{w:"treat the symptoms",h:"to deal with the signs of a problem, not the cause"},{w:"strike a balance",h:"to find a middle way between two things"}]
+};
+const $=id=>document.getElementById(id);
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo(0,0);if(id!=='sb')stopT();if(id!=='si')stopClock()}
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+const cv=$('conf'),cx=cv.getContext('2d');let parts=[];function size(){cv.width=innerWidth;cv.height=innerHeight}size();addEventListener('resize',size);
+function confetti(n=80){const c=['#ffd54a','#22c55e','#38bdf8','#f472b6','#fff'],start=!parts.length;for(let i=0;i<n;i++)parts.push({x:innerWidth/2,y:innerHeight/2.2,vx:(Math.random()-.5)*14,vy:Math.random()*-12-4,s:Math.random()*7+4,c:c[i%5],r:Math.random()*6,l:90});if(start)tick()}
+function tick(){cx.clearRect(0,0,cv.width,cv.height);parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.45;p.l--;p.r+=.2;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);cx.restore()});parts=parts.filter(p=>p.l>0);if(parts.length)requestAnimationFrame(tick);else cx.clearRect(0,0,cv.width,cv.height)}
+let order=shuffle(BONUS.sentences.map((_,i)=>i)),cur=0,score=0,streak=0,locked=false,res=[],T=null,left=30;
+function dots(){$('dots').innerHTML=order.map((_,i)=>`<span class="dot ${res[i]===1?'ok':res[i]===0?'no':i===cur?'now':''}"></span>`).join('')}
+function render(){
+ const s=BONUS.sentences[order[cur]],tk=s.split(' ');let sh=shuffle(tk);if(sh.join(' ')===s)sh=sh.reverse();
+ $('bubble').innerHTML='';$('bubble').className='bubble empty';$('keys').innerHTML='';$('fb').textContent='';locked=false;
+ sh.forEach(w=>{const b=document.createElement('button');b.className='w';b.textContent=w;b.onclick=()=>{if(locked)return;const tgt=b.parentNode.id==='keys'?$('bubble'):$('keys');tgt.appendChild(b);$('bubble').classList.toggle('empty',!$('bubble').children.length)};$('keys').appendChild(b)});
+ $('sceneTag').textContent=`Sentence ${cur+1} of ${order.length}`;const im=$('scene');im.src=`images/dd-bonus-${order[cur]+1}.webp`;im.alt=BONUS.alts[order[cur]];im.style.animation='none';im.offsetWidth;im.style.animation='';if(order[cur+1]!==undefined)new Image().src=`images/dd-bonus-${order[cur+1]+1}.webp`;$('check').disabled=false;$('show').disabled=false;dots();startT();
+}
+function finish(ok,shown){
+ locked=true;stopT();$('check').disabled=true;$('show').disabled=true;res[cur]=ok?1:0;
+ const s=BONUS.sentences[order[cur]];
+ if(ok){score++;streak++;$('bubble').className='bubble good';$('fb').style.color='#15803d';$('fb').textContent=streak>=3?`🔥 ${streak} in a row!`:'Correct! ✓';confetti(streak>=3?120:60)}
+ else{streak=0;$('bubble').className='bubble bad';$('bubble').innerHTML=s.split(' ').map(w=>`<span class="w">${w}</span>`).join('');$('fb').style.color='#b91c1c';$('fb').textContent=shown?'Here’s the answer.':'Not quite. Here’s the answer.'}
+ $('score').textContent=score;$('streak').textContent=streak;dots();
+}
+$('check').onclick=()=>{if(locked)return;if($('keys').children.length){$('fb').style.color='#b45309';$('fb').textContent='Use all the words first!';return}finish([...$('bubble').children].map(b=>b.textContent).join(' ')===BONUS.sentences[order[cur]])};
+$('show').onclick=()=>{if(!locked)finish(false,true)};
+$('next').onclick=()=>{if(cur<order.length-1){cur++;render();return}stopT();$('keys').innerHTML='';$('bubble').className='bubble good';$('bubble').innerHTML=`<span class="w">🏆 ${score} out of ${order.length}!</span>`;$('fb').style.color='#15803d';$('fb').textContent=score===order.length?'Perfect score!':'Play again to beat it.';$('check').disabled=true;$('show').disabled=true;$('next').textContent='Play again ↺';confetti(160);$('next').onclick=()=>location.reload()};
+function startT(){stopT();if(!$('hard').checked){$('tm').textContent='';return}left=30;$('tm').textContent=left+'s';T=setInterval(()=>{left--;$('tm').textContent=left+'s';if(left<=0){stopT();if(!locked)finish(false)}},1000)}
+function stopT(){if(T){clearInterval(T);T=null}}
+$('hard').onchange=()=>{if(!locked)startT()};
+render();
+let pool=[],player=1,sc=[0,0],C=null,t=60,word=null,rounds=0;
+function nextWord(){if(!pool.length)pool=shuffle(BONUS.words.concat($('chal').checked?BONUS.challenge:[]));word=pool.pop();$('word').textContent=word.w;$('hint').textContent=''}
+function ring(){$('ring').style.strokeDashoffset=301.6*(1-t/60);$('ring').style.stroke=t<=10?'#ef4444':player===1?'#38bdf8':'#f472b6';$('sec').textContent=t}
+function startRound(){$('siSetup').hidden=true;$('siSwap').hidden=true;$('siPlay').hidden=false;$('pl1').classList.toggle('turn',player===1);$('pl2').classList.toggle('turn',player===2);$('turnpill').textContent=`Player ${player} explains`;t=60;ring();nextWord();C=setInterval(()=>{t--;ring();if(t<=0){stopClock();endRound()}},1000)}
+function stopClock(){if(C){clearInterval(C);C=null}}
+function endRound(){rounds++;$('siPlay').hidden=true;$('siSwap').hidden=false;
+ if(rounds<2){player=2;$('swTitle').textContent=`⏰ Time! Player 1 scored ${sc[0]}`;$('swText').textContent='Pass the phone. Now Player 2 explains and Player 1 guesses.';$('swGo').textContent='Start Player 2 ▶'}
+ else{$('swTitle').textContent=sc[0]===sc[1]?'🤝 It’s a draw!':`🏆 Player ${sc[0]>sc[1]?1:2} wins!`;$('swText').textContent=`Player 1: ${sc[0]} · Player 2: ${sc[1]}`;$('swGo').textContent='Play again ↺';confetti(160)}}
+$('siStart').onclick=()=>{player=1;sc=[0,0];rounds=0;$('s1').textContent=0;$('s2').textContent=0;pool=[];startRound()};
+$('swGo').onclick=()=>{if(rounds>=2){$('siSwap').hidden=true;$('siSetup').hidden=false;$('turnpill').textContent='Player 1 explains';return}startRound()};
+$('got').onclick=()=>{sc[player-1]++;$('s'+player).textContent=sc[player-1];$('fc').classList.add('flip');setTimeout(()=>{nextWord();$('fc').classList.remove('flip')},420)};
+$('skip').onclick=nextWord;
+$('help').onclick=()=>{$('hint').textContent='💡 '+word.h};
+</script>
+</body>
+</html>
