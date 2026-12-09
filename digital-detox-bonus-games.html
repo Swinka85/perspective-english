@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Digital Detox Bonus Games (B1–B2) | Perspective English</title>
-<meta name="description" content="Two free bonus games for the Digital Detox ESL lesson. No sign-up.">
+<meta name="description" content="Three free bonus games for the Digital Detox ESL lesson. No sign-up.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,6 +59,8 @@ body{font-family:var(--body);color:#fff;background:var(--deep);-webkit-tap-highl
 .keys{margin-top:auto;padding-top:16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .keys .w{background:#fff;color:var(--navy);border:0;border-radius:12px;padding:10px 13px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 0 #b8c3de;min-height:44px;transition:transform .1s;font-family:var(--body)}
 .keys .w:active{transform:translateY(2px);box-shadow:0 1px 0 #b8c3de}
+.ans{align-self:flex-start;background:#22c55e;color:#fff;border-radius:18px 18px 18px 4px;padding:10px 14px;font-weight:700;font-size:17px;line-height:1.4;max-width:95%;box-shadow:0 2px 6px rgba(26,42,94,.12);animation:in .3s ease}
+.ans::before{content:"✓ ";font-weight:800}
 .fb{text-align:center;min-height:24px;font-weight:800;margin-top:10px;font-size:15px}
 .actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
 .btn{border:0;border-radius:999px;padding:12px 22px;font-weight:800;font-size:15px;cursor:pointer;min-height:46px;font-family:var(--body)}
@@ -96,6 +98,70 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 .siimg img{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:860px){.sbwrap{grid-template-columns:1fr;gap:14px}.scene{aspect-ratio:16/9}.pscreen{min-height:340px}}
 @media(max-width:640px){.games{grid-template-columns:1fr}.hero{min-height:360px}.hero .kick{font-size:11px;letter-spacing:2px}.hero .txt{padding:20px}}
+
+/* Detox Days */
+.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);background:linear-gradient(135deg,#0f766e,#14532d)}
+.feat .ph{aspect-ratio:auto;min-height:240px;position:relative}
+.feat .ph::after{content:"";position:absolute;inset:0;background:url(images/dd-detox-desk-30.webp) center/cover;clip-path:inset(0 0 0 50%)}
+.feat .ph::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;z-index:1;box-shadow:0 0 12px rgba(0,0,0,.5)}
+.feat h2{font-size:34px}
+.new{display:inline-block;background:var(--gold);color:var(--deep);font-size:11px;font-weight:800;letter-spacing:1px;border-radius:6px;padding:3px 8px;margin-bottom:8px;align-self:flex-start}
+.ddhead h1{font-family:var(--display);font-size:clamp(30px,6vw,44px);margin:0}
+.ddhead p{margin:4px 0 14px;opacity:.9}
+.ddtabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.ddtab{display:flex;gap:12px;align-items:center;background:#fff;color:var(--navy);border:3px solid transparent;border-radius:16px;padding:8px;cursor:pointer;text-align:left;font-family:var(--body)}
+.ddtab.on{border-color:#14b8a6}
+.ddtab .th{width:78px;height:52px;border-radius:10px;background-size:cover;background-position:center;flex:none}
+.ddtab b{display:block;font-size:16px}.ddtab small{display:block;color:#5b6785;font-size:13px}.ddtab em{display:block;font-style:normal;color:#0f766e;font-weight:800;font-size:13px}
+.ddmain{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+.stage{position:relative;aspect-ratio:3/2;border-radius:18px;overflow:hidden;cursor:crosshair;box-shadow:0 18px 50px rgba(0,0,0,.5);background:#0b1229;user-select:none;-webkit-user-select:none}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.daytag{position:absolute;left:12px;top:12px;background:rgba(15,26,61,.75);border-radius:8px;padding:5px 10px;font-weight:800;font-size:13px;letter-spacing:1px;z-index:3}
+.mk{position:absolute;width:13%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;z-index:2;pointer-events:none;transition:opacity .3s}
+.mk.hint{border:3px dashed #ffd54a;animation:pulse 1.4s infinite}
+.mk.done{border:4px solid #22c55e;background:rgba(34,197,94,.18)}
+.mk.done::after{content:"✓";position:absolute;right:-6px;top:-6px;width:28px;height:28px;border-radius:50%;background:#22c55e;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:16px}
+.mk.sel{border:4px solid #fff;box-shadow:0 0 0 4px rgba(20,184,166,.8)}
+@keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.08);opacity:.6}}
+.miss{position:absolute;transform:translate(-50%,-50%);z-index:3;color:#fff;background:rgba(239,68,68,.9);border-radius:50%;width:34px;height:34px;display:flex;align-items:center;justify-content:center;font-weight:800;animation:fadeout 1s forwards;pointer-events:none}
+@keyframes fadeout{to{opacity:0;transform:translate(-50%,-90%)}}
+.slbar{background:#fff;color:var(--navy);border-radius:18px;padding:14px 16px;margin-top:12px}
+.slrow{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:13px;gap:8px}
+.daypill{background:#e8edfb;border-radius:999px;padding:6px 18px;font-size:20px}
+#day{width:100%;margin:12px 0 8px;-webkit-appearance:none;appearance:none;height:10px;border-radius:10px;background:linear-gradient(90deg,#b45309,#14b8a6);outline:none}
+#day::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:#fff;border:4px solid var(--navy);cursor:grab}
+#day::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:4px solid var(--navy);cursor:grab}
+.slfoot{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px}
+.side{border:2px solid #cbd5e1;border-radius:999px;padding:4px 10px;font-weight:800;color:#64748b}
+.side.full{border-color:#22c55e;color:#15803d;background:#dcfce7}
+.tip{flex:1;min-width:150px;color:#475569}
+.sm{padding:8px 14px;min-height:38px;font-size:13px}
+.slbar .glass{background:#eef2ff;color:var(--navy)}
+.panel{background:#fff;color:var(--navy);border-radius:18px;padding:18px;min-height:300px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.panel h3{font-family:var(--display);font-size:26px;margin:4px 0 10px}
+.ptop{display:flex;justify-content:space-between;font-size:12px;font-weight:800;letter-spacing:1px;color:#64748b;gap:8px}
+.ptop button{background:none;border:0;color:#0f766e;font-weight:800;cursor:pointer;padding:0;font-size:13px;font-family:var(--body)}
+.crop{height:150px;border-radius:12px;background-repeat:no-repeat;background-size:300%;margin-bottom:12px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+.gapline{font-size:18px;line-height:1.9;margin:6px 0 12px}
+.blank{display:inline-block;min-width:110px;border-bottom:3px solid #94a3b8;text-align:center;font-weight:800;color:#0f766e}
+.blank.ok{border-color:#22c55e;background:#dcfce7;border-radius:6px 6px 0 0}
+.opts,.ptiles{display:flex;flex-wrap:wrap;gap:8px}
+.opt,.pt{background:#fff;border:2px solid #cbd5e1;border-radius:12px;padding:9px 14px;font-weight:800;font-size:16px;color:var(--navy);cursor:pointer;min-height:44px;font-family:var(--body)}
+.opt.no{border-color:#ef4444;color:#ef4444;animation:shake .35s}.opt:disabled{opacity:.45}
+.buildline{min-height:56px;border:2px dashed #cbd5e1;border-radius:12px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.buildline.ok{border:2px solid #22c55e;background:#dcfce7}.buildline.no{border-color:#ef4444;animation:shake .35s}
+.buildline .pt{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pact{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.pact .btn{min-height:42px;padding:10px 18px}
+.pbtn{background:#0f766e;color:#fff}.pbtn2{background:#eef2ff;color:var(--navy)}
+.plist{list-style:none;padding:0;margin:10px 0 0}
+.plist li{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid #e2e8f0;font-weight:700}
+.plist li span{width:26px;height:26px;border-radius:50%;background:#e2e8f0;display:flex;align-items:center;justify-content:center;font-size:13px;flex:none}
+.plist li.f span{background:#22c55e;color:#fff}
+.steps{padding-left:20px;line-height:1.7;margin:8px 0}
+.win{background:#dcfce7;border-radius:12px;padding:12px;font-weight:800;color:#15803d;margin-top:10px}
+@media(max-width:900px){.ddmain{grid-template-columns:1fr}.feat{grid-template-columns:1fr}.feat .ph{aspect-ratio:16/10;min-height:0}}
+@media(max-width:640px){.ddtabs{grid-template-columns:1fr 1fr 1fr;gap:6px}.ddtab{flex-direction:column;align-items:stretch;gap:4px;padding:5px}.ddtab .th{width:100%;height:56px}.ddtab small{display:none}.ddtab b{font-size:13px}.ddtab em{font-size:11px}.mk{width:17%}.slrow span:not(.daypill){font-size:11px}}
 </style>
 </head>
 <body>
@@ -107,8 +173,10 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 <div class="hero"><img src="images/dd-bonus-menu.webp" alt="Friends talking in a café with their phones in a pile on the table"><div class="txt">
 <div class="kick">Bonus games · Digital Detox · B1–B2</div>
 <div class="title">Ready to play?</div>
-<div class="lead">Two quick games with the words and sentences from this lesson. Free, no sign-up.</div></div></div>
+<div class="lead">Three games with the words and sentences from this lesson. Free, no sign-up.</div></div></div>
 <div class="games">
+<button class="gcard feat" data-go="dd"><span class="ph" style="background-image:url(images/dd-detox-desk-1.webp)"></span><span class="badge">🔍 SOLO OR CLASS · 10 MIN</span><span class="inner"><span class="new">NEW</span><h2>Detox Days</h2><p>Slide from Day 1 to Day 30. Tap what changed in three scenes and answer with the lesson’s words.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+
 <button class="gcard g1" data-go="sb"><span class="ph" style="background-image:url(images/dd-bonus-builder.webp)"></span><span class="badge">💬 SOLO · 5 MIN</span><span class="inner"><h2>Sentence Builder</h2><p>Rebuild 7 sentences from the lesson, one message at a time.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 <button class="gcard g2" data-go="si"><span class="ph" style="background-image:url(images/dd-bonus-sayit.webp)"></span><span class="badge">👥 PAIRS · ONE PHONE</span><span class="inner"><h2>Say It Without Saying It</h2><p>Explain the lesson’s words. Your partner guesses. 60 seconds each.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 </div>
@@ -123,6 +191,7 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 <div class="prompt">Look at the photo and rebuild my message! Tap the words in order. 📱</div>
 <div class="bubble empty" id="bubble"></div>
 <div class="fb" id="fb"></div>
+<div class="ans" id="ans" hidden></div>
 <div class="keys" id="keys"></div>
 </div></div></div>
 <div class="actions"><button class="btn gold" id="check">Send ➤</button><button class="btn glass" id="show">Show answer</button><button class="btn glass" id="next">Next →</button></div>
@@ -154,6 +223,23 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 </div>
 </section>
 
+<section class="screen" id="dd">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill" id="ddTotal">0 / 24 found</span></div>
+<div class="ddhead"><h1>Detox Days</h1><p>Slide from Day 1 to Day 30. Tap what’s wrong, then what changed. Answer with the lesson’s words.</p></div>
+<div class="ddtabs" id="ddTabs"></div>
+<div class="ddmain">
+<div>
+<div class="stage" id="stage"><img id="imgA" alt=""><img id="imgB" alt=""><span class="daytag" id="dayTag">DAY 1</span><div id="marks"></div></div>
+<div class="slbar">
+<div class="slrow"><span>◀ Day 1 · before</span><span class="daypill" id="dayPill">Day 1</span><span>after · Day 30 ▶</span></div>
+<input type="range" id="day" min="1" max="30" value="1" aria-label="Day">
+<div class="slfoot"><span class="side" id="side1">Day 1 0/4</span><span class="side" id="side30">Day 30 0/4</span><span class="tip" id="tip"></span><button class="btn glass sm" id="hintBtn">Show hints</button></div>
+</div>
+</div>
+<div class="panel" id="panel"></div>
+</div>
+</section>
+
 <div class="foot">These games use the language from the <a href="digital-detox-esl-lesson.html">Digital Detox lesson</a>. Want the article, audio, worksheet, slides and teacher guide? <a href="digital-detox-esl-lesson.html#buy">See the full lesson →</a></div>
 
 <script>
@@ -174,7 +260,7 @@ let order=shuffle(BONUS.sentences.map((_,i)=>i)),cur=0,score=0,streak=0,locked=f
 function dots(){$('dots').innerHTML=order.map((_,i)=>`<span class="dot ${res[i]===1?'ok':res[i]===0?'no':i===cur?'now':''}"></span>`).join('')}
 function render(){
  const s=BONUS.sentences[order[cur]],tk=s.split(' ');let sh=shuffle(tk);if(sh.join(' ')===s)sh=sh.reverse();
- $('bubble').innerHTML='';$('bubble').className='bubble empty';$('keys').innerHTML='';$('fb').textContent='';locked=false;
+ $('bubble').innerHTML='';$('bubble').className='bubble empty';$('bubble').style.display='';$('ans').hidden=true;$('keys').innerHTML='';$('fb').textContent='';locked=false;
  sh.forEach(w=>{const b=document.createElement('button');b.className='w';b.textContent=w;b.onclick=()=>{if(locked)return;const tgt=b.parentNode.id==='keys'?$('bubble'):$('keys');tgt.appendChild(b);$('bubble').classList.toggle('empty',!$('bubble').children.length)};$('keys').appendChild(b)});
  $('sceneTag').textContent=`Sentence ${cur+1} of ${order.length}`;const im=$('scene');im.src=`images/dd-bonus-${order[cur]+1}.webp`;im.alt=BONUS.alts[order[cur]];im.style.animation='none';im.offsetWidth;im.style.animation='';if(order[cur+1]!==undefined)new Image().src=`images/dd-bonus-${order[cur+1]+1}.webp`;$('check').disabled=false;$('show').disabled=false;dots();startT();
 }
@@ -182,7 +268,7 @@ function finish(ok,shown){
  locked=true;stopT();$('check').disabled=true;$('show').disabled=true;res[cur]=ok?1:0;
  const s=BONUS.sentences[order[cur]];
  if(ok){score++;streak++;$('bubble').className='bubble good';$('fb').style.color='#15803d';$('fb').textContent=streak>=3?`🔥 ${streak} in a row!`:'Correct! ✓';confetti(streak>=3?120:60)}
- else{streak=0;$('bubble').className='bubble bad';$('bubble').innerHTML=s.split(' ').map(w=>`<span class="w">${w}</span>`).join('');$('fb').style.color='#b91c1c';$('fb').textContent=shown?'Here’s the answer.':'Not quite. Here’s the answer.'}
+ else{streak=0;$('bubble').className='bubble bad';if(!$('bubble').children.length)$('bubble').style.display='none';$('ans').textContent=s;$('ans').hidden=false;$('fb').style.color='#b91c1c';$('fb').textContent=shown?'Here’s the right order:':'Not quite. Here’s the right order:'}
  $('score').textContent=score;$('streak').textContent=streak;dots();
 }
 $('check').onclick=()=>{if(locked)return;if($('keys').children.length){$('fb').style.color='#b45309';$('fb').textContent='Use all the words first!';return}finish([...$('bubble').children].map(b=>b.textContent).join(' ')===BONUS.sentences[order[cur]])};
@@ -205,6 +291,81 @@ $('swGo').onclick=()=>{if(rounds>=2){$('siSwap').hidden=true;$('siSetup').hidden
 $('got').onclick=()=>{sc[player-1]++;$('s'+player).textContent=sc[player-1];$('fc').classList.add('flip');setTimeout(()=>{nextWord();$('fc').classList.remove('flip')},420)};
 $('skip').onclick=nextWord;
 $('help').onclick=()=>{$('hint').textContent='💡 '+word.h};
+
+{
+const DD=[
+{id:"desk",name:"The desk",sub:"Ji-ho studies at night",img:"desk",spots:{
+1:[{x:45,y:50,t:"The phone",g:["His phone sends him a","notification","every few minutes."],o:["notification","habit","rule","screen"],b:"He checks his phone instead of studying."},
+{x:84,y:39,t:"The laptop",g:["Ten open windows on his laptop are a big","distraction","."],o:["distraction","focus","rule","habit"],b:"He can't focus with so many windows open."},
+{x:88,y:62,t:"The cans",g:["Energy drinks late at night are a bad","habit","."],o:["habit","screen","notification","distraction"],b:"He is tired because he stays up late."},
+{x:52,y:74,t:"The textbook",g:["He can't","focus","on his book."],o:["focus","disconnect","boring","constant"],b:"His textbook is open but he isn't reading it."}],
+30:[{x:84,y:87,t:"The wooden box",g:["Putting his phone in a box is an","intentional","choice."],o:["intentional","boring","constant","distraction"],b:"He puts his phone away when he studies."},
+{x:44,y:88,t:"The laptop",g:["He closes his laptop to","disconnect","for a while."],o:["disconnect","notification","habit","screen"],b:"He only opens his laptop when he needs it."},
+{x:22,y:76,t:"The water",g:["Drinking water is a healthy new","habit","."],o:["habit","rule","screen","notification"],b:"He drinks water instead of energy drinks."},
+{x:56,y:74,t:"The book",g:["Now he can","focus","on his reading."],o:["focus","distraction","boring","constant"],b:"He enjoys studying more without his phone."}]}},
+{id:"dinner",name:"Family dinner",sub:"The Parks at the table",img:"dinner",spots:{
+1:[{x:25,y:47,t:"Dad’s phone",g:["Dad looks at his","screen","instead of his family."],o:["screen","rule","habit","focus"],b:"Nobody is talking at the dinner table."},
+{x:36,y:51,t:"The tablet",g:["The boy’s tablet is a","distraction","at dinner."],o:["distraction","rule","notification","focus"],b:"The boy is watching videos on his tablet."},
+{x:71,y:22,t:"The TV",g:["The TV is on, so there is","constant","noise."],o:["constant","intentional","boring","healthy"],b:"Nobody is watching the TV."},
+{x:59,y:67,t:"The food",g:["Dinner feels","boring","because nobody talks."],o:["boring","intentional","constant","useful"],b:"Their food is getting cold."}],
+30:[{x:90,y:47,t:"The basket",g:["Phones go in the basket. It’s a family","rule","."],o:["rule","screen","notification","habit"],b:"Nobody uses a phone at dinner."},
+{x:81,y:19,t:"The TV",g:["They turn off the TV to","disconnect","at dinner time."],o:["disconnect","notification","screen","boring"],b:"The TV stays off while they eat."},
+{x:50,y:77,t:"The drawing",g:["The girl draws instead of looking at a","screen","."],o:["screen","rule","habit","boring"],b:"The girl is drawing a picture."},
+{x:57,y:28,t:"Mom and Dad",g:["Dinner isn’t","boring","anymore. Everyone is talking."],o:["boring","constant","intentional","healthy"],b:"Mom and Dad are laughing together."}]}},
+{id:"bed",name:"Bedtime",sub:"Min-jun can’t sleep",img:"bed",spots:{
+1:[{x:31,y:26,t:"The clock",g:["Heavy phone use has been linked to less","sleep","."],o:["sleep","focus","screen","rule"],b:"It is two o'clock in the morning."},
+{x:50,y:30,t:"The phone",g:["The bright","screen","keeps him awake."],o:["screen","rule","habit","focus"],b:"He is still looking at his phone."},
+{x:25,y:62,t:"The laptop",g:["His laptop is another","distraction","in bed."],o:["distraction","rule","habit","boring"],b:"He has a laptop and a phone in bed."},
+{x:63,y:80,t:"The cable",g:["His phone is next to him all night, so the notifications are","constant","."],o:["constant","intentional","boring","useful"],b:"His phone is charging next to his pillow."}],
+30:[{x:16,y:15,t:"The clock",g:["Going to bed at 10:30 is a good","habit","."],o:["habit","distraction","screen","notification"],b:"He goes to bed earlier now."},
+{x:66,y:24,t:"The phone",g:["His new","rule",": the phone stays on the desk at night."],o:["rule","screen","notification","distraction"],b:"His phone is charging across the room."},
+{x:91,y:29,t:"The book",g:["Reading a book helps him","disconnect","before sleep."],o:["disconnect","notification","screen","constant"],b:"He reads a book instead of scrolling."},
+{x:20,y:51,t:"Asleep",g:["Turning off his phone was an","intentional","choice."],o:["intentional","boring","constant","notification"],b:"He is sleeping well tonight."}]}}];
+const $=id=>document.getElementById(id), shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let found={};try{found=JSON.parse(localStorage.getItem('ddFound')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('ddFound',JSON.stringify(found))}catch(e){}};
+let sc=0,day=1,act=null,hints=false;
+const side=()=>day<=15?1:30, key=(s,i)=>DD[sc].id+'-'+s+'-'+i, cnt=(k,s)=>DD[k].spots[s].filter((_,i)=>found[DD[k].id+'-'+s+'-'+i]).length;
+const total=()=>DD.reduce((n,_,k)=>n+cnt(k,1)+cnt(k,30),0);
+function tabs(){$('ddTabs').innerHTML=DD.map((d,k)=>`<button class="ddtab ${k===sc?'on':''}" data-k="${k}"><span class="th" style="background-image:url(images/dd-detox-${d.img}-1.webp)"></span><span><b>${d.name}</b><small>${d.sub}</small><em>${cnt(k,1)+cnt(k,30)} of 8 found</em></span></button>`).join('');
+ $('ddTabs').querySelectorAll('.ddtab').forEach(b=>b.onclick=()=>{sc=+b.dataset.k;act=null;setDay(1);load()});$('ddTotal').textContent=`${total()} / 24 found`}
+function load(){const d=DD[sc];$('imgA').src=`images/dd-detox-${d.img}-1.webp`;$('imgB').src=`images/dd-detox-${d.img}-30.webp`;$('imgA').alt=d.name+', day 1';$('imgB').alt=d.name+', day 30';tabs();draw();panel()}
+function setDay(v){day=v;$('day').value=v;$('imgB').style.opacity=(v-1)/29;$('dayPill').textContent='Day '+v;$('dayTag').textContent=v<=15?'DAY '+v+' · BEFORE':'DAY '+v+' · AFTER';draw()}
+function draw(){const s=side(),d=DD[sc];
+ $('marks').innerHTML=d.spots[s].map((p,i)=>{const f=found[key(s,i)],sel=act&&act.s===s&&act.i===i;return (f||sel||hints)?`<span class="mk ${sel?'sel':f?'done':'hint'}" style="left:${p.x}%;top:${p.y}%"></span>`:''}).join('');
+ [1,30].forEach(n=>{const c=cnt(sc,n);$('side'+n).textContent=`Day ${n} ${c}/4${c===4?' ✓':''}`;$('side'+n).classList.toggle('full',c===4)});
+ $('tip').textContent=s===1?'Day 1: tap something that is a problem.':'Day 30: tap something that changed.';
+ $('hintBtn').textContent=hints?'Hide hints':'Show hints'}
+function idle(){const s=side(),d=DD[sc];
+ return `<div class="ptop"><span>${d.name.toUpperCase()}</span><span>DAY ${s}</span></div><h3>${s===1?'What’s wrong on Day 1?':'What changed by Day 30?'}</h3>
+ <ol class="steps"><li>Slide between Day 1 and Day 30.</li><li>Tap the picture where you see ${s===1?'a problem':'a change'}.</li><li>Choose the word, then build the sentence.</li></ol>
+ <ul class="plist">${d.spots[s].map((p,i)=>found[key(s,i)]?`<li class="f"><span>✓</span>${p.t}</li>`:`<li><span>${i+1}</span>? ? ?</li>`).join('')}</ul>
+ ${cnt(sc,1)+cnt(sc,30)===8?`<div class="win">🏆 Scene complete! ${sc<2?'Try the next scene above.':'Try another scene.'}</div>`:cnt(sc,s)===4?`<div class="win">All found! ${s===1?'Slide to Day 30 →':'Now check Day 1.'}</div>`:''}`}
+function panel(){const P=$('panel');if(!act){P.innerHTML=idle();return}
+ const d=DD[sc],p=d.spots[act.s][act.i],img=`images/dd-detox-${d.img}-${act.s}.webp`;
+ const bx=Math.min(100,Math.max(0,(p.x/100-1/6)/(2/3)*100)),by=Math.min(100,Math.max(0,(p.y/100-.2)/.6*100));
+ let h=`<div class="ptop"><button id="pBack">← All spots</button><span>DAY ${act.s} · STEP ${act.step} OF 2</span></div><h3>${p.t}</h3><div class="crop" style="background-image:url(${img});background-position:${bx}% ${by}%"></div>`;
+ if(act.step===1){h+=`<div><b>Choose the word.</b></div><div class="gapline">${p.g[0]} <span class="blank" id="blank">&nbsp;</span>${/^[.,:;]/.test(p.g[2])?'':' '}${p.g[2]}</div><div class="opts">${shuf(p.o).map(o=>`<button class="opt">${o}</button>`).join('')}</div>`}
+ else if(act.step===2){h+=`<div><b>Now build the sentence. Tap the words.</b></div><div class="buildline" id="bl"></div><div class="ptiles" id="pt">${(()=>{const w=p.b.split(' ');let x=shuf(w);if(x.join(' ')===p.b)x=x.reverse();return x.map(t=>`<button class="pt">${t}</button>`).join('')})()}</div><div class="pact"><button class="btn pbtn" id="pCheck">Check</button><button class="btn pbtn2" id="pClear">Clear</button><button class="btn pbtn2" id="pShow">Show answer</button></div>`}
+ else{const done=cnt(sc,act.s)===4;h+=`<div class="buildline ok">${p.b}</div><div class="win">✓ Spot found!</div><div class="pact"><button class="btn pbtn" id="pNext">${done?(act.s===1?'Go to Day 30 →':'Back to spots'):'Find the next one →'}</button></div>`}
+ P.innerHTML=h;$('pBack').onclick=()=>{act=null;draw();panel()};
+ if(act.step===1)P.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(b.textContent===p.g[1]){$('blank').textContent=p.g[1];$('blank').classList.add('ok');P.querySelectorAll('.opt').forEach(x=>x.disabled=true);setTimeout(()=>{act.step=2;panel()},700)}else{b.classList.add('no');b.disabled=true}});
+ if(act.step===2){const bl=$('bl'),pt=$('pt');P.querySelectorAll('.pt').forEach(b=>b.onclick=()=>{(b.parentNode===pt?bl:pt).appendChild(b);bl.classList.remove('no')});
+  $('pClear').onclick=()=>{[...bl.children].forEach(b=>pt.appendChild(b));bl.classList.remove('no')};
+  const win=()=>{found[key(act.s,act.i)]=1;save();act.step=3;tabs();draw();panel();if(window.confetti)confetti(70)};
+  $('pCheck').onclick=()=>{if(pt.children.length){bl.classList.add('no');return}[...bl.children].map(b=>b.textContent).join(' ')===p.b?win():bl.classList.add('no')};
+  $('pShow').onclick=()=>{bl.innerHTML=p.b.split(' ').map(t=>`<button class="pt">${t}</button>`).join('');pt.innerHTML='';setTimeout(win,900)}}
+ if(act.step===3)$('pNext').onclick=()=>{const s=act.s,done=cnt(sc,s)===4;act=null;if(done&&s===1)slideTo(30);else{draw();panel()}}}
+function slideTo(t){const f=day,st=performance.now();(function a(n){const k=Math.min(1,(n-st)/450);setDay(Math.round(f+(t-f)*k));if(k<1)requestAnimationFrame(a);else{act=null;panel()}})(st)}
+$('day').oninput=e=>{const o=side();setDay(+e.target.value);if(side()!==o){act=null;panel()}};
+$('day').onchange=e=>{const v=+e.target.value;if(v>1&&v<30)slideTo(v<=15?1:30)};
+$('hintBtn').onclick=()=>{hints=!hints;draw()};
+$('stage').onclick=e=>{const r=$('stage').getBoundingClientRect(),x=(e.clientX-r.left)/r.width*100,y=(e.clientY-r.top)/r.height*100,s=side(),sp=DD[sc].spots[s];
+ let best=-1,bd=1e9;sp.forEach((p,i)=>{const dd=Math.hypot((p.x-x)*r.width,(p.y-y)*r.height)/100;if(dd<bd){bd=dd;best=i}});
+ if(bd<r.width*.085){act={s,i:best,step:found[key(s,best)]?3:1};draw();panel();if(innerWidth<900)$('panel').scrollIntoView({behavior:'smooth',block:'start'})}
+ else{const m=document.createElement('span');m.className='miss';m.textContent='✕';m.style.left=x+'%';m.style.top=y+'%';$('stage').appendChild(m);setTimeout(()=>m.remove(),1000);$('tip').textContent='Nothing there. Try another spot!'}};
+load();setDay(1);
+}
 </script>
 </body>
 </html>
