@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Waste Bonus Games (C1–C2) | Perspective English</title>
+<meta name="description" content="Three free bonus games for the Food Waste ESL lesson. No sign-up.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Open+Sans:wght@400;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1a2a5e;--deep:#0f1a3d;--gold:#ffd54a;--good:#22c55e;--bad:#ef4444;--p1:#38bdf8;--p2:#f472b6;--display:"Playfair Display",Georgia,serif;--body:"Open Sans",Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:var(--body);color:#fff;background:var(--deep);-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+.bg{position:fixed;inset:0;background:url(images/fw-menu.webp) center/cover;filter:blur(6px) brightness(.45);transform:scale(1.05);z-index:-1}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,61,.55),rgba(15,26,61,.92))}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;max-width:900px;margin:0 auto}
+.brand{font-family:var(--display);letter-spacing:5px;font-size:16px}
+.top a{color:#fff;font-size:14px;opacity:.85}
+.screen{display:none;max-width:900px;margin:0 auto;padding:6px 18px 40px}
+.screen.on{display:block;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:800}
+.title{font-family:var(--display);font-size:clamp(36px,8vw,60px);line-height:1.05;margin:8px 0 10px}
+.lead{font-size:17px;opacity:.9;max-width:560px;line-height:1.5}
+.games{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.hero{position:relative;border-radius:24px;overflow:hidden;min-height:340px;display:flex;align-items:flex-end;box-shadow:0 18px 50px rgba(0,0,0,.5);margin-top:6px}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,61,.05) 0%,rgba(15,26,61,.6) 50%,rgba(15,26,61,.96) 100%)}
+.hero .txt{position:relative;z-index:1;padding:28px}
+.gcard{position:relative;border:0;border-radius:22px;padding:0;overflow:hidden;cursor:pointer;text-align:left;color:#fff;display:flex;flex-direction:column;background:#1a2a5e;box-shadow:0 14px 40px rgba(0,0,0,.45);transition:transform .15s;font-family:var(--body)}
+.gcard:hover{transform:translateY(-4px)}
+.gcard .ph{display:block;aspect-ratio:16/10;background-size:cover;background-position:center;transition:transform .4s}.gcard:hover .ph{transform:scale(1.04)}
+.g2{background:linear-gradient(135deg,#0369a1,#0c4a6e)}.g1{background:linear-gradient(135deg,#a16207,#713f12)}.feat{background:linear-gradient(135deg,#15803d,#14532d)}
+.gcard .inner{position:relative;padding:18px 22px 22px;display:flex;flex-direction:column;flex:1}
+.badge{display:inline-block;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:800;letter-spacing:1px;;position:absolute;top:14px;left:14px;z-index:1;background:rgba(15,26,61,.6)}
+.gcard h2{font-family:var(--display);font-size:30px;margin:0 0 6px}
+.gcard p{margin:0 0 14px;opacity:.9;font-size:15px}
+.play{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--deep);font-weight:800;border-radius:999px;padding:10px 18px;align-self:flex-start}
+.hud{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 0 14px}
+.back{background:rgba(255,255,255,.14);border:0;color:#fff;border-radius:999px;padding:9px 14px;font-weight:700;cursor:pointer;min-height:40px;font-family:var(--body)}
+.pill{background:rgba(255,255,255,.14);border-radius:999px;padding:8px 14px;font-weight:800;font-size:14px}
+.dots{display:flex;gap:6px;justify-content:center;margin:4px 0 16px}
+.dot{width:26px;height:6px;border-radius:6px;background:rgba(255,255,255,.22)}
+.dot.ok{background:var(--good)}.dot.no{background:var(--bad)}.dot.now{background:var(--gold)}
+.phone{max-width:420px;margin:0 auto;background:#0b1229;border-radius:38px;padding:14px;box-shadow:0 24px 60px rgba(0,0,0,.6),inset 0 0 0 2px rgba(255,255,255,.08)}
+.pscreen{background:linear-gradient(180deg,#eef2fb,#dfe6f5);border-radius:28px;min-height:430px;padding:16px 14px;color:#1a2a5e;display:flex;flex-direction:column}
+.chathead{display:flex;align-items:center;gap:10px;border-bottom:1px solid #c9d3ea;padding-bottom:10px;margin-bottom:12px}
+.avatar{width:36px;height:36px;border-radius:50%;background:url(images/fw-menu.webp) center/cover;border:2px solid #fff}
+.chathead b{font-size:15px}.chathead span{font-size:12px;color:#5b6785;display:block}
+.prompt{align-self:flex-start;background:#fff;border-radius:18px 18px 18px 4px;padding:10px 14px;font-size:15px;max-width:85%;box-shadow:0 2px 6px rgba(26,42,94,.08)}
+.bubble{align-self:flex-end;margin-top:12px;background:var(--navy);color:#fff;border-radius:18px 18px 4px 18px;padding:10px;min-height:52px;min-width:60%;max-width:100%;display:flex;flex-wrap:wrap;gap:6px;transition:background .25s}
+.bubble.empty::before{content:"Note to self: …";opacity:.55;font-size:14px;padding:4px}
+.bubble.good{background:var(--good)}.bubble.bad{background:var(--bad);animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.bubble .w{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:10px;padding:7px 10px;font-size:16px;font-weight:700;cursor:pointer;font-family:var(--body)}
+.keys{margin-top:auto;padding-top:16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.keys .w{background:#fff;color:var(--navy);border:0;border-radius:12px;padding:10px 13px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 0 #b8c3de;min-height:44px;transition:transform .1s;font-family:var(--body)}
+.keys .w:active{transform:translateY(2px);box-shadow:0 1px 0 #b8c3de}
+.ans{align-self:flex-start;background:#22c55e;color:#fff;border-radius:18px 18px 18px 4px;padding:10px 14px;font-weight:700;font-size:17px;line-height:1.4;max-width:95%;box-shadow:0 2px 6px rgba(26,42,94,.12);animation:in .3s ease}
+.ans::before{content:"✓ ";font-weight:800}
+.fb{text-align:center;min-height:24px;font-weight:800;margin-top:10px;font-size:15px}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.btn{border:0;border-radius:999px;padding:12px 22px;font-weight:800;font-size:15px;cursor:pointer;min-height:46px;font-family:var(--body)}
+.btn.gold{background:var(--gold);color:var(--deep)}
+.btn.glass{background:rgba(255,255,255,.16);color:#fff}
+.btn:disabled{opacity:.35;cursor:default}
+.toggle{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:14px;font-size:14px;opacity:.9}
+.players{display:flex;gap:12px;justify-content:center}
+.pl{flex:1;max-width:190px;border-radius:18px;padding:10px;text-align:center;background:rgba(255,255,255,.1);border:3px solid transparent;transition:all .2s}
+.pl b{display:block;font-size:34px;line-height:1}
+.pl.p1.turn{border-color:var(--p1);background:rgba(56,189,248,.18)}
+.pl.p2.turn{border-color:var(--p2);background:rgba(244,114,182,.18)}
+.ringwrap{position:relative;width:110px;height:110px;margin:14px auto 6px}
+.ringwrap svg{transform:rotate(-90deg)}
+.ringwrap .num{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800}
+.flash{perspective:1000px;max-width:520px;margin:10px auto 0}
+.fc{position:relative;height:230px;transition:transform .45s;transform-style:preserve-3d}
+.fc.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.front{background:#fff;color:var(--navy)}
+.back2{background:linear-gradient(135deg,#7c3aed,#db2777);transform:rotateY(180deg)}
+.dont{font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:800;color:#8a93ad}
+.word{font-family:var(--display);font-size:clamp(38px,9vw,58px);line-height:1.05;margin:8px 0}
+.hint{font-size:15px;color:#5b6785;min-height:22px}
+.center{text-align:center}
+.bigmsg{font-family:var(--display);font-size:clamp(30px,7vw,44px);margin:20px 0 8px}
+canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
+.foot{max-width:900px;margin:0 auto;padding:0 18px 30px;font-size:14px;opacity:.85}
+.foot a{color:var(--gold)}
+.sbwrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center}
+.scene{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/2;box-shadow:0 18px 50px rgba(0,0,0,.5);background:#0b1229}
+.scene img{width:100%;height:100%;object-fit:cover;display:block;animation:in .4s ease}
+.scene .tag{position:absolute;left:14px;top:14px;background:rgba(15,26,61,.7);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:800}
+.siimg{max-width:560px;margin:10px auto 0;border-radius:22px;overflow:hidden;aspect-ratio:3/2;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.siimg img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:860px){.sbwrap{grid-template-columns:1fr;gap:14px}.scene{aspect-ratio:16/9}.pscreen{min-height:340px}}
+@media(max-width:640px){.games{grid-template-columns:1fr}.hero{min-height:360px}.hero .kick{font-size:11px;letter-spacing:2px}.hero .txt{padding:20px}}
+
+
+
+.lv{display:flex;gap:6px;flex-wrap:wrap}.lv a{color:#fff;font-weight:800;font-size:12px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:5px 10px}.lv a.on{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.top{flex-wrap:wrap;gap:8px}
+@media(max-width:520px){.brand{display:none}}
+/* Postcards look */
+#sb .phone{background:#fff;border-radius:4px;padding:10px;transform:rotate(1.2deg);box-shadow:0 24px 60px rgba(0,0,0,.55)}
+#sb .pscreen{border-radius:4px;background:#fffbea repeating-linear-gradient(180deg,transparent 0 38px,rgba(26,42,94,.08) 38px 40px);color:#1e3a8a}
+#sb .chathead{justify-content:space-between;border-bottom:2px solid rgba(26,42,94,.15)}
+#sb .chathead b{font-family:Caveat,cursive;font-size:32px;line-height:1.1;color:#15803d}
+.stamp{width:62px;height:74px;flex:none;background:url(images/fw-menu.webp) center/cover;border:5px solid #fff;outline:2px dashed #cbb88f;transform:rotate(4deg);box-shadow:0 2px 6px rgba(0,0,0,.2)}
+#sb .bubble{align-self:stretch;background:transparent;color:#1e3a8a;border-radius:8px;border:2px dashed rgba(26,42,94,.2);min-height:70px}
+#sb .bubble .w{background:transparent;color:#1e3a8a;font-family:Caveat,cursive;font-size:27px;padding:0 4px}
+#sb .bubble.good{background:#dcfce7;border-color:#22c55e}#sb .bubble.bad{background:#fee2e2;border-color:#ef4444}
+#sb .bubble.empty::before{font-family:Caveat,cursive;font-size:24px;color:#94a3b8}
+#sb .ans{font-family:Caveat,cursive;font-size:26px;font-weight:700}
+#sb .keys .w{background:#1a2a5e;color:#fff;box-shadow:0 3px 0 #0b1229}
+#sb .scene{border:12px solid #fff;border-radius:6px;transform:rotate(-1.5deg)}
+#sb .scene .tag{left:8px;top:8px}
+
+/* Notification Rush */
+.nrwrap{display:grid;grid-template-columns:minmax(0,420px) minmax(0,280px);gap:28px;justify-content:center;align-items:start}
+.nphone{background:#0b1229;border-radius:44px;padding:12px;box-shadow:0 28px 70px rgba(0,0,0,.65),inset 0 0 0 2px rgba(255,255,255,.1)}
+.nscreen{position:relative;height:min(740px,calc(100vh - 140px));min-height:600px;border-radius:34px;overflow:hidden;background:url(images/fw-fridge.webp) center/cover;display:flex;flex-direction:column;padding:12px 14px 16px}
+.nscreen::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,45,.35),rgba(10,18,45,.15) 35%,rgba(10,18,45,.85));pointer-events:none}
+.nscreen>*{position:relative}
+.nstatus{display:flex;justify-content:space-between;font-weight:800;font-size:14px;padding:2px 10px}
+.nbat{display:flex;align-items:center;gap:6px}
+.batt{width:28px;height:13px;border:2px solid #fff;border-radius:4px;padding:1px;position:relative}
+.batt.strain{width:70px}.batt.strain::after{display:none}
+.batt::after{content:"";position:absolute;right:-5px;top:3px;width:3px;height:5px;background:#fff;border-radius:0 2px 2px 0}
+#nBat{display:block;height:100%;width:100%;background:#22c55e;border-radius:1px;transition:width .4s,background .4s}
+.nclock{font-size:72px;font-weight:300;text-align:center;line-height:1;margin-top:18px;letter-spacing:-2px;text-shadow:0 2px 20px rgba(0,0,0,.4)}
+.ndate{text-align:center;font-weight:700;font-size:15px;opacity:.9;margin-bottom:14px}
+.nstage{flex:1;position:relative}
+.notif{position:absolute;left:0;right:0;top:0;background:rgba(255,255,255,.93);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#0f172a;border-radius:20px;padding:12px 14px 14px;box-shadow:0 12px 30px rgba(0,0,0,.35);animation:nin .45s cubic-bezier(.2,1.3,.4,1)}
+@keyframes nin{from{transform:translateY(-120%) scale(.9);opacity:0}}
+.notif.out{animation:nout .45s forwards}.notif.outl{animation:noutl .5s forwards}
+@keyframes nout{to{transform:translateX(120%);opacity:0}}@keyframes noutl{to{transform:translateY(40px) scale(.9);opacity:0}}
+.notif.ok{box-shadow:0 0 0 4px #22c55e,0 12px 30px rgba(0,0,0,.35)}.notif.no{box-shadow:0 0 0 4px #ef4444,0 12px 30px rgba(0,0,0,.35);animation:shake .35s}
+.nhead{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.nav{width:38px;height:38px;border-radius:11px;flex:none;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center}
+.nav.round{border-radius:50%}
+.nhead b{font-size:15px;display:block}.nhead small{font-size:12px;color:#64748b}
+.nhead .now{margin-left:auto;font-size:12px;color:#64748b;align-self:flex-start}
+.nmsg{font-size:17px;line-height:1.4}
+.nmsg q{font-weight:700}.nmsg .gap{display:inline-block;min-width:70px;border-bottom:3px solid #94a3b8;text-align:center;font-weight:800;color:#0f766e}
+.nwhy{margin-top:8px;font-size:14px;color:#334155;background:#f1f5f9;border-radius:10px;padding:8px 10px}
+.nbar{height:5px;border-radius:5px;background:#e2e8f0;margin-top:10px;overflow:hidden}.nbar i{display:block;height:100%;background:#0ea5e9;width:100%}
+.nbar i.low{background:#ef4444}
+.nkeys{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nk{min-height:54px;border:0;border-radius:16px;background:rgba(255,255,255,.92);color:#0f172a;font-weight:800;font-size:17px;cursor:pointer;font-family:var(--body);box-shadow:0 4px 0 rgba(0,0,0,.25);transition:transform .08s}
+.nk:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.nk.right{background:#22c55e;color:#fff}.nk.wrong{background:#ef4444;color:#fff}
+.nk.t{background:#22c55e;color:#fff}.nk.f{background:#ef4444;color:#fff}
+.nover{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;padding:26px;background:rgba(10,18,45,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);text-align:center;z-index:5}
+.nover.on{display:flex;animation:in .35s ease}
+.nover h2{font-family:var(--display);font-size:40px;margin:6px 0}
+.nover p{margin:6px 0;opacity:.95}
+.nbig{font-size:64px;line-height:1}
+.nstats{display:flex;justify-content:center;gap:10px;margin:12px 0}
+.nstats span{background:rgba(255,255,255,.14);border-radius:12px;padding:8px 12px;font-weight:800}
+.nrev{text-align:left;max-height:200px;overflow:auto;background:rgba(255,255,255,.1);border-radius:12px;padding:8px 12px;font-size:14px;margin:8px 0}
+.nrev div{padding:5px 0;border-bottom:1px solid rgba(255,255,255,.12)}.nrev b{color:var(--gold)}
+.nside{background:rgba(255,255,255,.1);border-radius:20px;padding:18px 20px;backdrop-filter:blur(6px)}
+.nside h3{font-family:var(--display);font-size:24px;margin:0 0 8px}.nside ol{padding-left:20px;line-height:1.7;margin:0}
+.nbest{margin-top:14px;font-size:15px}
+@media(max-width:760px){.nrwrap{grid-template-columns:1fr}.nside{display:none}.nphone{border-radius:36px;padding:8px}.nscreen{border-radius:28px;height:calc(100svh - 120px);min-height:560px}.nclock{font-size:58px;margin-top:10px}}
+
+/* Detox Days */
+.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);background:linear-gradient(135deg,#0f766e,#14532d)}
+.feat .ph{aspect-ratio:auto;min-height:240px;position:relative}
+.feat .ph::after{display:none}
+.feat .ph::before{display:none;content:"";position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;z-index:1;box-shadow:0 0 12px rgba(0,0,0,.5)}
+.feat h2{font-size:34px}
+.new{display:inline-block;background:var(--gold);color:var(--deep);font-size:11px;font-weight:800;letter-spacing:1px;border-radius:6px;padding:3px 8px;margin-bottom:8px;align-self:flex-start}
+.ddhead h1{font-family:var(--display);font-size:clamp(30px,6vw,44px);margin:0}
+.ddhead p{margin:4px 0 14px;opacity:.9}
+.ddtabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.ddtab{display:flex;gap:12px;align-items:center;background:#fff;color:var(--navy);border:3px solid transparent;border-radius:16px;padding:8px;cursor:pointer;text-align:left;font-family:var(--body)}
+.ddtab.on{border-color:#14b8a6}
+.ddtab .th{width:78px;height:52px;border-radius:10px;background-size:cover;background-position:center;flex:none}
+.ddtab b{display:block;font-size:16px}.ddtab small{display:block;color:#5b6785;font-size:13px}.ddtab em{display:block;font-style:normal;color:#0f766e;font-weight:800;font-size:13px}
+.ddmain{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+.stage{position:relative;aspect-ratio:3/2;border-radius:18px;overflow:hidden;cursor:crosshair;box-shadow:0 18px 50px rgba(0,0,0,.5);background:#0b1229;user-select:none;-webkit-user-select:none}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.daytag{position:absolute;left:12px;top:12px;background:rgba(15,26,61,.75);border-radius:8px;padding:5px 10px;font-weight:800;font-size:13px;letter-spacing:1px;z-index:3}
+.mk{position:absolute;width:13%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;z-index:2;pointer-events:none;transition:opacity .3s}
+.mk.hint{border:3px dashed #ffd54a;animation:pulse 1.4s infinite}
+.mk.done{border:4px solid #22c55e;background:rgba(34,197,94,.18)}
+.mk.done::after{content:"✓";position:absolute;right:-6px;top:-6px;width:28px;height:28px;border-radius:50%;background:#22c55e;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:16px}
+.mk.sel{border:4px solid #fff;box-shadow:0 0 0 4px rgba(20,184,166,.8)}
+@keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.08);opacity:.6}}
+.miss{position:absolute;transform:translate(-50%,-50%);z-index:3;color:#fff;background:rgba(239,68,68,.9);border-radius:50%;width:34px;height:34px;display:flex;align-items:center;justify-content:center;font-weight:800;animation:fadeout 1s forwards;pointer-events:none}
+@keyframes fadeout{to{opacity:0;transform:translate(-50%,-90%)}}
+.wl{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px;background:#fff;z-index:2;box-shadow:0 0 12px rgba(0,0,0,.6);display:none;pointer-events:none}
+.mode{display:inline-flex;border:2px solid #0f766e;border-radius:10px;overflow:hidden}.mode button{border:0;background:#fff;color:#0f766e;font-weight:800;padding:7px 12px;cursor:pointer;font-family:var(--body);min-height:36px}.mode button.on{background:#0f766e;color:#fff}
+.slbar{background:#fff;color:var(--navy);border-radius:18px;padding:14px 16px;margin-top:12px}
+.slrow{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:13px;gap:8px}
+.daypill{background:#e8edfb;border-radius:999px;padding:6px 18px;font-size:20px}
+#day{width:100%;margin:12px 0 8px;-webkit-appearance:none;appearance:none;height:10px;border-radius:10px;background:linear-gradient(90deg,#b45309,#14b8a6);outline:none}
+#day::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:#fff;border:4px solid var(--navy);cursor:grab}
+#day::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:4px solid var(--navy);cursor:grab}
+.slfoot{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px}
+.side{border:2px solid #cbd5e1;border-radius:999px;padding:4px 10px;font-weight:800;color:#64748b}
+.side.full{border-color:#22c55e;color:#15803d;background:#dcfce7}
+.tip{flex:1;min-width:150px;color:#475569}
+.sm{padding:8px 14px;min-height:38px;font-size:13px}
+.slbar .glass{background:#eef2ff;color:var(--navy)}
+.panel{background:#fff;color:var(--navy);border-radius:18px;padding:18px;min-height:300px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.panel h3{font-family:var(--display);font-size:26px;margin:4px 0 10px}
+.ptop{display:flex;justify-content:space-between;font-size:12px;font-weight:800;letter-spacing:1px;color:#64748b;gap:8px}
+.ptop button{background:none;border:0;color:#0f766e;font-weight:800;cursor:pointer;padding:0;font-size:13px;font-family:var(--body)}
+.crop{height:150px;border-radius:12px;background-repeat:no-repeat;background-size:300%;margin-bottom:12px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+.gapline{font-size:18px;line-height:1.9;margin:6px 0 12px}
+.blank{display:inline-block;min-width:110px;border-bottom:3px solid #94a3b8;text-align:center;font-weight:800;color:#0f766e}
+.blank.ok{border-color:#22c55e;background:#dcfce7;border-radius:6px 6px 0 0}
+.opts,.ptiles{display:flex;flex-wrap:wrap;gap:8px}
+.opt,.pt{background:#fff;border:2px solid #cbd5e1;border-radius:12px;padding:9px 14px;font-weight:800;font-size:16px;color:var(--navy);cursor:pointer;min-height:44px;font-family:var(--body)}
+.opt.no{border-color:#ef4444;color:#ef4444;animation:shake .35s}.opt:disabled{opacity:.45}
+.buildline{min-height:56px;border:2px dashed #cbd5e1;border-radius:12px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.buildline.ok{border:2px solid #22c55e;background:#dcfce7}.buildline.no{border-color:#ef4444;animation:shake .35s}
+.buildline .pt{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pact{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.pact .btn{min-height:42px;padding:10px 18px}
+.pbtn{background:#0f766e;color:#fff}.pbtn2{background:#eef2ff;color:var(--navy)}
+.plist{list-style:none;padding:0;margin:10px 0 0}
+.plist li{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid #e2e8f0;font-weight:700}
+.plist li span{width:26px;height:26px;border-radius:50%;background:#e2e8f0;display:flex;align-items:center;justify-content:center;font-size:13px;flex:none}
+.plist li.f span{background:#22c55e;color:#fff}
+.steps{padding-left:20px;line-height:1.7;margin:8px 0}
+.win{background:#dcfce7;border-radius:12px;padding:12px;font-weight:800;color:#15803d;margin-top:10px}
+@media(max-width:900px){.ddmain{grid-template-columns:1fr}.feat{grid-template-columns:1fr}.feat .ph{aspect-ratio:16/10;min-height:0}}
+@media(max-width:640px){.ddtabs{grid-template-columns:1fr 1fr;gap:6px}.ddtab{flex-direction:column;align-items:stretch;gap:4px;padding:5px}.ddtab .th{width:100%;height:56px}.ddtab small{display:none}.ddtab b{font-size:13px}.ddtab em{font-size:11px}.mk{width:17%}.slrow span:not(.daypill){font-size:11px}}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<canvas id="conf"></canvas>
+<div class="top"><span class="brand">PERSPECTIVE</span><nav class="lv"><a href="food-waste-bonus-games-a1-a2.html">A1–A2</a><a href="food-waste-bonus-games.html">B1–B2</a><a href="food-waste-bonus-games-c1-c2.html" class="on">C1–C2</a></nav><a href="food-waste-practice-room-c1-c2.html">← Practice Room</a></div>
+
+<section class="screen on" id="menu">
+<div class="hero"><img src="images/fw-menu.webp" alt="A farmers market stall piled with fresh vegetables"><div class="txt">
+<div class="kick">Bonus games · Food Waste · C1–C2</div>
+<div class="title">Ready to play?</div>
+<div class="lead">Three games with the words and sentences from this lesson. Free, no sign-up.</div></div></div>
+<div class="games">
+<button class="gcard feat" data-go="dd"><span class="ph" style="background-image:url(images/fw-fridge.webp)"></span><span class="badge">🔍 SOLO OR CLASS · 10 MIN</span><span class="inner"><span class="new">NEW</span><h2>Spot the Waste</h2><p>Search a fridge and a supermarket for food that could be wasted. Tap it, then answer with the lesson’s words.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+<button class="gcard g2" data-go="nr"><span class="ph" style="background-image:url(images/fw-1.webp)"></span><span class="badge">🧊 SOLO · 5 MIN</span><span class="inner"><h2>Fridge Rescue</h2><p>15 foods are about to spoil. Answer each one before its timer runs out, or it goes in the bin.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+<button class="gcard g1" data-go="sb"><span class="ph" style="background-image:url(images/fw-8.webp)"></span><span class="badge">📝 SOLO · 5 MIN</span><span class="inner"><h2>Kitchen Notes</h2><p>Write 7 handwritten kitchen notes about food waste, one word at a time.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+</div>
+</section>
+
+<section class="screen" id="sb">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">🔥 Streak <span id="streak">0</span></span><span class="pill">⭐ <span id="score">0</span>/7</span></div>
+<div class="dots" id="dots"></div>
+<div class="sbwrap"><div class="scene"><img id="scene" src="images/fw-7.webp" alt=""><span class="tag" id="sceneTag">Sentence 1 of 7</span></div>
+<div class="phone"><div class="pscreen">
+<div class="chathead"><div><b id="pcPlace">Kitchen note</b><span>Write the note. Tap the words in order.</span></div><span class="stamp"></span></div>
+
+<div class="bubble empty" id="bubble"></div>
+<div class="fb" id="fb"></div>
+<div class="ans" id="ans" hidden></div>
+<div class="keys" id="keys"></div>
+</div></div></div>
+<div class="actions"><button class="btn gold" id="check">Send ➤</button><button class="btn glass" id="show">Show answer</button><button class="btn glass" id="next">Next →</button></div>
+<label class="toggle"><input type="checkbox" id="hard"> ⏱️ Challenge mode: 30 seconds a sentence <span id="tm"></span></label>
+</section>
+
+<section class="screen" id="nr">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">⭐ <span id="nrScore">0</span></span><span class="pill">🔥 <span id="nrCombo">×1</span></span><span class="pill"><span id="nrProg">0</span>/15</span></div>
+<div class="nrwrap">
+<div class="nphone"><div class="nscreen" id="nscreen">
+<div class="nstatus"><span id="nTime">10:30</span><span class="nbat"><span id="nBatTxt">Bin 0%</span><span class="batt strain"><span id="nBat"></span></span></span></div>
+<div class="nclock" id="nClock">10:30</div><div class="ndate">Sunday night · Food Waste</div>
+<div class="nstage" id="nStage"></div>
+<div class="nkeys" id="nKeys"></div>
+<div class="nover" id="nOver"></div>
+</div></div>
+<aside class="nside"><h3>How to play</h3><ol><li>A food in your fridge asks you a question.</li><li>Tap the right answer before its timer runs out.</li><li>Each miss puts <b>25%</b> more food in the bin.</li><li>Rescue all 15 foods to save your fridge!</li></ol><div class="nbest">Best score: <b id="nBest">–</b></div></aside>
+</div>
+</section>
+
+<section class="screen" id="dd">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill" id="ddTotal">0 / 12 found</span></div>
+<div class="ddhead"><h1>Spot the Waste</h1><p>Search the fridge and the supermarket. Tap food that could be wasted, then answer with the lesson’s words.</p></div>
+<div class="ddtabs" id="ddTabs"></div>
+<div class="ddmain">
+<div>
+<div class="stage" id="stage"><img id="imgA" alt=""><span class="daytag" id="dayTag">🔍 Tap the waste</span><img id="imgB" alt="" style="display:none"><div id="marks"></div></div>
+<div class="slbar">
+<div class="slfoot"><span class="side" id="side1">0/6 found</span><span class="tip" id="tip"></span><button class="btn glass sm" id="hintBtn">Show hints</button></div>
+</div>
+</div>
+<div class="panel" id="panel"></div>
+</div>
+</section>
+
+<div class="foot">These games use the language from the <a href="food-waste-esl-lesson-c1-c2.html">Food Waste lesson</a>. Want the article, audio, worksheet, slides and teacher guide? <a href="food-waste-esl-lesson-c1-c2.html#buy">See the full lesson →</a></div>
+
+<script>
+const BONUS={
+ sentences:["Twenty tonnes of edible carrots are plowed back into the soil.", "When in doubt, I err on the side of caution and throw it out.", "Retailers must be held accountable for what they discard.", "One family’s savings are just a drop in the ocean.", "For years, inspectors turned a blind eye to the waste.", "Many shoppers misread date labels and bin food that is perfectly safe.", "The risk is that each side simply shifts the blame onto the other."],
+ imgs:[7, 3, 2, 8, 6, 1, 5],
+ places:["Farm note", "Dinner note", "Shopping note", "Freezer note", "Planet note", "Kitchen note", "Market note"],
+ alts:["A tractor plowing carrots back into a field", "Leftover food being scraped into a bin", "A shopper picks up discounted bread", "A family freezing leftovers and extra bread", "Seagulls over a landfill full of food waste", "Milk, salad and vegetables on a sunny kitchen counter", "A crate of bruised apples"],
+ words:[],
+ challenge:[{w:"go cold turkey",h:"to stop something suddenly and completely"},{w:"by design",h:"done on purpose, planned that way"},{w:"a quick fix",h:"an easy answer that only helps for a short time"},{w:"treat the symptoms",h:"to deal with the signs of a problem, not the cause"},{w:"strike a balance",h:"to find a middle way between two things"}]
+};
+const $=id=>document.getElementById(id);
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo(0,0);if(id!=='sb')stopT();if(id!=='nr')nrStop()}
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+const cv=$('conf'),cx=cv.getContext('2d');let parts=[];function size(){cv.width=innerWidth;cv.height=innerHeight}size();addEventListener('resize',size);
+function confetti(n=80){const c=['#ffd54a','#22c55e','#38bdf8','#f472b6','#fff'],start=!parts.length;for(let i=0;i<n;i++)parts.push({x:innerWidth/2,y:innerHeight/2.2,vx:(Math.random()-.5)*14,vy:Math.random()*-12-4,s:Math.random()*7+4,c:c[i%5],r:Math.random()*6,l:90});if(start)tick()}
+function tick(){cx.clearRect(0,0,cv.width,cv.height);parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.45;p.l--;p.r+=.2;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);cx.restore()});parts=parts.filter(p=>p.l>0);if(parts.length)requestAnimationFrame(tick);else cx.clearRect(0,0,cv.width,cv.height)}
+let order=shuffle(BONUS.sentences.map((_,i)=>i)),cur=0,score=0,streak=0,locked=false,res=[],T=null,left=30;
+function dots(){$('dots').innerHTML=order.map((_,i)=>`<span class="dot ${res[i]===1?'ok':res[i]===0?'no':i===cur?'now':''}"></span>`).join('')}
+function render(){
+ const s=BONUS.sentences[order[cur]],tk=s.split(' ');let sh=shuffle(tk);if(sh.join(' ')===s)sh=sh.reverse();
+ $('bubble').innerHTML='';$('bubble').className='bubble empty';$('bubble').style.display='';$('ans').hidden=true;$('keys').innerHTML='';$('fb').textContent='';locked=false;
+ sh.forEach(w=>{const b=document.createElement('button');b.className='w';b.textContent=w;b.onclick=()=>{if(locked)return;const tgt=b.parentNode.id==='keys'?$('bubble'):$('keys');tgt.appendChild(b);$('bubble').classList.toggle('empty',!$('bubble').children.length)};$('keys').appendChild(b)});
+ $('sceneTag').textContent=`Sentence ${cur+1} of ${order.length}`;const im=$('scene');im.src=`images/fw-${BONUS.imgs[order[cur]]}.webp`;$('pcPlace').textContent=BONUS.places[order[cur]];im.alt=BONUS.alts[order[cur]];im.style.animation='none';im.offsetWidth;im.style.animation='';if(order[cur+1]!==undefined)new Image().src=`images/fw-${BONUS.imgs[order[cur+1]]}.webp`;$('check').disabled=false;$('show').disabled=false;dots();startT();
+}
+function finish(ok,shown){
+ locked=true;stopT();$('check').disabled=true;$('show').disabled=true;res[cur]=ok?1:0;
+ const s=BONUS.sentences[order[cur]];
+ if(ok){score++;streak++;$('bubble').className='bubble good';$('fb').style.color='#15803d';$('fb').textContent=streak>=3?`🔥 ${streak} in a row!`:'Correct! ✓';confetti(streak>=3?120:60)}
+ else{streak=0;$('bubble').className='bubble bad';if(!$('bubble').children.length)$('bubble').style.display='none';$('ans').textContent=s;$('ans').hidden=false;$('fb').style.color='#b91c1c';$('fb').textContent=shown?'Here’s the right order:':'Not quite. Here’s the right order:'}
+ $('score').textContent=score;$('streak').textContent=streak;dots();
+}
+$('check').onclick=()=>{if(locked)return;if($('keys').children.length){$('fb').style.color='#b45309';$('fb').textContent='Use all the words first!';return}finish([...$('bubble').children].map(b=>b.textContent).join(' ')===BONUS.sentences[order[cur]])};
+$('show').onclick=()=>{if(!locked)finish(false,true)};
+$('next').onclick=()=>{if(cur<order.length-1){cur++;render();return}stopT();$('keys').innerHTML='';$('bubble').className='bubble good';$('bubble').innerHTML=`<span class="w">🏆 ${score} out of ${order.length}!</span>`;$('fb').style.color='#15803d';$('fb').textContent=score===order.length?'Perfect score!':'Play again to beat it.';$('check').disabled=true;$('show').disabled=true;$('next').textContent='Play again ↺';confetti(160);$('next').onclick=()=>location.reload()};
+function startT(){stopT();if(!$('hard').checked){$('tm').textContent='';return}left=30;$('tm').textContent=left+'s';T=setInterval(()=>{left--;$('tm').textContent=left+'s';if(left<=0){stopT();if(!locked)finish(false)}},1000)}
+function stopT(){if(T){clearInterval(T);T=null}}
+$('hard').onchange=()=>{if(!locked)startT()};
+render();
+{
+const W5=[{"w": "shift the blame", "d": "to blame someone else"}, {"w": "err on the side of caution", "d": "to play it safe"}, {"w": "turn a blind eye to", "d": "to ignore on purpose"}, {"w": "a drop in the ocean", "d": "too small to matter"}, {"w": "hold (sb) accountable", "d": "to make answerable"}];
+const A5=[];
+const GAPS=[["Managers often", "shift the blame", "onto junior staff."], ["When in doubt, I", "err on the side of caution", "and throw it out."], ["For years, inspectors", "turned a blind eye to", "the waste.", ["turned a blind eye to", "shifted the blame", "erred on the side of caution", "held accountable"]], ["One family’s savings are just", "a drop in the ocean", "."], ["Retailers must be", "held accountable", "for what they discard.", ["held accountable", "a drop in the ocean", "turned a blind eye", "shifted the blame"]]];
+const TF=[["Poor nations waste most food at home.", false, "In poorer countries, much food spoils before it reaches market."], ["The writer doubts the household focus.", true, "The writer calls it a story that places the blame close to home, “and perhaps conveniently so.”"], ["Donation laws fully solve the problem.", false, "Charities cannot absorb it all, and giving surplus away does not stop it being produced."], ["Date labels can mislead shoppers.", true, "Many shoppers misread date labels and bin food that is perfectly safe."], ["The writer dismisses individual effort.", false, "The writer warns against each side shifting the blame."]];
+const PEOPLE=[["Lettuce · 1 day left", "fw-fridge", 3.7, 7.6], ["Bread · moldy?", "fw-fridge", 42.3, 14.0], ["Bananas · very brown", "fw-fridge", 71.9, 14.0], ["Yogurt · past the date", "fw-fridge", 95.0, 7.6], ["Pizza · from Friday", "fw-fridge", 21.7, 62.9], ["Rice · 3 days old", "fw-fridge", 64.1, 60.3], ["Milk · opened Monday", "fw-fridge", 92.4, 51.3], ["Tomatoes · getting soft", "fw-fridge", 16.6, 93.7], ["Herbs · forgotten", "fw-fridge", 56.4, 92.4]];
+const APPS={news:["#ef4444",'<path d="M7 8h14v12H7z M10 11h8M10 14h8M10 17h5" stroke="#fff" stroke-width="2" fill="none"/>'],dict:["#7c3aed",'<path d="M9 7h9a2 2 0 0 1 2 2v12H11a2 2 0 0 1-2-2z M9 19a2 2 0 0 1 2-2h9" stroke="#fff" stroke-width="2" fill="none"/>'],group:["#0ea5e9",'<path d="M6 9h16v9H12l-4 3v-3H6z" fill="#fff"/>']};
+const $=id=>document.getElementById(id),shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ALL=W5.concat(A5).map(x=>x.w);
+const opts=(ans,pool)=>shuf([ans].concat(shuf(pool.filter(w=>w!==ans)).slice(0,3)));
+function build(){const q=[];shuf(W5).forEach(x=>q.push({k:"def",a:x.w,d:x.d,o:opts(x.w,W5.map(y=>y.w))}));q.push(...shuf(GAPS.map(g=>({k:"gap",a:g[1],g,o:g[3]?shuf(g[3]):opts(g[1],W5.map(y=>y.w))})).concat(TF.map(t=>({k:"tf",a:t[1],t})))));return q}
+let Q=[],qi=0,bat=100,score=0,combo=0,best=0,miss=[],T=null,tleft=0,tmax=0,busy=false,clk=null,mins=30;
+try{best=+localStorage.getItem('fwBestC')||0}catch(e){}
+const showBest=()=>$('nBest').textContent=best?best:'–';showBest();
+function setBat(){const st=100-bat;$('nBat').style.width=Math.max(st,0)+'%';$('nBat').style.background=st<50?'#f59e0b':'#ef4444';$('nBatTxt').textContent='Bin '+Math.min(st,100)+'%'}
+function hud(){$('nrScore').textContent=score;$('nrCombo').textContent='×'+(combo>=6?3:combo>=3?2:1);$('nrProg').textContent=qi}
+function tick(){mins++;const h=10+Math.floor(mins/60),m=String(mins%60).padStart(2,'0');$('nTime').textContent=$('nClock').textContent=h+':'+m}
+function over(html){$('nOver').innerHTML=html;$('nOver').classList.add('on')}
+function intro(){over(`<div class="nbig">🧊</div><h2>Fridge Rescue</h2><p>It’s Sunday night and your fridge is full! Answer each food’s question before its timer runs out.</p><p>Every miss puts <b>25%</b> more food in the bin. Rescue all <b>15</b> foods to save your fridge.</p><div class="actions"><button class="btn gold" id="nGo">Start ▶</button></div>`);$('nGo').onclick=start}
+function start(){$('nOver').classList.remove('on');Q=build();qi=0;bat=100;score=0;combo=0;miss=[];mins=30;tick();setBat();hud();$('nStage').innerHTML='';nrStop();clk=setInterval(tick,6000);next()}
+function av(i){const p=PEOPLE[(i*7)%PEOPLE.length];return [p[0],`<span class="nav round" style="background-image:url(images/${p[1]}.webp);background-size:450%;background-position:${p[2]}% ${p[3]}%"></span>`]}
+function app(k){const a=APPS[k];return `<span class="nav" style="background:${a[0]}"><svg width="28" height="28" viewBox="0 0 28 28">${a[1]}</svg></span>`}
+function next(){if(bat<=0)return end(false);if(qi>=Q.length)return end(true);
+ const q=Q[qi];busy=false;let head,msg;
+ if(q.k==="def"){const [n,a]=av(qi);head=`${a}<div><b>${n}</b><small>Fridge</small></div>`;msg=`Save me! 🙏 What’s the word for <q>${q.d}</q>? 🤔`}
+ else if(q.k==="gap"){head=`${app('group')}<div><b>Shopping list</b><small>Finish the sentence!</small></div>`;msg=`${q.g[0]} <span class="gap" id="nGap">?</span> ${q.g[2]}`}
+ else{head=`${app('news')}<div><b>Food News</b><small>Food news: true or false?</small></div>`;msg=`<q>${q.t[0]}</q>`}
+ const el=document.createElement('div');el.className='notif';el.innerHTML=`<div class="nhead">${head}<span class="now">now</span></div><div class="nmsg">${msg}</div><div class="nbar"><i id="nBar"></i></div>`;
+ $('nStage').innerHTML='';$('nStage').appendChild(el);
+ $('nKeys').innerHTML=q.k==="tf"?`<button class="nk t" data-v="true">True</button><button class="nk f" data-v="false">False</button>`:q.o.map(o=>`<button class="nk" data-v="${o}">${o}</button>`).join('');
+ $('nKeys').querySelectorAll('.nk').forEach(b=>b.onclick=()=>answer(b));
+ tmax=tleft=Math.max(10,17-qi*.4);clearInterval(T);T=setInterval(()=>{tleft-=.1;const w=Math.max(0,tleft/tmax*100);const bar=$('nBar');if(bar){bar.style.width=w+'%';bar.classList.toggle('low',w<30)}if(tleft<=0)answer(null)},100)}
+function answer(b){if(busy)return;busy=true;clearInterval(T);const q=Q[qi],el=$('nStage').firstChild,v=b?b.dataset.v:null,ok=v===String(q.a);
+ $('nKeys').querySelectorAll('.nk').forEach(k=>{k.disabled=true;if(k.dataset.v===String(q.a)&&q.k!=="tf")k.classList.add('right')});
+ if(b&&!ok&&q.k!=="tf")b.classList.add('wrong');
+ if(q.k==="gap"&&$('nGap'))$('nGap').textContent=q.a;
+ if(q.k==="tf"){const w=document.createElement('div');w.className='nwhy';w.textContent=(q.a?'✓ True. ':'✗ False. ')+q.t[2];el.appendChild(w)}
+ if(ok){combo++;const mult=combo>=6?3:combo>=3?2:1;score+=Math.round((100+tleft*10)*mult);el.classList.add('ok');if(combo===3||combo===6)confetti(50)}
+ else{combo=0;bat-=25;setBat();el.classList.add('no');if(navigator.vibrate)try{navigator.vibrate(120)}catch(e){};miss.push(q.k==="def"?`<b>${q.a}</b>: ${q.d}`:q.k==="gap"?`${q.g[0]} <b>${q.a}</b> ${q.g[2]}`:`<b>${q.a?'True':'False'}</b>: ${q.t[0]}`)}
+ qi++;hud();
+ setTimeout(()=>{el.classList.add(ok?'out':'outl');setTimeout(next,ok?380:420)},q.k==="tf"?1700:ok?550:1300)}
+function end(win){nrStop();if(score>best){best=score;try{localStorage.setItem('fwBestC',best)}catch(e){}showBest()}
+ const right=qi-miss.length;
+ over(`<div class="nbig">${win?'🥗':'🗑️'}</div><h2>${win?'Fridge saved!':'Everything spoiled!'}</h2><p>${win?'You rescued all 15 foods.':'The bin is full. Too much food was wasted.'}</p>
+ <div class="nstats"><span>⭐ ${score}</span><span>✓ ${right}/${qi}</span><span>🗑️ Bin ${Math.min(100-bat,100)}%</span></div>
+ ${miss.length?`<p><b>Review these:</b></p><div class="nrev">${miss.map(m=>`<div>${m}</div>`).join('')}</div>`:'<p>Perfect: not a single miss! 🏆</p>'}
+ <div class="actions"><button class="btn gold" id="nAgain">Play again ↺</button></div>`);$('nAgain').onclick=start;if(win)confetti(160)}
+window.nrStop=()=>{clearInterval(T);clearInterval(clk)};
+document.querySelector('[data-go="nr"]').addEventListener('click',()=>{nrStop();intro()});
+intro();
+}
+
+{
+const DD=[{"id": "fridge", "name": "The fridge", "sub": "Sunday night at home", "img": "fridge", "alt": "An open fridge full of food going to waste", "spots": [{"x": 14, "y": 17, "t": "The lettuce", "g": ["It’s easy to", "shift the blame", "onto the shop, but we forgot this lettuce."], "o": ["shift the blame", "err on the side of caution", "turn a blind eye", "hold accountable"], "b": "The lettuce wilted because nobody planned a meal around it."}, {"x": 44, "y": 22, "t": "The bread", "g": ["With visible mold, it makes sense to", "err on the side of caution", "."], "o": ["err on the side of caution", "shift the blame", "turn a blind eye", "be held accountable"], "b": "Mold can spread further than the part you can see."}, {"x": 67, "y": 22, "t": "The bananas", "g": ["Many households", "turn a blind eye to", "fruit they bought too much of."], "o": ["turn a blind eye to", "shift the blame onto", "hold accountable", "a drop in the ocean"], "b": "Overripe bananas are often binned rather than baked."}, {"x": 28, "y": 60, "t": "The pizza", "g": ["Saving one leftover slice may seem like", "a drop in the ocean", "."], "o": ["a drop in the ocean", "a blind eye", "the side of caution", "the blame"], "b": "Small household savings add up across millions of homes."}, {"x": 83, "y": 51, "t": "The milk", "g": ["When in doubt, I", "err on the side of caution", "and throw it out."], "o": ["err on the side of caution", "shift the blame", "turn a blind eye", "hold accountable"], "b": "Many shoppers misread date labels and bin perfectly safe food."}, {"x": 24, "y": 84, "t": "The tomatoes", "g": ["Who should we", "hold accountable", "for this waste: the shop or ourselves?"], "o": ["hold accountable", "shift the blame", "turn a blind eye", "err on the side of caution"], "b": "The tomatoes came in a multipack nobody needed."}]}, {"id": "shop", "name": "The supermarket", "sub": "Behind the store at closing time", "img": "shop", "alt": "A supermarket worker throwing good food into a bin", "spots": [{"x": 64, "y": 21, "t": "The bread", "g": ["For years, inspectors", "turned a blind eye to", "the waste."], "o": ["turned a blind eye to", "shifted the blame", "erred on the side of caution", "held accountable"], "b": "Unsold bread is binned at the end of every day."}, {"x": 72, "y": 68, "t": "The bin", "g": ["Retailers must be", "held accountable", "for what they discard."], "o": ["held accountable", "a drop in the ocean", "turned a blind eye", "shifted the blame"], "b": "Some governments now require supermarkets to donate surplus food."}, {"x": 49, "y": 91, "t": "The carrots", "g": ["Supermarkets", "shift the blame", "onto shoppers who refuse crooked carrots."], "o": ["shift the blame", "hold accountable", "turn a blind eye", "err on the side of caution"], "b": "Crooked carrots are as nutritious as straight ones."}, {"x": 13, "y": 83, "t": "The apples", "g": ["One shop’s donated apples are", "a drop in the ocean", "."], "o": ["a drop in the ocean", "held accountable", "a blind eye", "the side of caution"], "b": "Charities cannot absorb all the surplus food."}, {"x": 20, "y": 29, "t": "The storeroom", "g": ["Managers often", "shift the blame", "onto junior staff."], "o": ["shift the blame", "hold accountable", "turn a blind eye", "err on the side of caution"], "b": "Stockrooms hold more food than the shop can sell."}, {"x": 6, "y": 56, "t": "The peppers", "g": ["Shops", "err on the side of caution", "by ordering more than they need."], "o": ["err on the side of caution", "shift the blame", "turn a blind eye", "hold accountable"], "b": "Empty shelves worry managers more than wasted food."}]}];
+const $=id=>document.getElementById(id), shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let found={};try{found=JSON.parse(localStorage.getItem('fwFoundC')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('fwFoundC',JSON.stringify(found))}catch(e){}};
+let sc=0,act=null,hints=false;const day=0;
+const side=()=>1, key=(s,i)=>DD[sc].id+'-'+i, cnt=k=>DD[k].spots.filter((_,i)=>found[DD[k].id+'-'+i]).length, N=k=>DD[k].spots.length;
+const total=()=>DD.reduce((n,_,k)=>n+cnt(k),0), ALL=DD.reduce((n,d)=>n+d.spots.length,0);
+function tabs(){$('ddTabs').innerHTML=DD.map((d,k)=>`<button class="ddtab ${k===sc?'on':''}" data-k="${k}"><span class="th" style="background-image:url(images/fw-${d.img}.webp)"></span><span><b>${d.name}</b><small>${d.sub}</small><em>${cnt(k)} of ${N(k)} found</em></span></button>`).join('');
+ $('ddTabs').querySelectorAll('.ddtab').forEach(b=>b.onclick=()=>{sc=+b.dataset.k;act=null;load()});$('ddTotal').textContent=`${total()} / ${ALL} found`}
+function load(){const d=DD[sc];$('imgA').src=`images/fw-${d.img}.webp`;$('imgA').alt=d.alt;tabs();draw();panel()}
+function draw(){const d=DD[sc];
+ $('marks').innerHTML=d.spots.map((p,i)=>{const f=found[key(1,i)],sel=act&&act.i===i;return (f||sel||hints)?`<span class="mk ${sel?'sel':f?'done':'hint'}" style="left:${p.x}%;top:${p.y}%"></span>`:''}).join('');
+ const c=cnt(sc);$('side1').textContent=`${c}/${N(sc)} found${c===N(sc)?' ✓':''}`;$('side1').classList.toggle('full',c===N(sc));
+ $('tip').textContent='Tap the food that could be wasted.';$('hintBtn').textContent=hints?'Hide hints':'Show hints'}
+function idle(){const d=DD[sc];
+ return `<div class="ptop"><span>${d.name.toUpperCase()}</span><span>${cnt(sc)}/${N(sc)}</span></div><h3>Spot the waste</h3>
+ <ol class="steps"><li>Look closely at the picture.</li><li>Tap food that could be wasted.</li><li>Choose the word, then build the sentence.</li></ol>
+ <ul class="plist">${d.spots.map((p,i)=>found[key(1,i)]?`<li class="f"><span>✓</span>${p.t}</li>`:`<li><span>${i+1}</span>? ? ?</li>`).join('')}</ul>
+ ${cnt(sc)===N(sc)?`<div class="win">🏆 Scene complete! ${total()<ALL?'Try the other scene above.':'You found all the waste!'}</div>`:''}`}
+function panel(){const P=$('panel');if(!act){P.innerHTML=idle();return}
+ const d=DD[sc],p=d.spots[act.i],img=`images/fw-${d.img}.webp`;
+ const bx=Math.min(100,Math.max(0,(p.x/100-1/6)/(2/3)*100)),by=Math.min(100,Math.max(0,(p.y/100-.2)/.6*100));
+ let h=`<div class="ptop"><button id="pBack">← All spots</button><span>STEP ${act.step} OF 2</span></div><h3>${p.t}</h3><div class="crop" style="background-image:url(${img});background-position:${bx}% ${by}%"></div>`;
+ if(act.step===1){h+=`<div><b>Choose the word.</b></div><div class="gapline">${p.g[0]} <span class="blank" id="blank">&nbsp;</span>${/^[.,:;?]/.test(p.g[2])?'':' '}${p.g[2]}</div><div class="opts">${shuf(p.o).map(o=>`<button class="opt">${o}</button>`).join('')}</div>`}
+ else if(act.step===2){h+=`<div><b>Now build the sentence. Tap the words.</b></div><div class="buildline" id="bl"></div><div class="ptiles" id="pt">${(()=>{const w=p.b.split(' ');let x=shuf(w);if(x.join(' ')===p.b)x=x.reverse();return x.map(t=>`<button class="pt">${t}</button>`).join('')})()}</div><div class="pact"><button class="btn pbtn" id="pCheck">Check</button><button class="btn pbtn2" id="pClear">Clear</button><button class="btn pbtn2" id="pShow">Show answer</button></div>`}
+ else{h+=`<div class="buildline ok">${p.b}</div><div class="win">✓ Spot found!</div><div class="pact"><button class="btn pbtn" id="pNext">${cnt(sc)===N(sc)?'Back to spots':'Find the next one →'}</button></div>`}
+ P.innerHTML=h;$('pBack').onclick=()=>{act=null;draw();panel()};
+ if(act.step===1)P.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(b.textContent===p.g[1]){$('blank').textContent=p.g[1];$('blank').classList.add('ok');P.querySelectorAll('.opt').forEach(x=>x.disabled=true);setTimeout(()=>{act.step=2;panel()},700)}else{b.classList.add('no');b.disabled=true}});
+ if(act.step===2){const bl=$('bl'),pt=$('pt');P.querySelectorAll('.pt').forEach(b=>b.onclick=()=>{(b.parentNode===pt?bl:pt).appendChild(b);bl.classList.remove('no')});
+  $('pClear').onclick=()=>{[...bl.children].forEach(b=>pt.appendChild(b));bl.classList.remove('no')};
+  const win=()=>{found[key(1,act.i)]=1;save();act.step=3;tabs();draw();panel();if(window.confetti)confetti(70)};
+  $('pCheck').onclick=()=>{if(pt.children.length){bl.classList.add('no');return}[...bl.children].map(b=>b.textContent).join(' ')===p.b?win():bl.classList.add('no')};
+  $('pShow').onclick=()=>{bl.innerHTML=p.b.split(' ').map(t=>`<button class="pt">${t}</button>`).join('');pt.innerHTML='';setTimeout(win,900)}}
+ if(act.step===3)$('pNext').onclick=()=>{act=null;draw();panel()}}
+$('hintBtn').onclick=()=>{hints=!hints;draw()};
+$('stage').onclick=e=>{const r=$('stage').getBoundingClientRect(),x=(e.clientX-r.left)/r.width*100,y=(e.clientY-r.top)/r.height*100,s=side(),sp=DD[sc].spots;
+ let best=-1,bd=1e9;sp.forEach((p,i)=>{const dd=Math.hypot((p.x-x)*r.width,(p.y-y)*r.height)/100;if(dd<bd){bd=dd;best=i}});
+ if(bd<r.width*.085){act={s,i:best,step:found[key(s,best)]?3:1};draw();panel();if(innerWidth<900)$('panel').scrollIntoView({behavior:'smooth',block:'start'})}
+ else{const m=document.createElement('span');m.className='miss';m.textContent='✕';m.style.left=x+'%';m.style.top=y+'%';$('stage').appendChild(m);setTimeout(()=>m.remove(),1000);$('tip').textContent='Nothing there. Try another spot!'}};
+load();
+}
+</script>
+</body>
+</html>
