@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI in Education Bonus Games (A1–A2) | Perspective English</title>
-<meta name="description" content="Three free bonus games for the AI in Education ESL lesson. No sign-up.">
+<meta name="description" content="Four free bonus games for the AI in Education ESL lesson. No sign-up.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -176,6 +176,37 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 .rp:hover{background:#164e63}
 @media(max-width:860px){.tuwrap{grid-template-columns:1fr}.tuimg{display:none}.chat{height:calc(100svh - 230px)}}
 
+
+/* The Big Picture */
+.bp .ph::after,.bp .ph::before{display:none!important}
+.gcard.bp{background:linear-gradient(135deg,#6d28d9,#3b0764)}
+.bpmain{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:16px;align-items:start}
+.bpview{position:relative;border-radius:18px;overflow:auto;box-shadow:0 18px 50px rgba(0,0,0,.5);background:#000;max-height:78vh}
+.bpscene{position:relative;width:100%;cursor:crosshair;user-select:none;-webkit-user-select:none}
+.bpview.zoomed .bpscene{width:230%}
+.bpscene img{display:block;width:100%;pointer-events:none}
+.bpring{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:4px solid #22c55e;box-shadow:0 0 0 3px rgba(255,255,255,.7),0 0 18px rgba(34,197,94,.8);pointer-events:none;animation:bpop .35s ease}
+.bphint{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:4px dashed #ffd54a;pointer-events:none;animation:bpulse 1s 3}
+@keyframes bpop{from{transform:translate(-50%,-50%) scale(.3);opacity:0}}
+@keyframes bpulse{50%{transform:translate(-50%,-50%) scale(1.25);opacity:.4}}
+.bpmiss{position:absolute;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:rgba(239,68,68,.92);display:flex;align-items:center;justify-content:center;font-weight:800;pointer-events:none;animation:fadeout 1s forwards}
+.bpside{background:#fff;color:var(--navy);border-radius:18px;padding:16px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.bpside h3{font-family:var(--display);font-size:24px;margin:0 0 4px}
+.bpside p{margin:0 0 10px;font-size:14px;color:#475569}
+.bplist{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.bplist li{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;background:#f1f5f9;font-weight:700;font-size:15px;cursor:pointer;transition:.3s}
+.bplist li i{width:22px;height:22px;border-radius:50%;border:2px solid #cbd5e1;flex:none;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:12px}
+.bplist li.f{background:#dcfce7;color:#15803d;text-decoration:line-through}
+.bplist li.f i{background:#22c55e;border-color:#22c55e;color:#fff}
+.bpbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.bpbtns .btn{min-height:42px;padding:10px 16px;font-size:14px}
+.bpbtns .glass{background:#eef2ff;color:var(--navy)}
+.bpcard{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#fff;color:var(--navy);border-radius:16px;padding:12px 18px;box-shadow:0 14px 40px rgba(0,0,0,.45);max-width:92vw;z-index:20;text-align:center;animation:in .3s ease}
+.bpcard b{font-family:var(--display);font-size:22px;display:block}
+.bpwin{background:rgba(255,255,255,.1);border-radius:20px;padding:22px;text-align:center;max-width:560px;margin:16px auto 0}
+.bpwin h2{font-family:var(--display);font-size:38px;margin:4px 0}
+@media(max-width:860px){.bpmain{grid-template-columns:1fr}.bpview{max-height:none}.bplist{grid-template-columns:1fr 1fr}.bplist li{font-size:13px;padding:6px 8px}}
+
 /* Notification Rush */
 .nrwrap{display:grid;grid-template-columns:minmax(0,420px) minmax(0,280px);gap:28px;justify-content:center;align-items:start}
 .nphone{background:#0b1229;border-radius:44px;padding:12px;box-shadow:0 28px 70px rgba(0,0,0,.65),inset 0 0 0 2px rgba(255,255,255,.1)}
@@ -301,11 +332,12 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 <div class="hero"><img src="images/ai-menu.webp" alt="Students studying in a modern library at golden hour"><div class="txt">
 <div class="kick">Bonus games · AI in Education · A1–A2</div>
 <div class="title">Ready to play?</div>
-<div class="lead">Three games with the words and sentences from this lesson. Free, no sign-up.</div></div></div>
+<div class="lead">Four games with the words and sentences from this lesson. Free, no sign-up.</div></div></div>
 <div class="games">
 <button class="gcard feat" data-go="bb"><span class="ph" style="background-image:url(images/ai-bot.webp)"></span><span class="badge">🧠 SOLO · 5 MIN</span><span class="inner"><span class="new">NEW</span><h2>Brain vs Bot</h2><p>A memory game against an AI. Match each word to its meaning before the bot does. Can your brain beat the machine?</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 <button class="gcard g1" data-go="tu"><span class="ph" style="background-image:url(images/ai-1.webp)"></span><span class="badge">💬 SOLO · 5 MIN</span><span class="inner"><h2>AI Tutor</h2><p>12 questions from a tutor that adapts to you. Right answers make it harder. Find your level!</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 <button class="gcard g2" data-go="sb"><span class="ph" style="background-image:url(images/ai-6.webp)"></span><span class="badge">⚡ SOLO · 5 MIN</span><span class="inner"><h2>Glitch!</h2><p>The AI’s sentences came out scrambled. Fix all 7 before the system crashes.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+<button class="gcard feat bp" data-go="bp"><span class="ph" style="background-image:url(images/ai-hunt.webp)"></span><span class="badge">🔎 SOLO OR CLASS · 10 MIN</span><span class="inner"><span class="new">NEW</span><h2>The Big Picture</h2><p>One busy scene, 10 things to find. How fast can you spot them all?</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 </div>
 </section>
 
@@ -344,6 +376,16 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 <div class="chat"><div class="chathd"><span class="orb"></span><div><b>AI Tutor</b><small id="tuStat">● online · adapting to you</small></div></div><div class="msgs" id="msgs"></div><div class="replies" id="replies"></div></div>
 </div>
 </section>
+<section class="screen" id="bp">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">⏱️ <span id="bpTime">0:00</span></span><span class="pill">🔎 <span id="bpCnt">0</span>/10</span><span class="pill">💡 <span id="bpHl">3</span></span></div>
+<div class="ddhead"><h1>The Big Picture: AI in Education</h1><p>Find all 10 things in the picture. Tap them. Wrong taps add 5 seconds!</p></div>
+<div class="bpmain">
+<div class="bpview" id="bpView"><div class="bpscene" id="bpScene"><img src="images/ai-hunt.webp" alt="A busy cartoon classroom full of students, gadgets and robots"></div></div>
+<aside class="bpside"><h3>Find these</h3><p>Tap a word to hear it. Use 🔍 Zoom on a phone.</p><ul class="bplist" id="bpList"></ul>
+<div class="bpbtns"><button class="btn gold" id="bpHint">💡 Hint</button><button class="btn glass" id="bpZoom">🔍 Zoom in</button><button class="btn glass" id="bpRe">↺ Restart</button></div></aside>
+</div>
+<div id="bpEnd"></div>
+</section>
 
 <div class="foot">These games use the language from the <a href="ai-in-education-esl-lesson-a1-a2.html">AI in Education lesson</a>. Want the article, audio, worksheet, slides and teacher guide? <a href="ai-in-education-esl-lesson-a1-a2.html#buy">See the full lesson →</a></div>
 
@@ -358,7 +400,7 @@ const BONUS={
 };
 const $=id=>document.getElementById(id);
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo(0,0);if(id!=='sb')stopT();if(window.bbStop)bbStop();if(window.tuStop)tuStop()}
+function go(id){if(window.bpStop&&id!=='bp')bpStop();document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo(0,0);if(id!=='sb')stopT();if(window.bbStop)bbStop();if(window.tuStop)tuStop()}
 document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
 const cv=$('conf'),cx=cv.getContext('2d');let parts=[];function size(){cv.width=innerWidth;cv.height=innerHeight}size();addEventListener('resize',size);
 function confetti(n=80){const c=['#ffd54a','#22c55e','#38bdf8','#f472b6','#fff'],start=!parts.length;for(let i=0;i<n;i++)parts.push({x:innerWidth/2,y:innerHeight/2.2,vx:(Math.random()-.5)*14,vy:Math.random()*-12-4,s:Math.random()*7+4,c:c[i%5],r:Math.random()*6,l:90});if(start)tick()}
@@ -454,6 +496,30 @@ async function fin(){await say(`That’s 12! 🎉 Your score: <b>${score}</b>. Y
  if(window.confetti)confetti(120);replies(['Play again ↺'],()=>tuStart())}
 window.tuStop=()=>{TT.forEach(clearTimeout);TT=[]};
 document.querySelector('[data-go="tu"]').addEventListener('click',tuStart);
+}
+
+{
+const IT=[{"w": "a sleeping cat", "x": 11.4, "y": 80.5, "r": 9, "s": "This cat doesn’t need a tutor!"}, {"w": "a VR headset", "x": 42.6, "y": 27.8, "r": 4.5, "s": "He is learning with a VR headset."}, {"w": "a robot sticker", "x": 51.8, "y": 71.7, "r": 4, "s": "Some students rely on AI for help."}, {"w": "a robot keychain", "x": 77.6, "y": 75.5, "r": 3.5, "s": "A small robot goes everywhere with her."}, {"w": "an hourglass", "x": 60.4, "y": 24.4, "r": 3.5, "s": "Time is important when you study."}, {"w": "a globe", "x": 61, "y": 11.7, "r": 4, "s": "Online lessons reach students all over the world."}, {"w": "crumpled paper", "x": 94, "y": 83.6, "r": 4, "s": "Making mistakes is part of learning a new skill."}, {"w": "a coffee cup with a leaf", "x": 86.7, "y": 79.2, "r": 4, "s": "Long study days need lots of coffee!"}, {"w": "a graduation cap", "x": 4.8, "y": 13.8, "r": 5, "s": "The teacher draws a graduation cap."}, {"w": "a tiny robot", "x": 32, "y": 81, "r": 4.5, "s": "A little robot helps on the desk."}];
+const $=id=>document.getElementById(id);
+let found=new Set(),hints=3,t0=0,pen=0,T=null;
+const fmt=x=>Math.floor(x/60)+':'+String(x%60).padStart(2,'0'),secs=()=>Math.floor((Date.now()-t0)/1000)+pen;
+function upd(){$('bpTime').textContent=fmt(secs());$('bpCnt').textContent=found.size;$('bpHl').textContent=hints;$('bpHint').disabled=!hints}
+function speak(w){try{const u=new SpeechSynthesisUtterance(w);u.lang='en-US';speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function start(){found=new Set();hints=3;pen=0;t0=Date.now();$('bpEnd').innerHTML='';document.querySelectorAll('.bpring,.bphint').forEach(e=>e.remove());
+ $('bpList').innerHTML=IT.map((it,i)=>`<li data-i="${i}"><i></i>${it.w}</li>`).join('');
+ $('bpList').querySelectorAll('li').forEach(li=>li.onclick=()=>speak(IT[+li.dataset.i].w));clearInterval(T);T=setInterval(upd,500);upd()}
+function card(it){document.querySelectorAll('.bpcard').forEach(c=>c.remove());const c=document.createElement('div');c.className='bpcard';c.innerHTML=`<b>${it.w}</b>${it.s}`;document.body.appendChild(c);setTimeout(()=>c.remove(),2800)}
+$('bpScene').onclick=e=>{const r=$('bpScene').getBoundingClientRect(),x=(e.clientX-r.left)/r.width*100,y=(e.clientY-r.top)/r.height*100;let hit=-1;
+ IT.forEach((it,i)=>{if(found.has(i))return;if(Math.hypot((it.x-x)*r.width,(it.y-y)*r.height)/100<it.r/100*r.width)hit=i});
+ if(hit>=0){const it=IT[hit];found.add(hit);const g=document.createElement('span');g.className='bpring';g.style.cssText=`left:${it.x}%;top:${it.y}%;width:${it.r*2}%;aspect-ratio:1`;$('bpScene').appendChild(g);
+  $('bpList').querySelector(`[data-i="${hit}"]`).classList.add('f');card(it);speak(it.w);upd();
+  if(found.size===IT.length){clearInterval(T);$('bpEnd').innerHTML=`<div class="bpwin"><div style="font-size:54px">🔎</div><h2>You saw the big picture!</h2><p>All ${IT.length} found in ${fmt(secs())}. Can you beat it?</p><button class="btn gold" id="bpAgain">Play again ↺</button></div>`;$('bpAgain').onclick=start;if(window.confetti)confetti(160);setTimeout(()=>$('bpEnd').scrollIntoView({behavior:'smooth',block:'center'}),600)}}
+ else{pen+=5;const m=document.createElement('span');m.className='bpmiss';m.textContent='✕';m.style.left=x+'%';m.style.top=y+'%';$('bpScene').appendChild(m);setTimeout(()=>m.remove(),1000);upd()}};
+$('bpHint').onclick=()=>{if(!hints)return;const left=IT.map((_,i)=>i).filter(i=>!found.has(i));if(!left.length)return;hints--;const it=IT[left[Math.floor(Math.random()*left.length)]];const h=document.createElement('span');h.className='bphint';h.style.cssText=`left:${it.x}%;top:${it.y}%;width:${it.r*3}%;aspect-ratio:1`;$('bpScene').appendChild(h);setTimeout(()=>h.remove(),3200);upd()};
+$('bpZoom').onclick=()=>{const z=$('bpView').classList.toggle('zoomed');$('bpZoom').textContent=z?'🔍 Zoom out':'🔍 Zoom in'};
+$('bpRe').onclick=start;
+window.bpStop=()=>clearInterval(T);
+document.querySelector('[data-go="bp"]').addEventListener('click',start);
 }
 </script>
 </body>
