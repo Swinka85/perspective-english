@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Overtourism Bonus Games (A1–A2) | Perspective English</title>
-<meta name="description" content="Four free bonus games for the Overtourism ESL lesson. No sign-up.">
+<meta name="description" content="Five free bonus games for the Overtourism ESL lesson. No sign-up.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -150,6 +150,48 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 .bpwin h2{font-family:var(--display);font-size:38px;margin:4px 0}
 @media(max-width:860px){.bpmain{grid-template-columns:1fr}.bpview{max-height:none}.bplist{grid-template-columns:1fr 1fr}.bplist li{font-size:13px;padding:6px 8px}}
 
+
+/* Quest: pass-the-tablet */
+.gcard.qr{background:linear-gradient(135deg,#0e7490,#164e63)}
+.qr .ph::after,.qr .ph::before{display:none!important}
+.qrmain{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:start}
+.qrmap{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.5);user-select:none;-webkit-user-select:none}
+.qrmap img{display:block;width:100%;pointer-events:none}
+.qrmap.tap{cursor:pointer}
+.qrmap.nolab .qrlab{display:none}
+.qrtog{display:block;margin:8px 0 0 auto;border:0;border-radius:999px;background:rgba(15,26,61,.8);color:#fff;font-weight:800;font-size:12px;padding:7px 11px;cursor:pointer;font-family:var(--body)}
+.qrmap svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.qrlab{position:absolute;transform:translate(-50%,-50%);font-size:11px;font-weight:800;padding:3px 7px;border-radius:999px;white-space:nowrap;pointer-events:none;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.qrlab.b{background:rgba(185,28,28,.88);color:#fff}.qrlab.q{background:rgba(255,255,255,.92);color:#166534}
+.qrpin{position:absolute;transform:translate(-50%,-100%);font-size:34px;pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.5));z-index:2}
+.qrstar{position:absolute;transform:translate(-50%,-50%);width:13%;aspect-ratio:1;border-radius:50%;border:4px solid #ffd54a;box-shadow:0 0 0 4px rgba(0,0,0,.25),0 0 30px #ffd54a;pointer-events:none;animation:bpulse 1.4s infinite;z-index:1}
+.qrdot{position:absolute;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;background:#0ea5e9;color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;border:3px solid #fff;pointer-events:none;z-index:2}
+.qrdot.bad{background:#dc2626}
+.qrside{background:#fff;color:var(--navy);border-radius:18px;padding:16px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.qrside h3{font-family:var(--display);font-size:22px;margin:0 0 6px}
+.qrside p{margin:0 0 10px;font-size:15px;line-height:1.45}
+.qrrole{display:inline-block;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#cffafe;color:#155e75;margin-bottom:6px}
+.qrside textarea{width:100%;min-height:150px;border:2px solid #cbd5e1;border-radius:12px;padding:10px;font-size:16px;font-family:var(--body);resize:vertical;box-sizing:border-box;color:var(--navy)}
+.qrside textarea:focus{outline:none;border-color:#0e7490}
+.qrchips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.qrchips button{border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:6px 10px;font-size:13px;font-weight:700;cursor:pointer;color:var(--navy);font-family:var(--body);min-height:34px}
+.qrwords{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.qrwords span{border-radius:999px;padding:5px 10px;font-size:13px;font-weight:800;background:#f1f5f9;color:#64748b}
+.qrwords span.on{background:#dcfce7;color:#15803d}
+.qrwords span.on::before{content:"✓ "}
+.qrdir{background:#f5ecd7;border:1px dashed #c8b07a;border-radius:12px;padding:12px;font-size:17px;line-height:1.5;white-space:pre-wrap;margin:6px 0 10px;max-height:260px;overflow:auto}
+.qrbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.qrbtns .btn{min-height:44px;padding:10px 16px;font-size:15px}
+.qrbtns .glass{background:#eef2ff;color:var(--navy)}
+.qrsmall{font-size:13px;color:#64748b}
+.qrcover{text-align:center;padding:40px 20px;max-width:560px;margin:20px auto;background:rgba(255,255,255,.08);border-radius:24px}
+.qrcover h2{font-family:var(--display);font-size:clamp(30px,6vw,44px);margin:10px 0}
+.qrcover input{display:block;width:100%;max-width:300px;margin:8px auto;padding:12px;border-radius:12px;border:0;font-size:17px;font-family:var(--body);text-align:center;box-sizing:border-box}
+.qrres{border-radius:12px;padding:10px 12px;margin:8px 0;font-weight:700}
+.qrres.ok{background:#dcfce7;color:#15803d}.qrres.no{background:#fee2e2;color:#991b1b}.qrres.mid{background:#fef3c7;color:#92400e}
+.qrside .qrscore{font-weight:800;margin:4px 0;font-family:var(--display);font-size:30px}
+@media(max-width:860px){.qrmain{grid-template-columns:1fr}.qrlab{font-size:9px;padding:2px 5px}.qrpin{font-size:26px}}
+
 /* Notification Rush */
 .nrwrap{display:grid;grid-template-columns:minmax(0,420px) minmax(0,280px);gap:28px;justify-content:center;align-items:start}
 .nphone{background:#0b1229;border-radius:44px;padding:12px;box-shadow:0 28px 70px rgba(0,0,0,.65),inset 0 0 0 2px rgba(255,255,255,.1)}
@@ -275,13 +317,14 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 <div class="hero"><img src="images/ot-menu.webp" alt="A canal city at sunrise as the first tourists arrive"><div class="txt">
 <div class="kick">Bonus games · Overtourism · A1–A2</div>
 <div class="title">Ready to play?</div>
-<div class="lead">Four games with the words and sentences from this lesson. Free, no sign-up.</div></div></div>
+<div class="lead">Five games with the words and sentences from this lesson. Free, no sign-up.</div></div></div>
 <div class="games">
 <button class="gcard feat" data-go="dd"><span class="ph" style="background-image:url(images/ot-square-1995.webp)"></span><span class="badge">🔍 SOLO OR CLASS · 10 MIN</span><span class="inner"><span class="new">NEW</span><h2>Old Town: 1995 → 2025</h2><p>Slide 30 years forward. Tap what changed in two scenes and answer with the lesson’s words.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 
 <button class="gcard g1" data-go="sb"><span class="ph" style="background-image:url(images/ot-pc-6.webp)"></span><span class="badge">✉️ SOLO · 5 MIN</span><span class="inner"><h2>Postcards</h2><p>Write 7 postcards from the world’s busiest places, one word at a time.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 <button class="gcard g2" data-go="nr"><span class="ph" style="background-image:url(images/ot-gate.webp)"></span><span class="badge">🏰 SOLO · 5 MIN</span><span class="inner"><h2>Gatekeeper</h2><p>15 visitors at the old town gate. Answer each one before the strain hits 100%.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 <button class="gcard feat bp" data-go="bp"><span class="ph" style="background-image:url(images/ot-hunt.webp)"></span><span class="badge">🔎 SOLO OR CLASS · 10 MIN</span><span class="inner"><span class="new">NEW</span><h2>The Big Picture</h2><p>One busy scene, 10 things to find. How fast can you spot them all?</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+<button class="gcard feat qr" data-go="qr"><span class="ph" style="background-image:url(images/ot-map.webp)"></span><span class="badge">👥 PAIRS · ONE TABLET · 15 MIN</span><span class="inner"><span class="new">NEW</span><h2>The Quiet Route</h2><p>Two players, one tablet. One writes directions to a secret quiet spot, the other follows them through a busy tourist town. Then swap!</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 </div>
 </section>
 
@@ -340,6 +383,11 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 <div class="bpbtns"><button class="btn gold" id="bpHint">💡 Hint</button><button class="btn glass" id="bpZoom">🔍 Zoom in</button><button class="btn glass" id="bpRe">↺ Restart</button></div></aside>
 </div>
 <div id="bpEnd"></div>
+</section>
+<section class="screen" id="qr">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">🗺️ Round <span id="qrRound">1</span>/4</span><span class="pill">⭐ <span id="qrTeam">0</span></span></div>
+<div class="ddhead"><h1>The Quiet Route</h1><p>Two players, one tablet. The Local writes directions to a secret quiet spot. The Explorer follows them through the town. Avoid the crowds, then swap roles!</p></div>
+<div id="qrBody"></div>
 </section>
 
 <div class="foot">These games use the language from the <a href="overtourism-esl-lesson-a1-a2.html">Overtourism lesson</a>. Want the article, audio, worksheet, slides and teacher guide? <a href="overtourism-esl-lesson-a1-a2.html#buy">See the full lesson →</a></div>
@@ -525,6 +573,60 @@ $('bpZoom').onclick=()=>{const z=$('bpView').classList.toggle('zoomed');$('bpZoo
 $('bpRe').onclick=start;
 window.bpStop=()=>clearInterval(T);
 document.querySelector('[data-go="bp"]').addEventListener('click',start);
+}
+{
+const QR={"img": "ot-map", "alt": "An illustrated map of an old canal town with busy tourist spots and quiet local corners", "starts": [0, 1, 2, 5], "targets": [6, 7, 8, 9, 10, 11], "places": [{"n": "the cathedral", "x": 46, "y": 18, "busy": true}, {"n": "the clock tower", "x": 86, "y": 30, "busy": true}, {"n": "the cruise ship harbor", "x": 90, "y": 10, "busy": true}, {"n": "Souvenir Street", "x": 12, "y": 40, "busy": true}, {"n": "the viewpoint", "x": 11, "y": 7, "busy": true}, {"n": "the market square", "x": 79, "y": 55, "busy": true}, {"n": "the hidden garden", "x": 23, "y": 57, "busy": false}, {"n": "the little bakery", "x": 63, "y": 40, "busy": false}, {"n": "the bookshop", "x": 10, "y": 89, "busy": false}, {"n": "the duck pond park", "x": 63, "y": 80, "busy": false}, {"n": "the little church", "x": 31, "y": 77, "busy": false}, {"n": "the fishing pier", "x": 88, "y": 86, "busy": false}, {"n": "the north bridge", "x": 31, "y": 35, "busy": false}, {"n": "the south bridge", "x": 50, "y": 61, "busy": false}], "minWords": 12, "words": [["residents", "resident"], ["crowded", "crowd"], ["local", "\\blocals?\\b"], ["fee", "\\bfees?\\b"], ["limit", "limit"]], "phrases": ["Go straight.", "Turn left.", "Turn right.", "Cross the bridge.", "Go past", "It is next to", "Don’t go to", "It is quiet."], "placeholder": "Start at the pin. Go past the … Turn left … Don’t go to the crowded …", "localTask": "Write directions from {start} to the secret quiet spot {target}. Don’t name the spot! Avoid the 👥 crowded places. Use the lesson words.", "avoidTip": "Tip: 👥 places are crowded with tourists. 🌿 places are quiet. A good route stays quiet!", "talk": "Talk about it: Were the directions clear? Which word helped the most?", "title": "The Quiet Route", "intro": "Two players, one tablet. The Local writes directions to a secret quiet spot. The Explorer follows them through the town. Avoid the crowds, then swap roles!"};
+const $=id=>document.getElementById(id),shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const P=QR.places,esc=t=>t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+let names=['Player 1','Player 2'],round=0,team=0,plan=[],dir='',trail=[],log=[];
+const local=()=>names[round%2],expl=()=>names[(round+1)%2];
+function makePlan(){const st=shuf(QR.starts),tg=shuf(QR.targets);plan=[0,1,2,3].map(i=>({s:st[i%st.length],t:tg[i]}))}
+function map(o){let h=`<div class="qrmap${o.tap?' tap':''}${window.qrNoLab?' nolab':''}" id="qrMap"><img src="images/${QR.img}.webp" alt="${QR.alt}">`;
+ h+=P.map(p=>`<span class="qrlab ${p.busy?'b':'q'}" style="left:${p.x}%;top:${p.y}%;transform:translate(${p.x>78?'-92%':p.x<14?'-8%':'-50%'},-50%)">${p.busy?'👥 ':'🌿 '}${p.n}</span>`).join('');
+ if(o.star!=null){const t=P[o.star];h+=`<span class="qrstar" style="left:${t.x}%;top:${t.y}%"></span>`}
+ const s=P[o.start];h+=`<span class="qrpin" style="left:${s.x}%;top:${s.y}%">📍</span>`;
+ if(o.trail&&o.trail.length){const pts=[o.start].concat(o.trail).map(i=>`${P[i].x},${P[i].y}`).join(' ');
+  h+=`<svg viewBox="0 0 100 100" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="#0ea5e9" stroke-width="0.8" stroke-dasharray="2 1.2" vector-effect="non-scaling-stroke" style="stroke-width:4px"/></svg>`;
+  h+=o.trail.map((i,k)=>`<span class="qrdot ${P[i].busy&&o.showBad?'bad':''}" style="left:${P[i].x}%;top:${P[i].y}%">${k+1}</span>`).join('')}
+ return h+`</div><button class="qrtog" onclick="const m=document.getElementById('qrMap');m.classList.toggle('nolab');window.qrNoLab=m.classList.contains('nolab');this.textContent=window.qrNoLab?'🏷️ Show names':'🏷️ Hide names'">${window.qrNoLab?'🏷️ Show names':'🏷️ Hide names'}</button>`}
+function used(t){return QR.words.map(w=>new RegExp(w[1],'i').test(t))}
+function setup(){$('qrBody').innerHTML=`<div class="qrcover"><div style="font-size:54px">🗺️</div><h2>Grab a partner</h2><p>One of you is the <b>Local</b> and writes directions to a secret quiet spot. The other is the <b>Explorer</b> and follows them. Then you swap.</p><input id="qrN1" placeholder="Player 1 name" maxlength="20"><input id="qrN2" placeholder="Player 2 name" maxlength="20"><div class="actions"><button class="btn gold" id="qrGo">Start ▶</button></div></div>`;
+ $('qrGo').onclick=()=>{names=[$('qrN1').value.trim()||'Player 1',$('qrN2').value.trim()||'Player 2'].map(esc);round=0;team=0;log=[];makePlan();hud();localTurn()}}
+function hud(){$('qrRound').textContent=Math.min(round+1,4);$('qrTeam').textContent=team}
+function localTurn(){const r=plan[round];dir='';
+ $('qrBody').innerHTML=`<div class="qrcover" style="padding:24px"><span class="qrrole">Round ${round+1} · The Local</span><h2>${local()}, it’s your turn</h2><p>${expl()}, look away! Only ${local()} can see the next screen.</p><div class="actions"><button class="btn gold" id="qrShow">I’m ${local()}: show me the secret spot</button></div></div>`;
+ $('qrShow').onclick=()=>{
+ $('qrBody').innerHTML=`<div class="qrmain"><div>${map({start:r.s,star:r.t})}</div><aside class="qrside"><span class="qrrole">${local()} · The Local</span><h3>Secret spot: ${P[r.t].n}</h3><p>${QR.localTask.replace('{start}',`<b>${P[r.s].n}</b> 📍`).replace('{target}',`<b>${P[r.t].n}</b> ⭐`)}</p>
+ <textarea id="qrTxt" placeholder="${QR.placeholder}"></textarea>
+ <div class="qrsmall">Tap to add a phrase:</div><div class="qrchips">${QR.phrases.map(x=>`<button>${x}</button>`).join('')}</div>
+ <div class="qrsmall">Lesson words used (+1 ⭐ each):</div><div class="qrwords" id="qrW">${QR.words.map(w=>`<span>${w[0]}</span>`).join('')}</div>
+ <div class="qrsmall" id="qrCount"></div><div class="qrbtns"><button class="btn gold" id="qrDone" disabled>Done: pass the tablet ➤</button></div></aside></div>`;
+ let warned=0;const ta=$('qrTxt'),upd=()=>{const u=used(ta.value);[...$('qrW').children].forEach((s,i)=>s.classList.toggle('on',u[i]));const n=(ta.value.match(/[A-Za-z’']+/g)||[]).length;$('qrCount').textContent=n<QR.minWords?`Write at least ${QR.minWords} words (${n} so far).`:`${n} words. Ready when you are!`;$('qrDone').disabled=n<QR.minWords;};
+ ta.oninput=upd;upd();
+ $('qrBody').querySelectorAll('.qrchips button').forEach(b=>b.onclick=()=>{const v=ta.value;ta.value=v+(v&&!/\s$/.test(v)?' ':'')+b.textContent+' ';ta.focus();upd()});
+ $('qrDone').onclick=()=>{const t=ta.value.trim(),tn=P[r.t].n.replace(/^the /i,'');if(!warned&&t.toLowerCase().includes(tn.toLowerCase())){warned=1;$('qrCount').innerHTML='<b style="color:#b91c1c">Your directions name the secret spot. That makes it too easy! Describe it instead, or press Done again to send anyway.</b>';return}dir=t;pass()}}}
+function pass(){$('qrBody').innerHTML=`<div class="qrcover"><div style="font-size:54px">📲</div><h2>Pass the tablet to ${expl()}</h2><p>${local()}, no hints from now on!</p><div class="actions"><button class="btn gold" id="qrE">I’m ${expl()}: show me the directions</button></div></div>`;$('qrE').onclick=explore;scrollTo(0,0)}
+function explore(){const r=plan[round];trail=[];
+ const draw=()=>{$('qrM').innerHTML=map({start:r.s,trail,tap:1});$('qrMap').onclick=tap;$('qrUndo').disabled=!trail.length;$('qrHere').disabled=!trail.length};
+ $('qrBody').innerHTML=`<div class="qrmain"><div id="qrM"></div><aside class="qrside"><span class="qrrole">${expl()} · The Explorer</span><h3>Follow the directions</h3><p>You start at the 📍 pin. Tap each place you pass, in order. Tap the secret spot last, then press <b>I’m here!</b></p><div class="qrdir">${esc(dir)}</div><div class="qrbtns"><button class="btn gold" id="qrHere">📍 I’m here!</button><button class="btn glass" id="qrUndo">↶ Undo</button></div><p class="qrsmall" style="margin-top:8px">${QR.avoidTip}</p></aside></div>`;
+ function tap(e){const m=$('qrMap').getBoundingClientRect(),x=(e.clientX-m.left)/m.width*100,y=(e.clientY-m.top)/m.height*100;let best=-1,bd=1e9;
+  P.forEach((p,i)=>{const d=Math.hypot((p.x-x)*m.width,(p.y-y)*m.height)/100;if(d<bd){bd=d;best=i}});
+  if(bd<m.width*.09&&best!==r.s&&trail[trail.length-1]!==best){trail.push(best);draw()}}
+ $('qrUndo').onclick=()=>{trail.pop();draw()};$('qrHere').onclick=reveal;draw()}
+function reveal(){const r=plan[round],end=trail[trail.length-1],found=end===r.t,crowd=[...new Set(trail.filter(i=>P[i].busy))],wu=used(dir).filter(Boolean).length;
+ const pts=(found?5:0)+wu-crowd.length;team+=Math.max(pts,0);log.push({l:local(),found,wu,crowd:crowd.length,pts:Math.max(pts,0)});hud();
+ $('qrBody').innerHTML=`<div class="qrmain"><div>${map({start:r.s,star:r.t,trail,showBad:1})}</div><aside class="qrside"><h3>${found?'🎉 You found it!':'😮 Not quite!'}</h3>
+ <div class="qrres ${found?'ok':'no'}">${found?`${expl()} reached ${P[r.t].n}. +5 ⭐`:`The secret spot was ${P[r.t].n} (the ⭐). ${expl()} ended at ${P[end].n}.`}</div>
+ <div class="qrres ${wu?'ok':'mid'}">📝 ${local()} used ${wu} lesson ${wu===1?'word':'words'}. +${wu} ⭐</div>
+ <div class="qrres ${crowd.length?'no':'ok'}">${crowd.length?`👥 The route went through ${crowd.map(i=>P[i].n).join(', ')}. −${crowd.length} ⭐`:'🌿 No crowds on the way. Nice quiet route!'}</div>
+ <p class="qrscore">+${Math.max(pts,0)} ⭐</p><p class="qrsmall">${QR.talk}</p>
+ <div class="qrbtns"><button class="btn gold" id="qrNext">${round<3?`Swap roles: ${expl()} is the Local →`:'See the final score 🏆'}</button></div></aside></div>`;
+ if(found&&window.confetti)confetti(90);scrollTo(0,0);
+ $('qrNext').onclick=()=>{round++;hud();if(round<4)localTurn();else final()}}
+function final(){const by=n=>log.filter(x=>x.l===n).reduce((a,x)=>a+x.pts,0),f=log.filter(x=>x.found).length;
+ $('qrBody').innerHTML=`<div class="qrcover"><div style="font-size:54px">🏆</div><h2>Team score: ${team} ⭐</h2><p>You found <b>${f} of 4</b> secret spots.</p><p>Points from directions:<br><b>${names[0]}</b>: ${by(names[0])} ⭐ · <b>${names[1]}</b>: ${by(names[1])} ⭐</p><p>${f===4?'Perfect teamwork. You really know this town like locals!':f>=2?'Good teamwork! Clear directions make all the difference.':'Tricky! Try again, and use landmarks to make your directions clearer.'}</p><div class="actions"><button class="btn gold" id="qrAgain">Play again ↺</button></div></div>`;if(f>=2)confetti(150);$('qrAgain').onclick=setup}
+document.querySelector('[data-go="qr"]').addEventListener('click',()=>{hud();setup()});
+setup();
 }
 </script>
 </body>
