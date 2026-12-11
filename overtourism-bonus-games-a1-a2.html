@@ -151,46 +151,54 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 @media(max-width:860px){.bpmain{grid-template-columns:1fr}.bpview{max-height:none}.bplist{grid-template-columns:1fr 1fr}.bplist li{font-size:13px;padding:6px 8px}}
 
 
-/* Quest: pass-the-tablet */
-.gcard.qr{background:linear-gradient(135deg,#0e7490,#164e63)}
-.qr .ph::after,.qr .ph::before{display:none!important}
-.qrmain{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:start}
-.qrmap{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.5);user-select:none;-webkit-user-select:none}
-.qrmap img{display:block;width:100%;pointer-events:none}
-.qrmap.tap{cursor:pointer}
-.qrmap.nolab .qrlab{display:none}
-.qrtog{display:block;margin:8px 0 0 auto;border:0;border-radius:999px;background:rgba(15,26,61,.8);color:#fff;font-weight:800;font-size:12px;padding:7px 11px;cursor:pointer;font-family:var(--body)}
-.qrmap svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.qrlab{position:absolute;transform:translate(-50%,-50%);font-size:11px;font-weight:800;padding:3px 7px;border-radius:999px;white-space:nowrap;pointer-events:none;box-shadow:0 2px 6px rgba(0,0,0,.35)}
-.qrlab.b{background:rgba(185,28,28,.88);color:#fff}.qrlab.q{background:rgba(255,255,255,.92);color:#166534}
-.qrpin{position:absolute;transform:translate(-50%,-100%);font-size:34px;pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.5));z-index:2}
-.qrstar{position:absolute;transform:translate(-50%,-50%);width:13%;aspect-ratio:1;border-radius:50%;border:4px solid #ffd54a;box-shadow:0 0 0 4px rgba(0,0,0,.25),0 0 30px #ffd54a;pointer-events:none;animation:bpulse 1.4s infinite;z-index:1}
-.qrdot{position:absolute;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;background:#0ea5e9;color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;border:3px solid #fff;pointer-events:none;z-index:2}
-.qrdot.bad{background:#dc2626}
-.qrside{background:#fff;color:var(--navy);border-radius:18px;padding:16px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
-.qrside h3{font-family:var(--display);font-size:22px;margin:0 0 6px}
-.qrside p{margin:0 0 10px;font-size:15px;line-height:1.45}
-.qrrole{display:inline-block;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#cffafe;color:#155e75;margin-bottom:6px}
-.qrside textarea{width:100%;min-height:150px;border:2px solid #cbd5e1;border-radius:12px;padding:10px;font-size:16px;font-family:var(--body);resize:vertical;box-sizing:border-box;color:var(--navy)}
-.qrside textarea:focus{outline:none;border-color:#0e7490}
-.qrchips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-.qrchips button{border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:6px 10px;font-size:13px;font-weight:700;cursor:pointer;color:var(--navy);font-family:var(--body);min-height:34px}
-.qrwords{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
-.qrwords span{border-radius:999px;padding:5px 10px;font-size:13px;font-weight:800;background:#f1f5f9;color:#64748b}
-.qrwords span.on{background:#dcfce7;color:#15803d}
-.qrwords span.on::before{content:"✓ "}
-.qrdir{background:#f5ecd7;border:1px dashed #c8b07a;border-radius:12px;padding:12px;font-size:17px;line-height:1.5;white-space:pre-wrap;margin:6px 0 10px;max-height:260px;overflow:auto}
-.qrbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.qrbtns .btn{min-height:44px;padding:10px 16px;font-size:15px}
-.qrbtns .glass{background:#eef2ff;color:var(--navy)}
-.qrsmall{font-size:13px;color:#64748b}
-.qrcover{text-align:center;padding:40px 20px;max-width:560px;margin:20px auto;background:rgba(255,255,255,.08);border-radius:24px}
-.qrcover h2{font-family:var(--display);font-size:clamp(30px,6vw,44px);margin:10px 0}
-.qrcover input{display:block;width:100%;max-width:300px;margin:8px auto;padding:12px;border-radius:12px;border:0;font-size:17px;font-family:var(--body);text-align:center;box-sizing:border-box}
-.qrres{border-radius:12px;padding:10px 12px;margin:8px 0;font-weight:700}
-.qrres.ok{background:#dcfce7;color:#15803d}.qrres.no{background:#fee2e2;color:#991b1b}.qrres.mid{background:#fef3c7;color:#92400e}
-.qrside .qrscore{font-weight:800;margin:4px 0;font-family:var(--display);font-size:30px}
-@media(max-width:860px){.qrmain{grid-template-columns:1fr}.qrlab{font-size:9px;padding:2px 5px}.qrpin{font-size:26px}}
+/* Escape quest: pass-the-tablet */
+.gcard.es{background:linear-gradient(135deg,#9a3412,#431407)}
+.es .ph::after,.es .ph::before{display:none!important}
+.esmain{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;align-items:start}
+.esroom{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.5);user-select:none;-webkit-user-select:none;background:#000}
+.esroom img{display:block;width:100%;pointer-events:none;transition:filter .4s}
+.esroom.tap{cursor:pointer}
+.esnum{position:absolute;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:#ffd54a;color:#1e293b;font-weight:900;font-size:19px;display:flex;align-items:center;justify-content:center;border:3px solid #fff;box-shadow:0 0 0 3px rgba(0,0,0,.35),0 0 22px #ffd54a;pointer-events:none;animation:bpulse 1.6s infinite}
+.esring{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px rgba(0,0,0,.4);pointer-events:none;width:46px;height:46px}
+.esmenu{position:fixed;z-index:30;background:#fff;border-radius:14px;padding:8px;box-shadow:0 12px 34px rgba(0,0,0,.5);display:grid;grid-template-columns:1fr 1fr;gap:5px;width:236px;animation:in .2s ease}
+.esmenu b{grid-column:1/-1;font-family:var(--display);color:var(--navy);font-size:15px;padding:2px 4px 4px}
+.esmenu button{border:0;border-radius:9px;background:#f1f5f9;color:var(--navy);font-weight:800;font-size:13px;padding:9px 6px;cursor:pointer;font-family:var(--body);min-height:38px}
+.esmenu button:hover{background:#ffedd5}
+.esmenu .x{grid-column:1/-1;background:transparent;color:#64748b;min-height:30px}
+.esspark{position:absolute;transform:translate(-50%,-50%);font-size:46px;pointer-events:none;z-index:4;animation:espop 1.3s ease forwards}
+@keyframes espop{0%{transform:translate(-50%,-50%) scale(.3);opacity:0}25%{transform:translate(-50%,-70%) scale(1.2);opacity:1}100%{transform:translate(-50%,-150%) scale(1);opacity:0}}
+.esnope{position:absolute;transform:translate(-50%,-50%);background:rgba(15,23,42,.88);color:#fff;font-weight:800;font-size:14px;padding:8px 12px;border-radius:999px;pointer-events:none;z-index:4;white-space:nowrap;animation:fadeout 1.4s forwards}
+.esbag{display:flex;align-items:center;gap:8px;margin-top:10px;background:rgba(255,255,255,.1);border-radius:14px;padding:8px 12px;min-height:54px;flex-wrap:wrap}
+.esbag>span:first-child{font-weight:800;font-size:13px;letter-spacing:1px;opacity:.8}
+.esbag #esBag{display:flex;gap:8px;flex-wrap:wrap}
+.estoast{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);background:#fff;color:var(--navy);font-weight:800;font-size:15px;padding:8px 14px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:4;white-space:nowrap;animation:in .25s ease}
+.esbag i{font-style:normal;font-size:28px;background:#fff;border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;animation:in .3s ease}
+.esside{background:#fff;color:var(--navy);border-radius:18px;padding:16px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.esside h3{font-family:var(--display);font-size:22px;margin:0 0 6px}
+.esside p{margin:0 0 10px;font-size:15px;line-height:1.45}
+.esrole{display:inline-block;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#ffedd5;color:#9a3412;margin-bottom:6px}
+.essteps{list-style:none;padding:0;margin:0 0 10px;display:grid;gap:8px}
+.essteps li{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:8px 10px;font-size:15px}
+.essteps li b.n{flex:none;width:26px;height:26px;border-radius:50%;background:#ffd54a;color:#1e293b;display:flex;align-items:center;justify-content:center;font-size:14px}
+.essteps li.done{background:#dcfce7;color:#15803d}.essteps li.done b.n{background:#22c55e;color:#fff}
+.essteps li.now{outline:2px solid #f59e0b}
+.essteps .act{font-weight:800}
+.essteps input{width:100%;border:2px solid #cbd5e1;border-radius:10px;padding:8px;font-size:15px;font-family:var(--body);box-sizing:border-box;margin-top:4px;color:var(--navy)}
+.essteps input:focus{outline:none;border-color:#ea580c}
+.eschips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+.eschips button{border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:5px 10px;font-size:13px;font-weight:700;cursor:pointer;color:var(--navy);font-family:var(--body);min-height:32px}
+.essmall{font-size:13px;color:#64748b}
+.esbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.esbtns .btn{min-height:44px;padding:10px 16px;font-size:15px}
+.escover{text-align:center;padding:36px 20px;max-width:580px;margin:16px auto;background:rgba(255,255,255,.08);border-radius:24px}
+.escover h2{font-family:var(--display);font-size:clamp(28px,6vw,42px);margin:10px 0}
+.escover input{display:block;width:100%;max-width:300px;margin:8px auto;padding:12px;border-radius:12px;border:0;font-size:17px;font-family:var(--body);text-align:center;box-sizing:border-box}
+.esrooms{display:flex;gap:8px;justify-content:center;margin:14px 0}
+.esrooms span{width:30%;max-width:150px;aspect-ratio:3/2;border-radius:10px;background-size:cover;background-position:center;border:3px solid rgba(255,255,255,.3)}
+.esrooms span.done{border-color:#22c55e}.esrooms span.now{border-color:#ffd54a}
+.esopen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(10,18,45,.72);z-index:6;text-align:center;animation:in .4s ease;padding:16px}
+.esopen h2{font-family:var(--display);font-size:clamp(26px,5vw,40px);margin:6px 0}
+@media(max-width:860px){.esmain{grid-template-columns:1fr}.esnum{width:30px;height:30px;font-size:15px}.esmenu{width:200px}}
 
 /* Notification Rush */
 .nrwrap{display:grid;grid-template-columns:minmax(0,420px) minmax(0,280px);gap:28px;justify-content:center;align-items:start}
@@ -324,7 +332,7 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 <button class="gcard g1" data-go="sb"><span class="ph" style="background-image:url(images/ot-pc-6.webp)"></span><span class="badge">✉️ SOLO · 5 MIN</span><span class="inner"><h2>Postcards</h2><p>Write 7 postcards from the world’s busiest places, one word at a time.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 <button class="gcard g2" data-go="nr"><span class="ph" style="background-image:url(images/ot-gate.webp)"></span><span class="badge">🏰 SOLO · 5 MIN</span><span class="inner"><h2>Gatekeeper</h2><p>15 visitors at the old town gate. Answer each one before the strain hits 100%.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 <button class="gcard feat bp" data-go="bp"><span class="ph" style="background-image:url(images/ot-hunt.webp)"></span><span class="badge">🔎 SOLO OR CLASS · 10 MIN</span><span class="inner"><span class="new">NEW</span><h2>The Big Picture</h2><p>One busy scene, 10 things to find. How fast can you spot them all?</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
-<button class="gcard feat qr" data-go="qr"><span class="ph" style="background-image:url(images/ot-map.webp)"></span><span class="badge">👥 PAIRS · ONE TABLET · 15 MIN</span><span class="inner"><span class="new">NEW</span><h2>The Quiet Route</h2><p>Two players, one tablet. One writes directions to a secret quiet spot, the other follows them through a busy tourist town. Then swap!</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+<button class="gcard feat es" data-go="es"><span class="ph" style="background-image:url(images/es-room2.webp)"></span><span class="badge">👥 PAIRS · ONE TABLET · 15 MIN</span><span class="inner"><span class="new">NEW</span><h2>Escape the Tourist Trap</h2><p>Two players, one tablet. One writes simple instructions (open the chest, pick up the key…), the other follows them to escape three rooms. Then swap!</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 </div>
 </section>
 
@@ -384,10 +392,10 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 </div>
 <div id="bpEnd"></div>
 </section>
-<section class="screen" id="qr">
-<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">🗺️ Round <span id="qrRound">1</span>/4</span><span class="pill">⭐ <span id="qrTeam">0</span></span></div>
-<div class="ddhead"><h1>The Quiet Route</h1><p>Two players, one tablet. The Local writes directions to a secret quiet spot. The Explorer follows them through the town. Avoid the crowds, then swap roles!</p></div>
-<div id="qrBody"></div>
+<section class="screen" id="es">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">🚪 Room <span id="esRoom">1</span>/3</span><span class="pill">⭐ <span id="esTeam">0</span></span></div>
+<div class="ddhead"><h1>Escape the Tourist Trap</h1><p>Two players, one tablet. The Local writes the way out, and the Explorer follows the instructions. Escape three rooms to reach the quiet streets!</p></div>
+<div id="esBody"></div>
 </section>
 
 <div class="foot">These games use the language from the <a href="overtourism-esl-lesson-a1-a2.html">Overtourism lesson</a>. Want the article, audio, worksheet, slides and teacher guide? <a href="overtourism-esl-lesson-a1-a2.html#buy">See the full lesson →</a></div>
@@ -575,57 +583,53 @@ window.bpStop=()=>clearInterval(T);
 document.querySelector('[data-go="bp"]').addEventListener('click',start);
 }
 {
-const QR={"img": "ot-map", "alt": "An illustrated map of an old canal town with busy tourist spots and quiet local corners", "starts": [0, 1, 2, 5], "targets": [6, 7, 8, 9, 10, 11], "places": [{"n": "the cathedral", "x": 46, "y": 18, "busy": true}, {"n": "the clock tower", "x": 86, "y": 30, "busy": true}, {"n": "the cruise ship harbor", "x": 90, "y": 10, "busy": true}, {"n": "Souvenir Street", "x": 12, "y": 40, "busy": true}, {"n": "the viewpoint", "x": 11, "y": 7, "busy": true}, {"n": "the market square", "x": 79, "y": 55, "busy": true}, {"n": "the hidden garden", "x": 23, "y": 57, "busy": false}, {"n": "the little bakery", "x": 63, "y": 40, "busy": false}, {"n": "the bookshop", "x": 10, "y": 89, "busy": false}, {"n": "the duck pond park", "x": 63, "y": 80, "busy": false}, {"n": "the little church", "x": 31, "y": 77, "busy": false}, {"n": "the fishing pier", "x": 88, "y": 86, "busy": false}, {"n": "the north bridge", "x": 31, "y": 35, "busy": false}, {"n": "the south bridge", "x": 50, "y": 61, "busy": false}], "minWords": 12, "words": [["residents", "resident"], ["crowded", "crowd"], ["local", "\\blocals?\\b"], ["fee", "\\bfees?\\b"], ["limit", "limit"]], "phrases": ["Go straight.", "Turn left.", "Turn right.", "Cross the bridge.", "Go past", "It is next to", "Don’t go to", "It is quiet."], "placeholder": "Start at the pin. Go past the … Turn left … Don’t go to the crowded …", "localTask": "Write directions from {start} to the secret quiet spot {target}. Don’t name the spot! Avoid the 👥 crowded places. Use the lesson words.", "avoidTip": "Tip: 👥 places are crowded with tourists. 🌿 places are quiet. A good route stays quiet!", "talk": "Talk about it: Were the directions clear? Which word helped the most?", "title": "The Quiet Route", "intro": "Two players, one tablet. The Local writes directions to a secret quiet spot. The Explorer follows them through the town. Avoid the crowds, then swap roles!"};
-const $=id=>document.getElementById(id),shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const P=QR.places,esc=t=>t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-let names=['Player 1','Player 2'],round=0,team=0,plan=[],dir='',trail=[],log=[];
-const local=()=>names[round%2],expl=()=>names[(round+1)%2];
-function makePlan(){const st=shuf(QR.starts),tg=shuf(QR.targets);plan=[0,1,2,3].map(i=>({s:st[i%st.length],t:tg[i]}))}
-function map(o){let h=`<div class="qrmap${o.tap?' tap':''}${window.qrNoLab?' nolab':''}" id="qrMap"><img src="images/${QR.img}.webp" alt="${QR.alt}">`;
- h+=P.map(p=>`<span class="qrlab ${p.busy?'b':'q'}" style="left:${p.x}%;top:${p.y}%;transform:translate(${p.x>78?'-92%':p.x<14?'-8%':'-50%'},-50%)">${p.busy?'👥 ':'🌿 '}${p.n}</span>`).join('');
- if(o.star!=null){const t=P[o.star];h+=`<span class="qrstar" style="left:${t.x}%;top:${t.y}%"></span>`}
- const s=P[o.start];h+=`<span class="qrpin" style="left:${s.x}%;top:${s.y}%">📍</span>`;
- if(o.trail&&o.trail.length){const pts=[o.start].concat(o.trail).map(i=>`${P[i].x},${P[i].y}`).join(' ');
-  h+=`<svg viewBox="0 0 100 100" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="#0ea5e9" stroke-width="0.8" stroke-dasharray="2 1.2" vector-effect="non-scaling-stroke" style="stroke-width:4px"/></svg>`;
-  h+=o.trail.map((i,k)=>`<span class="qrdot ${P[i].busy&&o.showBad?'bad':''}" style="left:${P[i].x}%;top:${P[i].y}%">${k+1}</span>`).join('')}
- return h+`</div><button class="qrtog" onclick="const m=document.getElementById('qrMap');m.classList.toggle('nolab');window.qrNoLab=m.classList.contains('nolab');this.textContent=window.qrNoLab?'🏷️ Show names':'🏷️ Hide names'">${window.qrNoLab?'🏷️ Show names':'🏷️ Hide names'}</button>`}
-function used(t){return QR.words.map(w=>new RegExp(w[1],'i').test(t))}
-function setup(){$('qrBody').innerHTML=`<div class="qrcover"><div style="font-size:54px">🗺️</div><h2>Grab a partner</h2><p>One of you is the <b>Local</b> and writes directions to a secret quiet spot. The other is the <b>Explorer</b> and follows them. Then you swap.</p><input id="qrN1" placeholder="Player 1 name" maxlength="20"><input id="qrN2" placeholder="Player 2 name" maxlength="20"><div class="actions"><button class="btn gold" id="qrGo">Start ▶</button></div></div>`;
- $('qrGo').onclick=()=>{names=[$('qrN1').value.trim()||'Player 1',$('qrN2').value.trim()||'Player 2'].map(esc);round=0;team=0;log=[];makePlan();hud();localTurn()}}
-function hud(){$('qrRound').textContent=Math.min(round+1,4);$('qrTeam').textContent=team}
-function localTurn(){const r=plan[round];dir='';
- $('qrBody').innerHTML=`<div class="qrcover" style="padding:24px"><span class="qrrole">Round ${round+1} · The Local</span><h2>${local()}, it’s your turn</h2><p>${expl()}, look away! Only ${local()} can see the next screen.</p><div class="actions"><button class="btn gold" id="qrShow">I’m ${local()}: show me the secret spot</button></div></div>`;
- $('qrShow').onclick=()=>{
- $('qrBody').innerHTML=`<div class="qrmain"><div>${map({start:r.s,star:r.t})}</div><aside class="qrside"><span class="qrrole">${local()} · The Local</span><h3>Secret spot: ${P[r.t].n}</h3><p>${QR.localTask.replace('{start}',`<b>${P[r.s].n}</b> 📍`).replace('{target}',`<b>${P[r.t].n}</b> ⭐`)}</p>
- <textarea id="qrTxt" placeholder="${QR.placeholder}"></textarea>
- <div class="qrsmall">Tap to add a phrase:</div><div class="qrchips">${QR.phrases.map(x=>`<button>${x}</button>`).join('')}</div>
- <div class="qrsmall">Lesson words used (+1 ⭐ each):</div><div class="qrwords" id="qrW">${QR.words.map(w=>`<span>${w[0]}</span>`).join('')}</div>
- <div class="qrsmall" id="qrCount"></div><div class="qrbtns"><button class="btn gold" id="qrDone" disabled>Done: pass the tablet ➤</button></div></aside></div>`;
- let warned=0;const ta=$('qrTxt'),upd=()=>{const u=used(ta.value);[...$('qrW').children].forEach((s,i)=>s.classList.toggle('on',u[i]));const n=(ta.value.match(/[A-Za-z’']+/g)||[]).length;$('qrCount').textContent=n<QR.minWords?`Write at least ${QR.minWords} words (${n} so far).`:`${n} words. Ready when you are!`;$('qrDone').disabled=n<QR.minWords;};
- ta.oninput=upd;upd();
- $('qrBody').querySelectorAll('.qrchips button').forEach(b=>b.onclick=()=>{const v=ta.value;ta.value=v+(v&&!/\s$/.test(v)?' ':'')+b.textContent+' ';ta.focus();upd()});
- $('qrDone').onclick=()=>{const t=ta.value.trim(),tn=P[r.t].n.replace(/^the /i,'');if(!warned&&t.toLowerCase().includes(tn.toLowerCase())){warned=1;$('qrCount').innerHTML='<b style="color:#b91c1c">Your directions name the secret spot. That makes it too easy! Describe it instead, or press Done again to send anyway.</b>';return}dir=t;pass()}}}
-function pass(){$('qrBody').innerHTML=`<div class="qrcover"><div style="font-size:54px">📲</div><h2>Pass the tablet to ${expl()}</h2><p>${local()}, no hints from now on!</p><div class="actions"><button class="btn gold" id="qrE">I’m ${expl()}: show me the directions</button></div></div>`;$('qrE').onclick=explore;scrollTo(0,0)}
-function explore(){const r=plan[round];trail=[];
- const draw=()=>{$('qrM').innerHTML=map({start:r.s,trail,tap:1});$('qrMap').onclick=tap;$('qrUndo').disabled=!trail.length;$('qrHere').disabled=!trail.length};
- $('qrBody').innerHTML=`<div class="qrmain"><div id="qrM"></div><aside class="qrside"><span class="qrrole">${expl()} · The Explorer</span><h3>Follow the directions</h3><p>You start at the 📍 pin. Tap each place you pass, in order. Tap the secret spot last, then press <b>I’m here!</b></p><div class="qrdir">${esc(dir)}</div><div class="qrbtns"><button class="btn gold" id="qrHere">📍 I’m here!</button><button class="btn glass" id="qrUndo">↶ Undo</button></div><p class="qrsmall" style="margin-top:8px">${QR.avoidTip}</p></aside></div>`;
- function tap(e){const m=$('qrMap').getBoundingClientRect(),x=(e.clientX-m.left)/m.width*100,y=(e.clientY-m.top)/m.height*100;let best=-1,bd=1e9;
-  P.forEach((p,i)=>{const d=Math.hypot((p.x-x)*m.width,(p.y-y)*m.height)/100;if(d<bd){bd=d;best=i}});
-  if(bd<m.width*.09&&best!==r.s&&trail[trail.length-1]!==best){trail.push(best);draw()}}
- $('qrUndo').onclick=()=>{trail.pop();draw()};$('qrHere').onclick=reveal;draw()}
-function reveal(){const r=plan[round],end=trail[trail.length-1],found=end===r.t,crowd=[...new Set(trail.filter(i=>P[i].busy))],wu=used(dir).filter(Boolean).length;
- const pts=(found?5:0)+wu-crowd.length;team+=Math.max(pts,0);log.push({l:local(),found,wu,crowd:crowd.length,pts:Math.max(pts,0)});hud();
- $('qrBody').innerHTML=`<div class="qrmain"><div>${map({start:r.s,star:r.t,trail,showBad:1})}</div><aside class="qrside"><h3>${found?'🎉 You found it!':'😮 Not quite!'}</h3>
- <div class="qrres ${found?'ok':'no'}">${found?`${expl()} reached ${P[r.t].n}. +5 ⭐`:`The secret spot was ${P[r.t].n} (the ⭐). ${expl()} ended at ${P[end].n}.`}</div>
- <div class="qrres ${wu?'ok':'mid'}">📝 ${local()} used ${wu} lesson ${wu===1?'word':'words'}. +${wu} ⭐</div>
- <div class="qrres ${crowd.length?'no':'ok'}">${crowd.length?`👥 The route went through ${crowd.map(i=>P[i].n).join(', ')}. −${crowd.length} ⭐`:'🌿 No crowds on the way. Nice quiet route!'}</div>
- <p class="qrscore">+${Math.max(pts,0)} ⭐</p><p class="qrsmall">${QR.talk}</p>
- <div class="qrbtns"><button class="btn gold" id="qrNext">${round<3?`Swap roles: ${expl()} is the Local →`:'See the final score 🏆'}</button></div></aside></div>`;
- if(found&&window.confetti)confetti(90);scrollTo(0,0);
- $('qrNext').onclick=()=>{round++;hud();if(round<4)localTurn();else final()}}
-function final(){const by=n=>log.filter(x=>x.l===n).reduce((a,x)=>a+x.pts,0),f=log.filter(x=>x.found).length;
- $('qrBody').innerHTML=`<div class="qrcover"><div style="font-size:54px">🏆</div><h2>Team score: ${team} ⭐</h2><p>You found <b>${f} of 4</b> secret spots.</p><p>Points from directions:<br><b>${names[0]}</b>: ${by(names[0])} ⭐ · <b>${names[1]}</b>: ${by(names[1])} ⭐</p><p>${f===4?'Perfect teamwork. You really know this town like locals!':f>=2?'Good teamwork! Clear directions make all the difference.':'Tricky! Try again, and use landmarks to make your directions clearer.'}</p><div class="actions"><button class="btn gold" id="qrAgain">Play again ↺</button></div></div>`;if(f>=2)confetti(150);$('qrAgain').onclick=setup}
-document.querySelector('[data-go="qr"]').addEventListener('click',()=>{hud();setup()});
+const ES={"minWords": 3, "ph": "Turn on the lamp on the desk.", "chips": ["Open the", "Pick up the", "Look under the", "Look behind the", "Move the", "Turn on the", "Unlock the", "on the left", "on the right", "next to the", "on the shelf", "on the floor"], "localTask": "The numbers show the way out. Write each step as a short instruction. Say <b>what</b> to do and <b>where</b> it is.", "talk": "Talk about it: Which instruction was the easiest to follow? Why?", "found": {"🗝️": "🗝️ You found a small key!", "🔑": "🔑 You found the big door key!", "💡": "💡 Light! Now you can see better.", "🧥": "🧥 A coat… something jingles!", "🔦": "🔦 A flashlight! Useful.", "🌬️": "🌬️ Fresh air! Something moves…", "📜": "📜 A note with a clue!", "🗺️": "🗺️ A map of the quiet streets!", "☂️": "☂️ An umbrella… and something underneath!", "🐦": "🐦 A bird flies out!", "🚪": "🚪 Click! The lock opens!"}, "verbs": {"open": "Open", "pickup": "Pick up", "under": "Look under", "behind": "Look behind", "move": "Move", "turnon": "Turn on", "unlock": "Unlock"}, "rooms": [{"name": "The hotel room", "img": "es-room1", "alt": "A cozy old-town hotel room with a wardrobe, bed, desk and big wooden door", "objects": [{"id": "box", "n": "the blue box", "x": 13, "y": 22, "r": 5}, {"id": "pillow", "n": "the pillow", "x": 65, "y": 49, "r": 5}, {"id": "bed", "n": "the bed", "x": 52, "y": 64, "r": 6}, {"id": "rug", "n": "the rug", "x": 45, "y": 87, "r": 7}, {"id": "lamp", "n": "the desk lamp", "x": 13, "y": 39, "r": 5}, {"id": "drawer", "n": "the desk drawer", "x": 15, "y": 71, "r": 5}, {"id": "plant", "n": "the plant on the desk", "x": 10, "y": 54, "r": 4.5}, {"id": "suitcase", "n": "the suitcase", "x": 75, "y": 80, "r": 7}, {"id": "painting", "n": "the painting", "x": 70, "y": 22, "r": 7}, {"id": "wardrobe", "n": "the wardrobe", "x": 29, "y": 42, "r": 8}, {"id": "window", "n": "the window", "x": 47, "y": 28, "r": 6}, {"id": "flowers", "n": "the flowers", "x": 80, "y": 47, "r": 3.5}, {"id": "chair", "n": "the chair", "x": 22, "y": 79, "r": 5}, {"id": "door", "n": "the door", "x": 89, "y": 42, "r": 7}], "chains": [[["lamp", "turnon", "💡"], ["rug", "under", "🗝️"], ["box", "open", "🔑"], ["door", "unlock", "🚪"]], [["wardrobe", "open", "🧥"], ["painting", "behind", "🗝️"], ["drawer", "open", "🔑"], ["door", "unlock", "🚪"]], [["suitcase", "open", "🔦"], ["pillow", "pickup", "🗝️"], ["plant", "move", "🔑"], ["door", "unlock", "🚪"]], [["window", "open", "🌬️"], ["flowers", "move", "🗝️"], ["box", "open", "🔑"], ["door", "unlock", "🚪"]]]}, {"name": "The souvenir shop", "img": "es-room2", "alt": "A cluttered souvenir shop with snow globes, hats, a treasure chest and a locked back door", "objects": [{"id": "globes", "n": "the snow globes", "x": 15, "y": 22, "r": 8}, {"id": "cards", "n": "the postcards", "x": 36, "y": 36, "r": 6}, {"id": "register", "n": "the cash register", "x": 18, "y": 48, "r": 6}, {"id": "umbrellas", "n": "the umbrellas", "x": 69, "y": 60, "r": 6}, {"id": "chest", "n": "the treasure chest", "x": 31, "y": 80, "r": 9}, {"id": "hats", "n": "the hats", "x": 52, "y": 33, "r": 7}, {"id": "clock", "n": "the cuckoo clock", "x": 64, "y": 15, "r": 5}, {"id": "maps", "n": "the basket of maps", "x": 89, "y": 79, "r": 7}, {"id": "cat", "n": "the cat", "x": 52, "y": 57, "r": 5}, {"id": "rug", "n": "the rug", "x": 60, "y": 90, "r": 6}, {"id": "bell", "n": "the bell", "x": 28, "y": 57, "r": 3}, {"id": "lamp", "n": "the lamp", "x": 49, "y": 5, "r": 4}, {"id": "door", "n": "the back door", "x": 82, "y": 33, "r": 8}], "chains": [[["register", "open", "📜"], ["cat", "pickup", "🗝️"], ["chest", "unlock", "🔑"], ["door", "unlock", "🚪"]], [["clock", "open", "🗝️"], ["maps", "pickup", "🗺️"], ["hats", "under", "🔑"], ["door", "unlock", "🚪"]], [["lamp", "turnon", "💡"], ["cards", "behind", "🗝️"], ["globes", "move", "🔑"], ["door", "unlock", "🚪"]], [["umbrellas", "move", "☂️"], ["rug", "under", "🗝️"], ["chest", "unlock", "🔑"], ["door", "unlock", "🚪"]]]}, {"name": "The secret courtyard", "img": "es-room3", "alt": "A hidden courtyard at sunset with a well, a cart, a bicycle and an iron gate", "objects": [{"id": "well", "n": "the well", "x": 40, "y": 74, "r": 7}, {"id": "bucket", "n": "the bucket", "x": 41, "y": 58, "r": 4}, {"id": "cart", "n": "the cart", "x": 14, "y": 79, "r": 8}, {"id": "pot", "n": "the flower pot", "x": 14, "y": 40, "r": 5}, {"id": "lantern", "n": "the lantern", "x": 35, "y": 14, "r": 4}, {"id": "stone", "n": "the loose stone", "x": 24, "y": 58, "r": 3.5}, {"id": "bench", "n": "the bench", "x": 79, "y": 78, "r": 7}, {"id": "cage", "n": "the birdcage", "x": 51, "y": 23, "r": 4.5}, {"id": "crates", "n": "the crates", "x": 55, "y": 55, "r": 6}, {"id": "bike", "n": "the bicycle", "x": 71, "y": 56, "r": 7}, {"id": "shutter", "n": "the window shutter", "x": 22, "y": 30, "r": 4}, {"id": "gate", "n": "the iron gate", "x": 89, "y": 42, "r": 7}], "chains": [[["lantern", "turnon", "💡"], ["stone", "move", "🗝️"], ["bucket", "pickup", "🔑"], ["gate", "unlock", "🚪"]], [["bench", "under", "📜"], ["crates", "behind", "🗝️"], ["cage", "open", "🔑"], ["gate", "unlock", "🚪"]], [["pot", "move", "📜"], ["cart", "under", "🗝️"], ["bike", "pickup", "🔑"], ["gate", "unlock", "🚪"]], [["shutter", "open", "🐦"], ["well", "behind", "🗝️"], ["crates", "move", "🔑"], ["gate", "unlock", "🚪"]]]}], "nope": ["Nothing happens…", "Hmm, not that.", "That doesn’t work.", "Nope! Try again.", "Nothing there."], "title": "Escape the Tourist Trap", "intro": "Two players, one tablet. The Local writes the way out, and the Explorer follows the instructions. Escape three rooms to reach the quiet streets!", "story": "You’re stuck in a tourist trap! Escape three rooms to reach the quiet streets where the locals live.", "win": "You escaped the tourist trap!"};
+const $=id=>document.getElementById(id),pick=a=>a[Math.floor(Math.random()*a.length)],esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let names=['Player 1','Player 2'],ri=0,team=0,chain=[],steps=[],ins=[],bag=[],tries=0,log=[];
+const local=()=>names[ri%2],expl=()=>names[(ri+1)%2],R=()=>ES.rooms[ri],O=id=>R().objects.find(o=>o.id===id);
+function hud(){$('esRoom').textContent=Math.min(ri+1,ES.rooms.length);$('esTeam').textContent=team}
+function rooms(){return `<div class="esrooms">${ES.rooms.map((r,i)=>`<span class="${i<ri?'done':i===ri?'now':''}" style="background-image:url(images/${r.img}.webp)"></span>`).join('')}</div>`}
+function setup(){ri=0;team=0;log=[];hud();$('esBody').innerHTML=`<div class="escover"><div style="font-size:54px">🗝️</div><h2>Grab a partner</h2><p>${ES.story}</p><p>One of you is the <b>Local</b>, who knows the way out and writes the instructions. The other is the <b>Explorer</b>, who follows them. Swap in every room.</p>${rooms()}<input id="esN1" placeholder="Player 1 name" maxlength="20"><input id="esN2" placeholder="Player 2 name" maxlength="20"><div class="actions"><button class="btn gold" id="esGo">Start ▶</button></div></div>`;
+ $('esGo').onclick=()=>{names=[$('esN1').value.trim()||'Player 1',$('esN2').value.trim()||'Player 2'].map(esc);cover()}}
+function cover(){chain=pick(R().chains);hud();$('esBody').innerHTML=`<div class="escover"><span class="esrole">Room ${ri+1} · ${R().name}</span>${rooms()}<h2>${local()} is the Local</h2><p>${expl()}, look away! Only ${local()} can see the next screen.</p><div class="actions"><button class="btn gold" id="esShow">I’m ${local()}: show me the way out</button></div></div>`;$('esShow').onclick=plan;scrollTo(0,0)}
+function room(o){let h=`<div class="esroom${o.tap?' tap':''}" id="esR"><img src="images/${R().img}.webp" alt="${R().alt}">`;
+ if(o.nums)h+=chain.map((s,i)=>{const ob=O(s[0]);return `<span class="esnum" style="left:${ob.x}%;top:${ob.y}%">${i+1}</span>`}).join('');
+ return h+'</div>'}
+function plan(){$('esBody').innerHTML=`<div class="esmain"><div>${room({nums:1})}</div><aside class="esside"><span class="esrole">${local()} · The Local</span><h3>Write the way out</h3><p>${ES.localTask}</p>
+ <ul class="essteps">${chain.map((s,i)=>{const ob=O(s[0]);return `<li><b class="n">${i+1}</b><div style="flex:1"><span class="act">${ES.verbs[s[1]]}</span> · ${ob.n}<input data-i="${i}" placeholder="${i===0?ES.ph:''}" autocomplete="off"></div></li>`}).join('')}</ul>
+ <div class="essmall">Tap to add:</div><div class="eschips">${ES.chips.map(c=>`<button>${c}</button>`).join('')}</div>
+ <div class="essmall" id="esMsg"></div><div class="esbtns"><button class="btn gold" id="esDone" disabled>Done: pass the tablet ➤</button></div></aside></div>`;
+ let last=null;const inp=[...$('esBody').querySelectorAll('.essteps input')];
+ const upd=()=>{const bad=inp.findIndex(x=>(x.value.match(/[A-Za-z’']+/g)||[]).length<ES.minWords);$('esDone').disabled=bad>=0;$('esMsg').textContent=bad>=0?`Write each step in at least ${ES.minWords} words.`:'Great! Ready to pass the tablet.'};
+ inp.forEach(x=>{x.oninput=upd;x.onfocus=()=>last=x});last=inp[0];upd();
+ $('esBody').querySelectorAll('.eschips button').forEach(b=>b.onclick=()=>{const v=last.value;last.value=v+(v&&!/\s$/.test(v)?' ':'')+b.textContent+' ';last.focus();upd()});
+ $('esDone').onclick=()=>{ins=inp.map(x=>x.value.trim());pass()}}
+function pass(){$('esBody').innerHTML=`<div class="escover"><div style="font-size:54px">📲</div><h2>Pass the tablet to ${expl()}</h2><p>${local()}, no pointing and no hints from now on!</p><div class="actions"><button class="btn gold" id="esE">I’m ${expl()}: let me in</button></div></div>`;$('esE').onclick=play;scrollTo(0,0)}
+function play(){steps=[];bag=[];tries=0;let pts=0,wrong=0;
+ $('esBody').innerHTML=`<div class="esmain"><div>${room({tap:1})}<div class="esbag"><span>🎒 BACKPACK</span><span id="esBag"></span></div></div><aside class="esside"><span class="esrole">${expl()} · The Explorer</span><h3>Follow the instructions</h3><p>Tap something in the room, then choose what to do with it. Do the steps in order!</p><ul class="essteps" id="esList"></ul><p class="essmall">Wrong moves cost a star. You can’t ask ${local()} for help!</p></aside></div>`;
+ const list=()=>{$('esList').innerHTML=ins.map((t,i)=>`<li class="${i<steps.length?'done':i===steps.length?'now':''}"><b class="n">${i<steps.length?'✓':i+1}</b><div>${esc(t)}</div></li>`).join('')};list();
+ const R0=$('esR');
+ R0.onclick=e=>{if(e.target.closest('.esopen')||steps.length>=chain.length)return;document.querySelectorAll('.esmenu,.esring').forEach(x=>x.remove());const m=R0.getBoundingClientRect(),x=(e.clientX-m.left)/m.width*100,y=(e.clientY-m.top)/m.height*100;
+  let best=null,bd=1e9;R().objects.forEach(o=>{const d=Math.hypot((o.x-x)*m.width,(o.y-y)*m.height)/100;if(d<bd){bd=d;best=o}});
+  if(!best||bd>m.width*(best.r/100+.03)){nope(x,y,'Nothing interesting here');return}
+  R0.insertAdjacentHTML('beforeend',`<span class="esring" style="left:${best.x}%;top:${best.y}%"></span>`);
+  const menu=document.createElement('div');menu.className='esmenu';
+  menu.innerHTML=`<b>${best.n}</b>${Object.keys(ES.verbs).map(v=>`<button data-v="${v}">${ES.verbs[v]}</button>`).join('')}<button class="x">✕ Cancel</button>`;document.body.appendChild(menu);const mw=menu.offsetWidth,mh=menu.offsetHeight;menu.style.left=Math.min(Math.max(e.clientX-mw/2,8),innerWidth-mw-8)+'px';menu.style.top=(e.clientY+24+mh<innerHeight?e.clientY+24:Math.max(8,e.clientY-mh-24))+'px';
+  menu.querySelector('.x').onclick=ev=>{ev.stopPropagation();document.querySelectorAll('.esmenu,.esring').forEach(x=>x.remove())};
+  menu.querySelectorAll('[data-v]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();document.querySelectorAll('.esmenu,.esring').forEach(x=>x.remove());
+   const s=chain[steps.length];
+   if(s[0]===best.id&&s[1]===b.dataset.v){steps.push(s);pts+=tries===0?3:1;tries=0;spark(best,s[2]);toast((ES.found[s[2]]||'Well done!'));if(s[2]&&s[2]!=='🚪')bag.push(s[2]);$('esBag').innerHTML=bag.map(i=>`<i>${i}</i>`).join('');list();
+    if(window.confetti)confetti(25);if(steps.length===chain.length)setTimeout(()=>done(pts,wrong),900)}
+   else{tries++;wrong++;nope(best.x,best.y,pick(ES.nope))}})};
+ function spark(o,e){const s=document.createElement('span');s.className='esspark';s.textContent=e||'✨';s.style.left=o.x+'%';s.style.top=o.y+'%';R0.appendChild(s);setTimeout(()=>s.remove(),1300)}
+ function toast(t){R0.querySelectorAll('.estoast').forEach(x=>x.remove());const d=document.createElement('div');d.className='estoast';d.textContent=t;R0.appendChild(d);setTimeout(()=>d.remove(),2200)}
+ function nope(x,y,t){const s=document.createElement('span');s.className='esnope';s.textContent=t;s.style.left=Math.min(Math.max(x,15),85)+'%';s.style.top=y+'%';R0.appendChild(s);setTimeout(()=>s.remove(),1400)}}
+function done(pts,wrong){document.querySelectorAll('.esmenu').forEach(x=>x.remove());const p=Math.max(pts-wrong,0);team+=p;log.push({l:local(),p,wrong});hud();
+ $('esR').insertAdjacentHTML('beforeend',`<div class="esopen"><div style="font-size:56px">🚪✨</div><h2>${ri<ES.rooms.length-1?'The door is open!':'You escaped!'}</h2><p>${wrong?`${wrong} wrong ${wrong===1?'move':'moves'}. `:'No wrong moves! '}+${p} ⭐</p><p class="essmall" style="color:#e2e8f0">${ES.talk}</p><div class="actions"><button class="btn gold" id="esNext">${ri<ES.rooms.length-1?`Next room: ${expl()} is the Local →`:'See the final score 🏆'}</button></div></div>`);
+ confetti(110);$('esNext').onclick=()=>{ri++;if(ri<ES.rooms.length)cover();else final()}}
+function final(){hud();const by=n=>log.filter(x=>x.l===n).reduce((a,x)=>a+x.p,0),max=ES.rooms.length*12,w=log.reduce((a,x)=>a+x.wrong,0);
+ $('esBody').innerHTML=`<div class="escover"><div style="font-size:54px">🏆</div><h2>${ES.win}</h2>${rooms()}<p>Team score: <b>${team}</b> of ${max} ⭐ · ${w} wrong ${w===1?'move':'moves'}</p><p>Stars from the instructions:<br><b>${names[0]}</b>: ${by(names[0])} ⭐ · <b>${names[1]}</b>: ${by(names[1])} ⭐</p><p>${w===0?'Perfect! Your instructions were crystal clear.':w<5?'Great teamwork! Clear instructions make all the difference.':'You made it! Next time, describe exactly where things are.'}</p><div class="actions"><button class="btn gold" id="esAgain">Play again ↺</button></div></div>`;confetti(160);$('esAgain').onclick=setup}
+document.querySelector('[data-go="es"]').addEventListener('click',setup);addEventListener('scroll',()=>document.querySelectorAll('.esmenu,.esring').forEach(x=>x.remove()),{passive:true});
 setup();
 }
 </script>
