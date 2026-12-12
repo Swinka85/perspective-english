@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Digital Detox Bonus Games (B1–B2) | Perspective English</title>
-<meta name="description" content="Three free bonus games for the Digital Detox ESL lesson. No sign-up.">
+<meta name="description" content="Five free bonus games for the Digital Detox ESL lesson. No sign-up.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,6 +17,9 @@ body{font-family:var(--body);color:#fff;background:var(--deep);-webkit-tap-highl
 .bg{position:fixed;inset:0;background:url(images/dd-bonus-menu.webp) center/cover;filter:blur(6px) brightness(.45);transform:scale(1.05);z-index:-1}
 .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,61,.55),rgba(15,26,61,.92))}
 .top{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;max-width:900px;margin:0 auto}
+.lv{display:flex;gap:6px;flex-wrap:wrap}.lv a{color:#fff;font-weight:800;font-size:12px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:5px 10px}.lv a.on{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.top{flex-wrap:wrap;gap:8px}
+@media(max-width:520px){.brand{display:none}}
 .brand{font-family:var(--display);letter-spacing:5px;font-size:16px}
 .top a{color:#fff;font-size:14px;opacity:.85}
 .screen{display:none;max-width:900px;margin:0 auto;padding:6px 18px 40px}
@@ -99,6 +102,107 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 @media(max-width:860px){.sbwrap{grid-template-columns:1fr;gap:14px}.scene{aspect-ratio:16/9}.pscreen{min-height:340px}}
 @media(max-width:640px){.games{grid-template-columns:1fr}.hero{min-height:360px}.hero .kick{font-size:11px;letter-spacing:2px}.hero .txt{padding:20px}}
 
+
+
+/* The Big Picture */
+.bp .ph::after,.bp .ph::before{display:none!important}
+.gcard.bp{background:linear-gradient(135deg,#6d28d9,#3b0764)}
+.bpmain{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:16px;align-items:start}
+.bpview{position:relative;border-radius:18px;overflow:auto;box-shadow:0 18px 50px rgba(0,0,0,.5);background:#000;max-height:78vh}
+.bpscene{position:relative;width:100%;cursor:crosshair;user-select:none;-webkit-user-select:none}
+.bpview.zoomed .bpscene{width:230%}
+.bpscene img{display:block;width:100%;pointer-events:none}
+.bpring{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:4px solid #22c55e;box-shadow:0 0 0 3px rgba(255,255,255,.7),0 0 18px rgba(34,197,94,.8);pointer-events:none;animation:bpop .35s ease}
+.bphint{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:4px dashed #ffd54a;pointer-events:none;animation:bpulse 1s 3}
+@keyframes bpop{from{transform:translate(-50%,-50%) scale(.3);opacity:0}}
+@keyframes bpulse{50%{transform:translate(-50%,-50%) scale(1.25);opacity:.4}}
+.bpmiss{position:absolute;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:rgba(239,68,68,.92);display:flex;align-items:center;justify-content:center;font-weight:800;pointer-events:none;animation:fadeout 1s forwards}
+.bpside{background:#fff;color:var(--navy);border-radius:18px;padding:16px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.bpside h3{font-family:var(--display);font-size:24px;margin:0 0 4px}
+.bpside p{margin:0 0 10px;font-size:14px;color:#475569}
+.bplist{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.bplist li{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;background:#f1f5f9;font-weight:700;font-size:15px;cursor:pointer;transition:.3s}
+.bplist li i{width:22px;height:22px;border-radius:50%;border:2px solid #cbd5e1;flex:none;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:12px}
+.bplist li.f{background:#dcfce7;color:#15803d;text-decoration:line-through}
+.bplist li.f i{background:#22c55e;border-color:#22c55e;color:#fff}
+.bpbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.bpbtns .btn{min-height:42px;padding:10px 16px;font-size:14px}
+.bpbtns .glass{background:#eef2ff;color:var(--navy)}
+.bpcard{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#fff;color:var(--navy);border-radius:16px;padding:12px 18px;box-shadow:0 14px 40px rgba(0,0,0,.45);max-width:92vw;z-index:20;text-align:center;animation:in .3s ease}
+.bpcard b{font-family:var(--display);font-size:22px;display:block}
+.bpwin{background:rgba(255,255,255,.1);border-radius:20px;padding:22px;text-align:center;max-width:560px;margin:16px auto 0}
+.bpwin h2{font-family:var(--display);font-size:38px;margin:4px 0}
+@media(max-width:860px){.bpmain{grid-template-columns:1fr}.bpview{max-height:none}.bplist{grid-template-columns:1fr 1fr}.bplist li{font-size:13px;padding:6px 8px}}
+
+
+/* Escape room (real puzzles) */
+.gcard.er{background:linear-gradient(135deg,#7c2d12,#1c0a04)}
+.er .ph::after,.er .ph::before{display:none!important}
+.ertop{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 10px}
+.ertimer{font-family:var(--display);font-size:26px;background:rgba(0,0,0,.35);padding:4px 14px;border-radius:12px;font-variant-numeric:tabular-nums}
+.ertimer.low{color:#fca5a5}
+.ertop .btn{min-height:40px;padding:8px 14px;font-size:14px}
+.ermain{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+.erroom{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.5);user-select:none;-webkit-user-select:none;background:#000;cursor:pointer;perspective:900px}
+.erroom>img{display:block;width:100%;pointer-events:none;transition:filter 1.2s}
+.erroom.dark>img{filter:brightness(.28) saturate(.6)}
+.erroom.sel{cursor:crosshair}
+.erhole,.erpiece,.eredit,.erglow,.erspot{position:absolute;pointer-events:none}
+.erhole{z-index:1;-webkit-mask-image:radial-gradient(ellipse at center,#000 50%,transparent 78%);mask-image:radial-gradient(ellipse at center,#000 50%,transparent 78%)}
+.erhole.blur{filter:blur(10px) brightness(.6)}.erhole.dark{background:radial-gradient(ellipse,#140a04,#2e1d0f 70%,transparent)}.erhole.light{-webkit-mask-image:none;mask-image:none;background:radial-gradient(ellipse at center,#fffbe6,#ffe08a 55%,#f5b942);box-shadow:0 0 40px 10px rgba(255,214,120,.7)}
+.erpiece{z-index:2;transition:transform 1.1s cubic-bezier(.25,.8,.3,1);filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}
+.eredit{inset:0;z-index:2;background-size:cover;opacity:0;transition:opacity 1.3s ease}
+.eredit.on{opacity:1}
+.erglow{z-index:3;transform:translate(-50%,-50%);width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,230,150,.7),rgba(255,200,90,.2) 35%,transparent 65%);mix-blend-mode:screen;opacity:0;transition:opacity .9s}
+.erglow.on{opacity:1}
+.erspot{z-index:3;transform:translate(-50%,-50%);width:22%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,250,220,.85),rgba(255,240,180,.35) 40%,transparent 70%);mix-blend-mode:screen;animation:erspot 1.6s ease-out}
+@keyframes erfly{0%{transform:translate(-50%,-50%) scale(.6);opacity:0}15%{opacity:1;transform:translate(-50%,-60%) scale(1.2)}100%{transform:translate(250%,-400%) scale(1);opacity:0}}
+@keyframes erspot{0%{opacity:0;transform:translate(-80%,-30%) scale(.6)}60%{opacity:1}100%{transform:translate(-50%,-50%) scale(1)}}
+.erroom.shake{animation:shake .4s}
+.ermsg{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);max-width:88%;background:rgba(15,23,42,.92);color:#fff;font-weight:700;font-size:15px;line-height:1.35;padding:9px 14px;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:6;text-align:center;animation:in .25s ease}
+.erpop{position:absolute;transform:translate(-50%,-50%);font-size:46px;pointer-events:none;z-index:5;animation:espop 1.3s ease forwards}
+@keyframes espop{0%{transform:translate(-50%,-50%) scale(.3);opacity:0}25%{transform:translate(-50%,-70%) scale(1.2);opacity:1}100%{transform:translate(-50%,-150%) scale(1);opacity:0}}
+.erbag{display:flex;align-items:center;gap:8px;margin-top:10px;background:rgba(255,255,255,.1);border-radius:14px;padding:8px 12px;min-height:58px;flex-wrap:wrap}
+.erbag>span{font-weight:800;font-size:13px;letter-spacing:1px;opacity:.8}
+.erbag button{font-size:28px;background:#fff;border:3px solid transparent;border-radius:12px;width:50px;height:50px;cursor:pointer;display:flex;align-items:center;justify-content:center;animation:in .3s ease}
+.erbag button.on{border-color:#ffd54a;box-shadow:0 0 0 3px rgba(255,213,74,.4);transform:translateY(-3px)}
+.erbag small{flex-basis:100%;font-size:13px;color:#fde68a}
+.erside{background:#fff;color:var(--navy);border-radius:18px;padding:16px;box-shadow:0 18px 50px rgba(0,0,0,.35);font-size:15px;line-height:1.45}
+.erside h3{font-family:var(--display);font-size:21px;margin:0 0 6px}
+.erside ul{padding-left:18px;margin:6px 0}
+.erside .hint{background:#fef3c7;color:#92400e;border-radius:12px;padding:10px 12px;margin-top:10px;font-weight:700}
+.erclose{position:fixed;inset:0;z-index:50;background:rgba(5,10,25,.78);display:flex;align-items:center;justify-content:center;padding:16px;animation:in .25s ease}
+.ercard{max-width:440px;width:100%;border-radius:18px;padding:22px;box-shadow:0 24px 60px rgba(0,0,0,.6);position:relative;max-height:92vh;overflow:auto}
+.ercard.paper{background:#fbf3df;color:#3b2a14;font-family:Caveat,cursive;font-size:25px;line-height:1.35;transform:rotate(-1deg)}
+.ercard.paper p{margin:0 0 10px}
+.ercard.metal{background:linear-gradient(160deg,#c9a24a,#8a6a22);color:#2a1d05;text-align:center}
+.ercard.metal h4,.ercard.paper h4{font-family:var(--display);font-size:22px;margin:0 0 12px}
+.ercard .x{position:absolute;top:8px;right:10px;border:0;background:rgba(0,0,0,.12);border-radius:50%;width:36px;height:36px;font-size:18px;cursor:pointer}
+.erwheels{display:flex;gap:8px;justify-content:center;margin:10px 0 14px}
+.erwheel{display:flex;flex-direction:column;align-items:center;gap:4px}
+.erwheel button{border:0;background:rgba(0,0,0,.2);color:#fff;border-radius:8px;width:48px;height:34px;font-size:16px;cursor:pointer}
+.erwheel b{display:flex;align-items:center;justify-content:center;width:48px;height:58px;background:#1f1505;color:#ffd54a;font-family:var(--display);font-size:34px;border-radius:8px;box-shadow:inset 0 3px 8px rgba(0,0,0,.6)}
+.erletters{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin:10px 0 14px}
+.erletters input{width:38px;height:52px;text-align:center;font-family:var(--display);font-size:28px;text-transform:uppercase;background:#1f1505;color:#ffd54a;border:2px solid #5b4310;border-radius:8px;padding:0}
+.erletters input:focus{outline:none;border-color:#ffd54a}
+.ercard .go{border:0;background:#1f1505;color:#ffd54a;font-weight:800;font-size:17px;border-radius:12px;padding:12px 22px;cursor:pointer;min-height:46px}
+.ercard.shake{animation:shake .4s}
+.ercard .wrong{min-height:22px;font-weight:800;color:#7f1d1d;margin-top:8px;font-family:var(--body);font-size:15px}
+.ersym{font-size:44px;letter-spacing:10px;text-align:center;margin:10px 0}
+.erbox{border:2px dashed #b08a4a;border-radius:10px;padding:8px 10px;font-size:22px;margin-top:8px}
+.ercover{text-align:center;padding:30px 20px;max-width:600px;margin:10px auto;background:rgba(255,255,255,.08);border-radius:24px}
+.ercover h2{font-family:var(--display);font-size:clamp(28px,6vw,42px);margin:8px 0}
+.ermodes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.ermodes button{border:0;border-radius:16px;padding:16px;background:#fff;color:var(--navy);cursor:pointer;text-align:left;font-family:var(--body)}
+.ermodes button b{display:block;font-family:var(--display);font-size:20px;margin:4px 0}
+.ermodes button span{font-size:14px;color:#475569}
+.erqr{background:#fff;border-radius:16px;padding:12px;width:210px;margin:12px auto}
+.erqr svg{display:block;width:100%;height:auto}
+.erguide{max-width:560px;margin:0 auto}
+.erguide .pg{background:#fbf3df;color:#3b2a14;border-radius:14px;padding:16px 18px;margin:12px 0;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.erguide .pg h3{font-family:var(--display);margin:0 0 8px;font-size:21px}
+.erguide table{border-collapse:collapse;font-size:24px}.erguide td{padding:4px 12px;border-bottom:1px solid #e5d3a8}
+@media(max-width:860px){.ermain{grid-template-columns:1fr}.ermodes{grid-template-columns:1fr}.erletters{gap:4px}.erletters input{width:29px;height:44px;font-size:22px}}
 
 /* Notification Rush */
 .nrwrap{display:grid;grid-template-columns:minmax(0,420px) minmax(0,280px);gap:28px;justify-content:center;align-items:start}
@@ -216,18 +320,20 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 <body>
 <div class="bg"></div>
 <canvas id="conf"></canvas>
-<div class="top"><span class="brand">PERSPECTIVE</span><a href="digital-detox-practice-room.html">← Practice Room</a></div>
+<div class="top"><span class="brand">PERSPECTIVE</span><nav class="lv"><a href="digital-detox-bonus-games-a1-a2.html">A1–A2</a><a href="digital-detox-bonus-games.html" class="on">B1–B2</a><a href="digital-detox-bonus-games-c1-c2.html">C1–C2</a></nav><a href="digital-detox-practice-room.html">← Practice Room</a></div>
 
 <section class="screen on" id="menu">
 <div class="hero"><img src="images/dd-bonus-menu.webp" alt="Friends talking in a café with their phones in a pile on the table"><div class="txt">
 <div class="kick">Bonus games · Digital Detox · B1–B2</div>
 <div class="title">Ready to play?</div>
-<div class="lead">Three games with the words and sentences from this lesson. Free, no sign-up.</div></div></div>
+<div class="lead">Five games with the words and sentences from this lesson. Free, no sign-up.</div></div></div>
 <div class="games">
 <button class="gcard feat" data-go="dd"><span class="ph" style="background-image:url(images/dd-detox-desk-1.webp)"></span><span class="badge">🔍 SOLO OR CLASS · 10 MIN</span><span class="inner"><h2>Detox Days</h2><p>Slide from Day 1 to Day 30. Tap what changed in three scenes and answer with the lesson’s words.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 
 <button class="gcard g1" data-go="sb"><span class="ph" style="background-image:url(images/dd-bonus-builder.webp)"></span><span class="badge">💬 SOLO · 5 MIN</span><span class="inner"><h2>Sentence Builder</h2><p>Rebuild 7 sentences from the lesson, one message at a time.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 <button class="gcard g2" data-go="nr"><span class="ph" style="background-image:url(images/dd-bonus-2.webp)"></span><span class="badge">🔔 SOLO · 5 MIN</span><span class="inner"><h2>Notification Rush</h2><p>20 notifications. Answer each one before it times out, or your battery dies.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+<button class="gcard feat bp" data-go="bp"><span class="ph" style="background-image:url(images/dd-bp.webp)"></span><span class="badge">🔎 SOLO OR CLASS · 10 MIN</span><span class="inner"><h2>The Big Picture</h2><p>One busy scene, 15 things to find. How fast can you spot them all?</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+<button class="gcard feat er" data-go="er"><span class="ph" style="background-image:url(images/dd-room.webp)"></span><span class="badge">🗝️ SOLO OR PAIRS · 15 MIN</span><span class="inner"><h2>Unplug and Get Out</h2><p>It’s Detox Day and you’re locked in your bedroom! Find clues, crack the locks and get out in 15 minutes. Play solo, or in pairs with the clue book on a phone.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 </div>
 </section>
 
@@ -277,6 +383,21 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 <div class="panel" id="panel"></div>
 </div>
 </section>
+<section class="screen" id="bp">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">⏱️ <span id="bpTime">0:00</span></span><span class="pill">🔎 <span id="bpCnt">0</span>/15</span><span class="pill">💡 <span id="bpHl">3</span></span></div>
+<div class="ddhead"><h1>The Big Picture: Detox Day</h1><p>Find all 15 things in the picture. Tap them. Wrong taps add 5 seconds!</p></div>
+<div class="bpmain">
+<div class="bpview" id="bpView"><div class="bpscene" id="bpScene"><img src="images/dd-bp.webp" alt="A busy family home on a Sunday afternoon"></div></div>
+<aside class="bpside"><h3>Find these</h3><p>Tap a word to hear it. Use 🔍 Zoom on a phone.</p><ul class="bplist" id="bpList"></ul>
+<div class="bpbtns"><button class="btn gold" id="bpHint">💡 Hint</button><button class="btn glass" id="bpZoom">🔍 Zoom in</button><button class="btn glass" id="bpRe">↺ Restart</button></div></aside>
+</div>
+<div id="bpEnd"></div>
+</section>
+<section class="screen" id="er">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">🗝️ Escape Room</span></div>
+<div class="ddhead"><h1>Unplug and Get Out</h1><p>It’s Detox Day and you’re locked in your bedroom! Find clues, crack the locks and get out in 15 minutes. No screens allowed. Play solo, or in pairs with the clue book on a second phone.</p></div>
+<div id="erBody"></div>
+</section>
 
 <div class="foot">These games use the language from the <a href="digital-detox-esl-lesson.html">Digital Detox lesson</a>. Want the article, audio, worksheet, slides and teacher guide? <a href="digital-detox-esl-lesson.html#buy">See the full lesson →</a></div>
 
@@ -289,7 +410,7 @@ const BONUS={
 };
 const $=id=>document.getElementById(id);
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo(0,0);if(id!=='sb')stopT();if(id!=='nr')nrStop()}
+function go(id){if(window.bpStop&&id!=='bp')bpStop();document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo(0,0);if(id!=='sb')stopT();if(id!=='nr')nrStop()}
 document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
 const cv=$('conf'),cx=cv.getContext('2d');let parts=[];function size(){cv.width=innerWidth;cv.height=innerHeight}size();addEventListener('resize',size);
 function confetti(n=80){const c=['#ffd54a','#22c55e','#38bdf8','#f472b6','#fff'],start=!parts.length;for(let i=0;i<n;i++)parts.push({x:innerWidth/2,y:innerHeight/2.2,vx:(Math.random()-.5)*14,vy:Math.random()*-12-4,s:Math.random()*7+4,c:c[i%5],r:Math.random()*6,l:90});if(start)tick()}
@@ -447,6 +568,98 @@ $('stage').onclick=e=>{const r=$('stage').getBoundingClientRect(),x=(e.clientX-r
  if(bd<r.width*.085){act={s,i:best,step:found[key(s,best)]?3:1};draw();panel();if(innerWidth<900)$('panel').scrollIntoView({behavior:'smooth',block:'start'})}
  else{const m=document.createElement('span');m.className='miss';m.textContent='✕';m.style.left=x+'%';m.style.top=y+'%';$('stage').appendChild(m);setTimeout(()=>m.remove(),1000);$('tip').textContent='Nothing there. Try another spot!'}};
 load();setDay(1);
+}
+
+{
+const IT=[{"w": "a teenager on his phone", "x": 21, "y": 40, "r": 5, "s": "Every notification pulls him back to his phone."}, {"w": "a pot boiling over", "x": 11, "y": 24, "r": 4, "s": "A tablet is a big distraction when you’re cooking!"}, {"w": "a tablet in the kitchen", "x": 17.5, "y": 22, "r": 3, "s": "She can’t disconnect, even in the kitchen."}, {"w": "a smartwatch", "x": 60, "y": 84, "r": 3.5, "s": "A smartwatch means constant notifications on your wrist."}, {"w": "a basket for phones", "x": 86, "y": 81, "r": 6, "s": "Phones in the basket: an intentional family rule."}, {"w": "a dad reading a book", "x": 45, "y": 33, "r": 5, "s": "Dad has chosen to disconnect with a good book."}, {"w": "a board game", "x": 43, "y": 70, "r": 5.5, "s": "A board game: no notifications, just fun."}, {"w": "a yoga mat", "x": 76, "y": 41, "r": 6, "s": "Yoga is a great way to disconnect."}, {"w": "a dog with its leash", "x": 91.5, "y": 38, "r": 4.5, "s": "The dog is waiting. Time to disconnect and go outside!"}, {"w": "a laptop with lots of windows", "x": 72, "y": 62, "r": 6, "s": "So many open windows: a constant distraction."}, {"w": "headphones", "x": 58, "y": 69, "r": 3.5, "s": "Headphones off: an intentional break."}, {"w": "a TV nobody is watching", "x": 68.5, "y": 23, "r": 5, "s": "A TV that nobody watches is just constant noise."}, {"w": "a camera", "x": 42.3, "y": 12, "r": 3, "s": "Taking photos with a real camera feels more intentional."}, {"w": "a clock at three o’clock", "x": 90, "y": 9, "r": 4, "s": "Without distractions, the afternoon feels longer."}, {"w": "a child drawing", "x": 28, "y": 82, "r": 5, "s": "Drawing needs focus, not notifications."}];
+const $=id=>document.getElementById(id);
+let found=new Set(),hints=3,t0=0,pen=0,T=null;
+const fmt=x=>Math.floor(x/60)+':'+String(x%60).padStart(2,'0'),secs=()=>Math.floor((Date.now()-t0)/1000)+pen;
+function upd(){$('bpTime').textContent=fmt(secs());$('bpCnt').textContent=found.size;$('bpHl').textContent=hints;$('bpHint').disabled=!hints}
+function speak(w){try{const u=new SpeechSynthesisUtterance(w);u.lang='en-US';speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function start(){found=new Set();hints=3;pen=0;t0=Date.now();$('bpEnd').innerHTML='';document.querySelectorAll('.bpring,.bphint').forEach(e=>e.remove());
+ $('bpList').innerHTML=IT.map((it,i)=>`<li data-i="${i}"><i></i>${it.w}</li>`).join('');
+ $('bpList').querySelectorAll('li').forEach(li=>li.onclick=()=>speak(IT[+li.dataset.i].w));clearInterval(T);T=setInterval(upd,500);upd()}
+function card(it){document.querySelectorAll('.bpcard').forEach(c=>c.remove());const c=document.createElement('div');c.className='bpcard';c.innerHTML=`<b>${it.w}</b>${it.s}`;document.body.appendChild(c);setTimeout(()=>c.remove(),2800)}
+$('bpScene').onclick=e=>{const r=$('bpScene').getBoundingClientRect(),x=(e.clientX-r.left)/r.width*100,y=(e.clientY-r.top)/r.height*100;let hit=-1;
+ IT.forEach((it,i)=>{if(found.has(i))return;if(Math.hypot((it.x-x)*r.width,(it.y-y)*r.height)/100<it.r/100*r.width)hit=i});
+ if(hit>=0){const it=IT[hit];found.add(hit);const g=document.createElement('span');g.className='bpring';g.style.cssText=`left:${it.x}%;top:${it.y}%;width:${it.r*2}%;aspect-ratio:1`;$('bpScene').appendChild(g);
+  $('bpList').querySelector(`[data-i="${hit}"]`).classList.add('f');card(it);speak(it.w);upd();
+  if(found.size===IT.length){clearInterval(T);$('bpEnd').innerHTML=`<div class="bpwin"><div style="font-size:54px">🔎</div><h2>You saw the big picture!</h2><p>All ${IT.length} found in ${fmt(secs())}. Can you beat it?</p><button class="btn gold" id="bpAgain">Play again ↺</button></div>`;$('bpAgain').onclick=start;if(window.confetti)confetti(160);setTimeout(()=>$('bpEnd').scrollIntoView({behavior:'smooth',block:'center'}),600)}}
+ else{pen+=5;const m=document.createElement('span');m.className='bpmiss';m.textContent='✕';m.style.left=x+'%';m.style.top=y+'%';$('bpScene').appendChild(m);setTimeout(()=>m.remove(),1000);upd()}};
+$('bpHint').onclick=()=>{if(!hints)return;const left=IT.map((_,i)=>i).filter(i=>!found.has(i));if(!left.length)return;hints--;const it=IT[left[Math.floor(Math.random()*left.length)]];const h=document.createElement('span');h.className='bphint';h.style.cssText=`left:${it.x}%;top:${it.y}%;width:${it.r*3}%;aspect-ratio:1`;$('bpScene').appendChild(h);setTimeout(()=>h.remove(),3200);upd()};
+$('bpZoom').onclick=()=>{const z=$('bpView').classList.toggle('zoomed');$('bpZoom').textContent=z?'🔍 Zoom out':'🔍 Zoom in'};
+$('bpRe').onclick=start;
+window.bpStop=()=>clearInterval(T);
+document.querySelector('[data-go="bp"]').addEventListener('click',start);
+}
+{
+const ER={"rooms": [{"id": "room1", "name": "Your bedroom", "img": "dd-room", "mins": 15, "alt": "A cozy bedroom in the evening with a bed, a bookshelf, a desk, a wardrobe and a door", "objects": [{"id": "laptop", "n": "the laptop", "x": 52, "y": 52.5, "r": 4.5}, {"id": "box", "n": "the wooden box with a lock", "x": 33, "y": 38.5, "r": 4}, {"id": "drawer", "n": "the desk drawer with a lock", "x": 62.5, "y": 62, "r": 4}, {"id": "door", "n": "the door", "x": 95, "y": 47, "r": 6}, {"id": "phone", "n": "your phone", "x": 21.5, "y": 70, "r": 3.5}, {"id": "clock", "n": "the clock", "x": 61, "y": 20, "r": 5}, {"id": "poster", "n": "the poster", "x": 48.5, "y": 26, "r": 6}, {"id": "wardrobe", "n": "the wardrobe", "x": 78, "y": 46, "r": 8}, {"id": "wbox", "n": "the box on the wardrobe", "x": 73, "y": 7, "r": 3.5}, {"id": "books", "n": "the books", "x": 30, "y": 22, "r": 4}, {"id": "trophy", "n": "the trophy", "x": 28.7, "y": 50.5, "r": 2.5}, {"id": "photo", "n": "the photo", "x": 34, "y": 51, "r": 2.8}, {"id": "ball", "n": "the football", "x": 30, "y": 62.5, "r": 3}, {"id": "globe", "n": "the globe", "x": 34, "y": 10, "r": 3}, {"id": "lamp", "n": "the bedside lamp", "x": 15, "y": 59, "r": 3.5}, {"id": "desklamp", "n": "the desk lamp", "x": 60, "y": 42, "r": 3}, {"id": "window", "n": "the window", "x": 7, "y": 28, "r": 5}, {"id": "bed", "n": "the bed", "x": 9, "y": 75, "r": 5}, {"id": "blanket", "n": "the blanket", "x": 35, "y": 90, "r": 6}, {"id": "chair", "n": "the chair", "x": 48.5, "y": 65, "r": 3.5}, {"id": "rug", "n": "the rug", "x": 68, "y": 92, "r": 4.5}, {"id": "plant", "n": "the plant", "x": 43, "y": 47, "r": 3}, {"id": "pencils", "n": "the pencils", "x": 58.5, "y": 48, "r": 2}, {"id": "ceiling", "n": "the ceiling lamp", "x": 49, "y": 3, "r": 4}, {"id": "drawers", "n": "the other drawers", "x": 62.5, "y": 76, "r": 3.5}], "rules": {"laptop": [{"set": "laptop", "card": "note"}], "box": [{"not": ["box"], "lock": {"t": "digit", "code": "0300", "title": "boxLock"}, "set": "box", "anim": {"edit": "dd-room-box", "mask": [27, 30, 39, 46], "alt": {"t": "lid", "box": [28.5, 35, 37, 42.5]}}, "give": "📄", "card": "clip"}, {"say": "boxEmpty"}], "drawer": [{"not": ["drawer"], "lock": {"t": "word", "code": "DISCONNECT", "title": "drawerLock"}, "set": "drawer", "anim": {"edit": "dd-room-drawer", "mask": [56, 52, 69, 72], "alt": {"t": "slide", "box": [58, 56.5, 67, 65]}}, "give": "🔑", "say": "drawerOpen"}, {"say": "drawerEmpty"}], "door": [{"use": "🔑", "exit": 1, "take": "🔑", "anim": {"edit": "dd-room-door", "mask": [83, 0, 100, 96], "alt": {"t": "swingR", "box": [90.5, 3, 100, 92], "hole": "light"}}}]}, "read": {"📄": "clip"}, "hints": [["laptop", "Your sister left a note. Look at the laptop on the desk."], ["box", "The note talks about the clock. Write the time as 4 numbers for the wooden box."], ["drawer", "Read the magazine page. The missing word opens the desk drawer."], ["zz", "Select the key in your backpack and tap the door."]], "hintsPair": [["laptop", "Your sister left a note. Look at the laptop on the desk."], ["box", "Ask your Guide to read the note. Then look at the clock and write the time as 4 numbers."], ["drawer", "Read the magazine page to your Guide. Their glossary has the missing word."], ["zz", "Select the key in your backpack and tap the door."]], "text": {"intro": "It’s Detox Day! Your sister hid your door key and left clues around your bedroom. Your friends are waiting at the park. Find the key and get out!", "note": "<h4>📝 A sticky note on the laptop</h4><p>Detox Day rule: no screens! 😉</p><p>Want your key back? The code for the wooden box is the time on the wall clock.</p><p>— Your sister</p>", "notePair": "<h4>📝 A sticky note on the laptop</h4><p>There’s a note from your sister… but the writing is tiny!</p><p style=\"font-size:20px\">Your Guide has a copy. Ask them to read it.</p>", "clip": "<h4>📄 A page from a magazine</h4><p>Sometimes it feels good to <b>________</b> for a whole day.</p><div class=\"erbox\">notification · constant · distraction · intentional · disconnect</div>", "clipPair": "<h4>📄 A page from a magazine</h4><p>Sometimes it feels good to <b>________</b> for a whole day.</p><p style=\"font-size:20px\">Read it to your Guide. Their glossary has the missing word.</p>", "lockQ_room1": "What time is it? Use 4 numbers.", "boxLock": "Wooden box: 4-number lock", "drawerLock": "Desk drawer: letter lock", "boxEmpty": "The box is empty now.", "drawerOpen": "The drawer opens. Your door key is inside! 🔑", "drawerEmpty": "Just pens and old chargers.", "look_door": "The door is locked. You need the key.", "look_phone": "Your phone is charging. It’s Detox Day, so no phone! And no, the key isn’t behind it.", "look_clock": "Tick, tock. Your friends won’t wait forever!", "look_poster": "Mountains. One day you’ll go hiking there, without your phone.", "look_wardrobe": "Clothes and an old board game. No key in here.", "look_wbox": "Old toys. Nothing useful.", "look_books": "Lots of books. Maybe you should read one later.", "look_trophy": "Your football trophy from last year.", "look_photo": "A photo from a family trip.", "look_ball": "A football. You’ll need it at the park!", "look_globe": "You spin the globe. Nothing hidden here.", "look_lamp": "A warm little lamp.", "look_desklamp": "The desk lamp is on.", "look_window": "The sun is going down. Hurry!", "look_bed": "You look under the pillow. No key.", "look_blanket": "A soft blanket. Nothing under it.", "look_chair": "Just a chair.", "look_rug": "Nothing under the rug.", "look_plant": "A plant. It needs some water.", "look_pencils": "Pencils and pens.", "look_ceiling": "The ceiling lamp. Too high to reach.", "look_drawers": "These drawers are full of socks.", "start": "Find the key before your friends leave!", "out": ""}}], "edits": ["dd-room-door", "dd-room-drawer", "dd-room-box"], "items": {"📄": "magazine page", "🔑": "door key"}, "text": {"title": "Unplug and Get Out", "intro": "It’s Detox Day and you’re locked in your bedroom! Find clues, crack the locks and get out in 15 minutes. No screens allowed. Play solo, or in pairs with the clue book on a second phone.", "story": "It’s Detox Day! Your sister hid your door key and left clues around your bedroom. Your friends are waiting at the park. Find the key and get out!", "rule": "One room. 15 minutes. No screens. Go!", "soloHow": "Tap things to look at them. Read every note carefully!", "pairHow": "You’re the <b>Explorer</b>. Describe what you see to your Guide, and listen to their clues.", "how": ["Tap an object to look at it or open it.", "Tap an item in your backpack to read it or select it, then tap where to use it.", "Stuck? You have 3 hints."], "tooDark": "It’s too dark to see.", "nothingThere": "There’s nothing there.", "nothingSpecial": "Nothing special here.", "cantUse": "That doesn’t work there.", "timeup": "⏰ Time’s up! Your friends are still waiting. Hurry!", "wrongCode": "Click… the lock doesn’t open.", "wrongWord": "That word doesn’t fit the lock.", "wordLock": "It needs a word with {n} letters.", "noHints": "No hints left. You can do it!", "win": "You’re out! 🌳", "winText": "You got out, and you didn’t touch a single screen! Your friends are waiting at the park.", "guideIntro": "Your partner is locked in their bedroom. You can’t see it, but this book has what they need. Ask questions and listen carefully!", "guide": "<div class=\"pg\"><h3>📝 Your sister’s note</h3><p>Detox Day rule: no screens! Want your key back? The code for the wooden box is the time on the wall clock.</p><p>The Explorer can see the clock. Ask them what time it shows.</p></div><div class=\"pg\"><h3>📚 Glossary</h3><p><b>notification</b>: an alert or message from an app</p><p><b>constant</b>: happening all the time, without stopping</p><p><b>distraction</b>: something that takes your attention away</p><p><b>intentional</b>: done deliberately, on purpose</p><p><b>disconnect</b>: to stop being connected; to go offline</p></div><div class=\"pg\"><h3>💬 Tips for the Guide</h3><p>Ask: <i>What can you see? Is there a lock? How many numbers or letters?</i></p><p>Never look at the Explorer’s screen!</p></div>"}, "qr": "<svg width=\"41mm\" height=\"41mm\" version=\"1.1\" viewBox=\"0 0 41 41\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M2,2H3V3H2zM3,2H4V3H3zM4,2H5V3H4zM5,2H6V3H5zM6,2H7V3H6zM7,2H8V3H7zM8,2H9V3H8zM12,2H13V3H12zM16,2H17V3H16zM17,2H18V3H17zM20,2H21V3H20zM24,2H25V3H24zM25,2H26V3H25zM29,2H30V3H29zM32,2H33V3H32zM33,2H34V3H33zM34,2H35V3H34zM35,2H36V3H35zM36,2H37V3H36zM37,2H38V3H37zM38,2H39V3H38zM2,3H3V4H2zM8,3H9V4H8zM11,3H12V4H11zM14,3H15V4H14zM15,3H16V4H15zM20,3H21V4H20zM21,3H22V4H21zM24,3H25V4H24zM25,3H26V4H25zM26,3H27V4H26zM28,3H29V4H28zM29,3H30V4H29zM30,3H31V4H30zM32,3H33V4H32zM38,3H39V4H38zM2,4H3V5H2zM4,4H5V5H4zM5,4H6V5H5zM6,4H7V5H6zM8,4H9V5H8zM11,4H12V5H11zM13,4H14V5H13zM14,4H15V5H14zM16,4H17V5H16zM17,4H18V5H17zM19,4H20V5H19zM21,4H22V5H21zM22,4H23V5H22zM25,4H26V5H25zM26,4H27V5H26zM30,4H31V5H30zM32,4H33V5H32zM34,4H35V5H34zM35,4H36V5H35zM36,4H37V5H36zM38,4H39V5H38zM2,5H3V6H2zM4,5H5V6H4zM5,5H6V6H5zM6,5H7V6H6zM8,5H9V6H8zM14,5H15V6H14zM16,5H17V6H16zM18,5H19V6H18zM20,5H21V6H20zM24,5H25V6H24zM26,5H27V6H26zM28,5H29V6H28zM30,5H31V6H30zM32,5H33V6H32zM34,5H35V6H34zM35,5H36V6H35zM36,5H37V6H36zM38,5H39V6H38zM2,6H3V7H2zM4,6H5V7H4zM5,6H6V7H5zM6,6H7V7H6zM8,6H9V7H8zM12,6H13V7H12zM13,6H14V7H13zM14,6H15V7H14zM16,6H17V7H16zM20,6H21V7H20zM25,6H26V7H25zM27,6H28V7H27zM28,6H29V7H28zM29,6H30V7H29zM30,6H31V7H30zM32,6H33V7H32zM34,6H35V7H34zM35,6H36V7H35zM36,6H37V7H36zM38,6H39V7H38zM2,7H3V8H2zM8,7H9V8H8zM10,7H11V8H10zM13,7H14V8H13zM16,7H17V8H16zM17,7H18V8H17zM21,7H22V8H21zM23,7H24V8H23zM24,7H25V8H24zM26,7H27V8H26zM27,7H28V8H27zM29,7H30V8H29zM30,7H31V8H30zM32,7H33V8H32zM38,7H39V8H38zM2,8H3V9H2zM3,8H4V9H3zM4,8H5V9H4zM5,8H6V9H5zM6,8H7V9H6zM7,8H8V9H7zM8,8H9V9H8zM10,8H11V9H10zM12,8H13V9H12zM14,8H15V9H14zM16,8H17V9H16zM18,8H19V9H18zM20,8H21V9H20zM22,8H23V9H22zM24,8H25V9H24zM26,8H27V9H26zM28,8H29V9H28zM30,8H31V9H30zM32,8H33V9H32zM33,8H34V9H33zM34,8H35V9H34zM35,8H36V9H35zM36,8H37V9H36zM37,8H38V9H37zM38,8H39V9H38zM12,9H13V10H12zM16,9H17V10H16zM17,9H18V10H17zM19,9H20V10H19zM20,9H21V10H20zM23,9H24V10H23zM24,9H25V10H24zM25,9H26V10H25zM30,9H31V10H30zM2,10H3V11H2zM5,10H6V11H5zM7,10H8V11H7zM8,10H9V11H8zM10,10H11V11H10zM11,10H12V11H11zM12,10H13V11H12zM16,10H17V11H16zM18,10H19V11H18zM19,10H20V11H19zM20,10H21V11H20zM21,10H22V11H21zM22,10H23V11H22zM23,10H24V11H23zM26,10H27V11H26zM27,10H28V11H27zM28,10H29V11H28zM30,10H31V11H30zM31,10H32V11H31zM33,10H34V11H33zM3,11H4V12H3zM4,11H5V12H4zM5,11H6V12H5zM6,11H7V12H6zM10,11H11V12H10zM11,11H12V12H11zM13,11H14V12H13zM14,11H15V12H14zM15,11H16V12H15zM16,11H17V12H16zM17,11H18V12H17zM18,11H19V12H18zM20,11H21V12H20zM21,11H22V12H21zM26,11H27V12H26zM30,11H31V12H30zM31,11H32V12H31zM32,11H33V12H32zM36,11H37V12H36zM38,11H39V12H38zM3,12H4V13H3zM4,12H5V13H4zM5,12H6V13H5zM7,12H8V13H7zM8,12H9V13H8zM9,12H10V13H9zM11,12H12V13H11zM13,12H14V13H13zM14,12H15V13H14zM17,12H18V13H17zM20,12H21V13H20zM21,12H22V13H21zM27,12H28V13H27zM28,12H29V13H28zM32,12H33V13H32zM34,12H35V13H34zM35,12H36V13H35zM37,12H38V13H37zM38,12H39V13H38zM2,13H3V14H2zM6,13H7V14H6zM7,13H8V14H7zM9,13H10V14H9zM15,13H16V14H15zM18,13H19V14H18zM20,13H21V14H20zM21,13H22V14H21zM22,13H23V14H22zM23,13H24V14H23zM26,13H27V14H26zM27,13H28V14H27zM30,13H31V14H30zM2,14H3V15H2zM8,14H9V15H8zM9,14H10V15H9zM10,14H11V15H10zM12,14H13V15H12zM13,14H14V15H13zM14,14H15V15H14zM16,14H17V15H16zM17,14H18V15H17zM19,14H20V15H19zM22,14H23V15H22zM23,14H24V15H23zM24,14H25V15H24zM26,14H27V15H26zM27,14H28V15H27zM29,14H30V15H29zM30,14H31V15H30zM31,14H32V15H31zM32,14H33V15H32zM33,14H34V15H33zM37,14H38V15H37zM38,14H39V15H38zM4,15H5V16H4zM5,15H6V16H5zM6,15H7V16H6zM7,15H8V16H7zM10,15H11V16H10zM11,15H12V16H11zM15,15H16V16H15zM16,15H17V16H16zM20,15H21V16H20zM21,15H22V16H21zM22,15H23V16H22zM23,15H24V16H23zM24,15H25V16H24zM26,15H27V16H26zM27,15H28V16H27zM28,15H29V16H28zM31,15H32V16H31zM32,15H33V16H32zM33,15H34V16H33zM36,15H37V16H36zM37,15H38V16H37zM38,15H39V16H38zM2,16H3V17H2zM6,16H7V17H6zM7,16H8V17H7zM8,16H9V17H8zM11,16H12V17H11zM12,16H13V17H12zM13,16H14V17H13zM14,16H15V17H14zM15,16H16V17H15zM25,16H26V17H25zM26,16H27V17H26zM28,16H29V17H28zM32,16H33V17H32zM33,16H34V17H33zM34,16H35V17H34zM36,16H37V17H36zM37,16H38V17H37zM38,16H39V17H38zM3,17H4V18H3zM4,17H5V18H4zM9,17H10V18H9zM10,17H11V18H10zM14,17H15V18H14zM17,17H18V18H17zM18,17H19V18H18zM21,17H22V18H21zM22,17H23V18H22zM23,17H24V18H23zM24,17H25V18H24zM25,17H26V18H25zM26,17H27V18H26zM27,17H28V18H27zM28,17H29V18H28zM29,17H30V18H29zM30,17H31V18H30zM32,17H33V18H32zM34,17H35V18H34zM37,17H38V18H37zM3,18H4V19H3zM5,18H6V19H5zM8,18H9V19H8zM9,18H10V19H9zM10,18H11V19H10zM11,18H12V19H11zM12,18H13V19H12zM13,18H14V19H13zM14,18H15V19H14zM16,18H17V19H16zM18,18H19V19H18zM21,18H22V19H21zM22,18H23V19H22zM25,18H26V19H25zM31,18H32V19H31zM32,18H33V19H32zM33,18H34V19H33zM35,18H36V19H35zM36,18H37V19H36zM3,19H4V20H3zM4,19H5V20H4zM7,19H8V20H7zM11,19H12V20H11zM12,19H13V20H12zM13,19H14V20H13zM17,19H18V20H17zM21,19H22V20H21zM25,19H26V20H25zM26,19H27V20H26zM27,19H28V20H27zM28,19H29V20H28zM32,19H33V20H32zM33,19H34V20H33zM34,19H35V20H34zM35,19H36V20H35zM37,19H38V20H37zM38,19H39V20H38zM2,20H3V21H2zM3,20H4V21H3zM5,20H6V21H5zM8,20H9V21H8zM9,20H10V21H9zM10,20H11V21H10zM11,20H12V21H11zM14,20H15V21H14zM15,20H16V21H15zM16,20H17V21H16zM21,20H22V21H21zM22,20H23V21H22zM23,20H24V21H23zM27,20H28V21H27zM31,20H32V21H31zM32,20H33V21H32zM33,20H34V21H33zM37,20H38V21H37zM38,20H39V21H38zM3,21H4V22H3zM5,21H6V22H5zM7,21H8V22H7zM9,21H10V22H9zM10,21H11V22H10zM12,21H13V22H12zM14,21H15V22H14zM16,21H17V22H16zM17,21H18V22H17zM18,21H19V22H18zM19,21H20V22H19zM21,21H22V22H21zM22,21H23V22H22zM23,21H24V22H23zM24,21H25V22H24zM26,21H27V22H26zM30,21H31V22H30zM36,21H37V22H36zM37,21H38V22H37zM3,22H4V23H3zM5,22H6V23H5zM6,22H7V23H6zM7,22H8V23H7zM8,22H9V23H8zM11,22H12V23H11zM14,22H15V23H14zM18,22H19V23H18zM21,22H22V23H21zM23,22H24V23H23zM25,22H26V23H25zM26,22H27V23H26zM27,22H28V23H27zM28,22H29V23H28zM30,22H31V23H30zM32,22H33V23H32zM34,22H35V23H34zM37,22H38V23H37zM3,23H4V24H3zM4,23H5V24H4zM6,23H7V24H6zM9,23H10V24H9zM12,23H13V24H12zM16,23H17V24H16zM18,23H19V24H18zM19,23H20V24H19zM22,23H23V24H22zM26,23H27V24H26zM30,23H31V24H30zM32,23H33V24H32zM33,23H34V24H33zM35,23H36V24H35zM38,23H39V24H38zM2,24H3V25H2zM3,24H4V25H3zM4,24H5V25H4zM6,24H7V25H6zM8,24H9V25H8zM10,24H11V25H10zM13,24H14V25H13zM14,24H15V25H14zM15,24H16V25H15zM16,24H17V25H16zM20,24H21V25H20zM21,24H22V25H21zM23,24H24V25H23zM24,24H25V25H24zM27,24H28V25H27zM32,24H33V25H32zM37,24H38V25H37zM38,24H39V25H38zM4,25H5V26H4zM6,25H7V26H6zM7,25H8V26H7zM9,25H10V26H9zM10,25H11V26H10zM11,25H12V26H11zM12,25H13V26H12zM14,25H15V26H14zM15,25H16V26H15zM17,25H18V26H17zM18,25H19V26H18zM20,25H21V26H20zM25,25H26V26H25zM26,25H27V26H26zM27,25H28V26H27zM28,25H29V26H28zM29,25H30V26H29zM31,25H32V26H31zM37,25H38V26H37zM38,25H39V26H38zM4,26H5V27H4zM8,26H9V27H8zM10,26H11V27H10zM12,26H13V27H12zM15,26H16V27H15zM18,26H19V27H18zM20,26H21V27H20zM21,26H22V27H21zM26,26H27V27H26zM27,26H28V27H27zM28,26H29V27H28zM31,26H32V27H31zM32,26H33V27H32zM33,26H34V27H33zM35,26H36V27H35zM37,26H38V27H37zM3,27H4V28H3zM7,27H8V28H7zM13,27H14V28H13zM14,27H15V28H14zM17,27H18V28H17zM19,27H20V28H19zM20,27H21V28H20zM23,27H24V28H23zM24,27H25V28H24zM26,27H27V28H26zM31,27H32V28H31zM32,27H33V28H32zM33,27H34V28H33zM37,27H38V28H37zM38,27H39V28H38zM2,28H3V29H2zM4,28H5V29H4zM5,28H6V29H5zM6,28H7V29H6zM7,28H8V29H7zM8,28H9V29H8zM10,28H11V29H10zM12,28H13V29H12zM13,28H14V29H13zM15,28H16V29H15zM17,28H18V29H17zM18,28H19V29H18zM19,28H20V29H19zM20,28H21V29H20zM22,28H23V29H22zM23,28H24V29H23zM24,28H25V29H24zM25,28H26V29H25zM26,28H27V29H26zM28,28H29V29H28zM31,28H32V29H31zM32,28H33V29H32zM33,28H34V29H33zM35,28H36V29H35zM38,28H39V29H38zM3,29H4V30H3zM4,29H5V30H4zM5,29H6V30H5zM6,29H7V30H6zM7,29H8V30H7zM9,29H10V30H9zM11,29H12V30H11zM12,29H13V30H12zM14,29H15V30H14zM15,29H16V30H15zM16,29H17V30H16zM18,29H19V30H18zM19,29H20V30H19zM20,29H21V30H20zM21,29H22V30H21zM23,29H24V30H23zM24,29H25V30H24zM27,29H28V30H27zM28,29H29V30H28zM29,29H30V30H29zM30,29H31V30H30zM31,29H32V30H31zM32,29H33V30H32zM2,30H3V31H2zM3,30H4V31H3zM5,30H6V31H5zM8,30H9V31H8zM11,30H12V31H11zM14,30H15V31H14zM15,30H16V31H15zM16,30H17V31H16zM17,30H18V31H17zM19,30H20V31H19zM21,30H22V31H21zM22,30H23V31H22zM23,30H24V31H23zM24,30H25V31H24zM26,30H27V31H26zM30,30H31V31H30zM31,30H32V31H31zM32,30H33V31H32zM33,30H34V31H33zM34,30H35V31H34zM36,30H37V31H36zM37,30H38V31H37zM38,30H39V31H38zM10,31H11V32H10zM13,31H14V32H13zM14,31H15V32H14zM18,31H19V32H18zM19,31H20V32H19zM22,31H23V32H22zM23,31H24V32H23zM25,31H26V32H25zM26,31H27V32H26zM27,31H28V32H27zM28,31H29V32H28zM30,31H31V32H30zM34,31H35V32H34zM35,31H36V32H35zM38,31H39V32H38zM2,32H3V33H2zM3,32H4V33H3zM4,32H5V33H4zM5,32H6V33H5zM6,32H7V33H6zM7,32H8V33H7zM8,32H9V33H8zM12,32H13V33H12zM19,32H20V33H19zM24,32H25V33H24zM26,32H27V33H26zM27,32H28V33H27zM28,32H29V33H28zM29,32H30V33H29zM30,32H31V33H30zM32,32H33V33H32zM34,32H35V33H34zM35,32H36V33H35zM37,32H38V33H37zM38,32H39V33H38zM2,33H3V34H2zM8,33H9V34H8zM10,33H11V34H10zM11,33H12V34H11zM12,33H13V34H12zM13,33H14V34H13zM15,33H16V34H15zM17,33H18V34H17zM22,33H23V34H22zM23,33H24V34H23zM26,33H27V34H26zM28,33H29V34H28zM30,33H31V34H30zM34,33H35V34H34zM35,33H36V34H35zM36,33H37V34H36zM37,33H38V34H37zM2,34H3V35H2zM4,34H5V35H4zM5,34H6V35H5zM6,34H7V35H6zM8,34H9V35H8zM11,34H12V35H11zM12,34H13V35H12zM13,34H14V35H13zM14,34H15V35H14zM17,34H18V35H17zM19,34H20V35H19zM21,34H22V35H21zM24,34H25V35H24zM27,34H28V35H27zM28,34H29V35H28zM30,34H31V35H30zM31,34H32V35H31zM32,34H33V35H32zM33,34H34V35H33zM34,34H35V35H34zM35,34H36V35H35zM38,34H39V35H38zM2,35H3V36H2zM4,35H5V36H4zM5,35H6V36H5zM6,35H7V36H6zM8,35H9V36H8zM10,35H11V36H10zM12,35H13V36H12zM13,35H14V36H13zM16,35H17V36H16zM17,35H18V36H17zM21,35H22V36H21zM22,35H23V36H22zM24,35H25V36H24zM26,35H27V36H26zM27,35H28V36H27zM30,35H31V36H30zM33,35H34V36H33zM34,35H35V36H34zM36,35H37V36H36zM37,35H38V36H37zM2,36H3V37H2zM4,36H5V37H4zM5,36H6V37H5zM6,36H7V37H6zM8,36H9V37H8zM11,36H12V37H11zM12,36H13V37H12zM13,36H14V37H13zM15,36H16V37H15zM16,36H17V37H16zM18,36H19V37H18zM22,36H23V37H22zM23,36H24V37H23zM24,36H25V37H24zM27,36H28V37H27zM31,36H32V37H31zM33,36H34V37H33zM34,36H35V37H34zM36,36H37V37H36zM37,36H38V37H37zM38,36H39V37H38zM2,37H3V38H2zM8,37H9V38H8zM16,37H17V38H16zM17,37H18V38H17zM23,37H24V38H23zM24,37H25V38H24zM26,37H27V38H26zM27,37H28V38H27zM29,37H30V38H29zM30,37H31V38H30zM31,37H32V38H31zM32,37H33V38H32zM33,37H34V38H33zM2,38H3V39H2zM3,38H4V39H3zM4,38H5V39H4zM5,38H6V39H5zM6,38H7V39H6zM7,38H8V39H7zM8,38H9V39H8zM10,38H11V39H10zM11,38H12V39H11zM12,38H13V39H12zM13,38H14V39H13zM14,38H15V39H14zM15,38H16V39H15zM18,38H19V39H18zM19,38H20V39H19zM20,38H21V39H20zM21,38H22V39H21zM22,38H23V39H22zM23,38H24V39H23zM26,38H27V39H26zM27,38H28V39H27zM29,38H30V39H29zM30,38H31V39H30zM31,38H32V39H31zM32,38H33V39H32zM35,38H36V39H35zM37,38H38V39H37zM38,38H39V39H38z\" id=\"qr-path\" fill=\"#000000\" fill-opacity=\"1\" fill-rule=\"nonzero\" stroke=\"none\"/></svg>"};
+const $=id=>document.getElementById(id);
+let S={},timer=null,mode='solo',ri=0,R=null,tAll=0;
+const T=ER.text,RT=()=>R.text,tx=k=>{const r=RT();return (mode==='pair'&&r[k+'Pair']!=null)?r[k+'Pair']:(r[k]!=null?r[k]:(mode==='pair'&&T[k+'Pair']!=null?T[k+'Pair']:T[k]))};
+function setup(){clearInterval(timer);$('erBody').innerHTML=`<div class="ercover"><div style="font-size:54px">🗝️</div><h2>${T.title}</h2><p>${T.story}</p>
+ <div class="ermodes"><button id="erSolo"><span>👤 ON YOUR OWN</span><b>Solo</b><span>Find the clues, crack the locks and escape on your own.</span></button><button id="erPair"><span>👥 TWO PLAYERS</span><b>Pair</b><span>The Explorer has the rooms. The Guide has the clue book on a phone. Talk to escape!</span></button></div><p style="opacity:.8;font-size:14px">${T.rule}</p></div>`;
+ $('erSolo').onclick=()=>{mode='solo';begin()};$('erPair').onclick=pairSetup}
+function pairSetup(){$('erBody').innerHTML=`<div class="ercover"><div style="font-size:44px">📱</div><h2>Guide, scan this</h2><p>The <b>Guide</b> scans the code to open the clue book on their phone. The <b>Explorer</b> keeps this screen. Don’t show each other your screens. Talk!</p><div class="erqr">${ER.qr}</div><p style="font-size:13px;opacity:.75">No phone? Open this page on another device and add <b>#erguide</b> to the end of the address.</p><div class="actions"><button class="btn gold" id="erGo">The Guide is ready ▶</button></div></div>`;$('erGo').onclick=()=>{mode='pair';begin()}}
+function begin(){ri=0;tAll=0;S.hintsAll=0;enter()}
+function enter(){clearInterval(timer);R=ER.rooms[ri];const n=ER.rooms.length;
+ $('erBody').innerHTML=`<div class="ercover">${n>1?`<span class="esrole" style="background:#ffedd5;color:#9a3412;display:inline-block;font-size:12px;font-weight:800;letter-spacing:2px;padding:4px 10px;border-radius:999px">ROOM ${ri+1} OF ${n}</span>`:''}<div style="display:flex;gap:8px;justify-content:center;margin:14px 0">${ER.rooms.map((r,i)=>`<span style="width:30%;max-width:140px;aspect-ratio:3/2;border-radius:10px;background:url(images/${r.img}.webp) center/cover;border:3px solid ${i<ri?'#22c55e':i===ri?'#ffd54a':'rgba(255,255,255,.25)'};${i>ri?'filter:brightness(.35)':''}"></span>`).join('')}</div><h2>${R.name}</h2><p>${tx('intro')}</p><div class="actions"><button class="btn gold" id="erIn">Go in ▶</button></div></div>`;
+ $('erIn').onclick=start;scrollTo(0,0)}
+function start(){const hl=S.hintsAll||0;S={f:{},bag:[],sel:null,hints:0,hintsAll:hl,t:R.mins*60,t0:Date.now(),done:false};
+ $('erBody').innerHTML=`<div class="ertop"><span class="ertimer" id="erT">${R.mins}:00</span><button class="btn glass" id="erHint">💡 Hint (3 left)</button><button class="btn glass" id="erQuit">↺ Restart</button>${ER.rooms.length>1?`<span style="margin-left:auto;font-weight:800;opacity:.8">Room ${ri+1}/${ER.rooms.length} · ${R.name}</span>`:''}</div>
+ <div class="ermain"><div><div class="erroom${R.dark?' dark':''}" id="erR"><img src="images/${R.img}.webp" alt="${R.alt}"></div><div class="erbag"><span>🎒 BACKPACK</span><span id="erBag" style="display:flex;gap:8px;flex-wrap:wrap"></span><small id="erSelTip"></small></div></div>
+ <aside class="erside"><h3>${R.name}</h3><p>${mode==='pair'?T.pairHow:T.soloHow}</p><ul>${T.how.map(x=>`<li>${x}</li>`).join('')}</ul><div id="erHintBox"></div></aside></div>`;
+ $('erR').onclick=tap;$('erHint').onclick=hint;$('erQuit').onclick=setup;
+ timer=setInterval(()=>{const left=Math.max(0,S.t-Math.floor((Date.now()-S.t0)/1000));$('erT').textContent=`${Math.floor(left/60)}:${String(left%60).padStart(2,'0')}`;$('erT').classList.toggle('low',left<120);if(!left&&!S.over){S.over=1;say(T.timeup)}},500);
+ const st=tx('start');if(st)setTimeout(()=>say(st),400)}
+function say(t){const r=$('erR');if(!r||!t)return;r.querySelectorAll('.ermsg').forEach(x=>x.remove());const d=document.createElement('div');d.className='ermsg';d.innerHTML=t;r.appendChild(d);clearTimeout(say.t);say.t=setTimeout(()=>d.remove(),Math.max(3200,t.length*55))}
+function bag(){$('erBag').innerHTML=S.bag.map(i=>`<button data-i="${i}" class="${S.sel===i?'on':''}" title="${ER.items[i]||''}">${i}</button>`).join('');$('erSelTip').textContent=S.sel?`${S.sel} selected: now tap where you want to use it.`:(S.bag.length?'Tap an item to select it, then tap where to use it.':'');
+ $('erBag').querySelectorAll('button').forEach(b=>b.onclick=()=>{const i=b.dataset.i;if(R.read&&R.read[i]&&S.sel!==i){card('paper',tx(R.read[i]))}S.sel=S.sel===i?null:i;$('erR').classList.toggle('sel',!!S.sel);bag()})}
+function pop(o,e){const p=document.createElement('span');p.className='erpop';p.textContent=e;p.style.left=o.x+'%';p.style.top=o.y+'%';$('erR').appendChild(p);setTimeout(()=>p.remove(),1300)}
+function shake(){const r=$('erR');r.classList.remove('shake');void r.offsetWidth;r.classList.add('shake')}
+function anim(a,o){const r=$('erR');if(!a)return;
+ if(a.edit&&ER.edits.includes(a.edit)){const d=document.createElement('div');d.className='eredit';d.style.backgroundImage=`url(images/${a.edit}.webp)`;const[x0,y0,x1,y1]=a.mask,cx=(x0+x1)/2,cy=(y0+y1)/2,m=`radial-gradient(ellipse ${x1-x0+8}% ${y1-y0+8}% at ${cx}% ${cy}%,#000 60%,transparent 72%)`;d.style.webkitMaskImage=m;d.style.maskImage=m;r.appendChild(d);requestAnimationFrame(()=>requestAnimationFrame(()=>d.classList.add('on')));return}
+ if(a.edit&&a.alt)return anim(a.alt,o);
+ if(a.t==='glow'){const g=document.createElement('div');g.className='erglow';g.style.left=o.x+'%';g.style.top=o.y+'%';r.appendChild(g);requestAnimationFrame(()=>requestAnimationFrame(()=>g.classList.add('on')));return}
+ if(a.t==='spot'){const g=document.createElement('div');g.className='erspot';g.style.left=o.x+'%';g.style.top=(o.y+8)+'%';r.appendChild(g);setTimeout(()=>g.remove(),1700);return}
+ if(a.t==='fly'){const p=document.createElement('span');p.className='erpop';p.style.animation='erfly 1.8s ease-in forwards';p.textContent=a.e;p.style.left=o.x+'%';p.style.top=o.y+'%';r.appendChild(p);setTimeout(()=>p.remove(),1900);return}
+ if(a.t==='shake'){shake();return}
+ const[x0,y0,x1,y1]=a.box,w=x1-x0,h=y1-y0,bg=`background-image:url(images/${R.img}.webp);background-size:${10000/w}% ${10000/h}%;background-position:${x0/(100-w)*100}% ${y0/(100-h)*100}%`,pos=`left:${x0}%;top:${y0}%;width:${w}%;height:${h}%`,hole=a.hole||'blur';
+ r.insertAdjacentHTML('beforeend',`<div class="erhole ${hole}" style="${pos};${hole==='blur'?bg:''}"></div><div class="erpiece" style="${pos};${bg}"></div>`);
+ const p=r.lastElementChild,M={swingL:['left center','rotateY(-78deg)'],swingR:['right center','rotateY(78deg)'],lid:['center top','rotateX(75deg)'],slide:['center','translateY(18%) scale(1.18)'],lift:['center bottom','translateY(-40%) rotate(-7deg)'],shiftL:['center','translateX(-45%)'],shiftR:['center','translateX(45%)'],curl:['left bottom','rotateY(-62deg) rotateZ(-4deg)'],jump:['center bottom','translate(-60%,-30%) rotate(-12deg) scale(.9)']}[a.t];
+ p.style.transformOrigin=M[0];requestAnimationFrame(()=>requestAnimationFrame(()=>p.style.transform=M[1]));if(a.back)setTimeout(()=>{p.style.transform='none';setTimeout(()=>{p.previousElementSibling&&p.previousElementSibling.remove();p.remove()},1150)},a.back)}
+function close(){document.querySelectorAll('.erclose').forEach(x=>x.remove())}
+function card(cls,html,after){close();const d=document.createElement('div');d.className='erclose';d.innerHTML=`<div class="ercard ${cls}"><button class="x" aria-label="Close">✕</button>${html}</div>`;document.body.appendChild(d);d.onclick=e=>{if(e.target===d||e.target.classList.contains('x'))close()};if(after)after(d.querySelector('.ercard'));return d}
+function digitLock(title,code,ok){const n=code.length;card('metal',`<h4>${title}</h4>${tx('lockQ_'+R.id)?`<p style="margin:0 0 6px;font-weight:700">${tx('lockQ_'+R.id)}</p>`:''}<div class="erwheels">${Array.from({length:n},(_,i)=>`<div class="erwheel"><button data-i="${i}" data-d="1">▲</button><b id="erw${i}">0</b><button data-i="${i}" data-d="-1">▼</button></div>`).join('')}</div><button class="go">Try the code</button><div class="wrong"></div>`,c=>{const v=Array(n).fill(0);
+  c.querySelectorAll('.erwheel button').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;v[i]=(v[i]+ +b.dataset.d+10)%10;c.querySelector('#erw'+i).textContent=v[i]});
+  c.querySelector('.go').onclick=()=>{if(v.join('')===code){close();ok()}else{c.classList.remove('shake');void c.offsetWidth;c.classList.add('shake');c.querySelector('.wrong').textContent=T.wrongCode}}})}
+function wordLock(title,word,ok){const n=word.length;card('metal',`<h4>${title}</h4><p style="margin:0;font-weight:700">${T.wordLock.replace('{n}',n)}</p><div class="erletters">${Array.from({length:n},(_,i)=>`<input maxlength="1" data-i="${i}" autocomplete="off" autocapitalize="characters" aria-label="Letter ${i+1}">`).join('')}</div><button class="go">Open it</button><div class="wrong"></div>`,c=>{const ins=[...c.querySelectorAll('input')];ins[0].focus();
+  ins.forEach((x,i)=>{x.oninput=()=>{x.value=x.value.replace(/[^a-z]/gi,'').slice(-1);if(x.value&&ins[i+1])ins[i+1].focus()};x.onkeydown=e=>{if(e.key==='Backspace'&&!x.value&&ins[i-1])ins[i-1].focus();if(e.key==='Enter')c.querySelector('.go').click()}});
+  c.querySelector('.go').onclick=()=>{if(ins.map(x=>x.value).join('').toUpperCase()===word){close();ok()}else{c.classList.remove('shake');void c.offsetWidth;c.classList.add('shake');c.querySelector('.wrong').textContent=T.wrongWord}}})}
+function obj(x,y){const r=$('erR').getBoundingClientRect();let best=null,bd=1e9;R.objects.forEach(o=>{const d=Math.hypot((o.x-x)*r.width,(o.y-y)*r.height)/100;if(d<bd){bd=d;best=o}});return best&&bd<r.width*(best.r/100+.03)?best:null}
+function tap(e){if(S.done)return;const r=$('erR').getBoundingClientRect(),x=(e.clientX-r.left)/r.width*100,y=(e.clientY-r.top)/r.height*100,o=obj(x,y);
+ if(S.sel){const it=S.sel;S.sel=null;$('erR').classList.remove('sel');bag();if(!o){say(T.nothingThere);return}run(o,it);return}
+ if(!o){say(R.dark&&!S.f.lit?T.tooDark:T.nothingThere);return}
+ if(R.dark&&!S.f.lit&&!(R.darkOk||[]).includes(o.id)){say(T.tooDark);return}
+ run(o,null)}
+const ok=(c)=>(c.if||[]).every(f=>S.f[f])&&!(c.not||[]).some(f=>S.f[f]);
+function run(o,it){const rules=(R.rules[o.id]||[]).filter(c=>(c.use||null)===it&&ok(c));
+ if(!rules.length){if(it){say(T.cantUse);shake()}else say(tx('look_'+o.id)||T.nothingSpecial);return}
+ const c=rules[0];if(c.lock){const fn=c.lock.t==='digit'?digitLock:wordLock;fn(tx(c.lock.title),c.lock.code,()=>act(o,c))}else act(o,c)}
+function act(o,c){if(c.set)S.f[c.set]=true;if(c.take){S.bag=S.bag.filter(i=>i!==c.take);bag()}
+ if(c.light){S.f.lit=true;$('erR').classList.remove('dark')}
+ anim(c.anim,o);const d=c.anim?900:0;
+ setTimeout(()=>{if(c.give){S.bag.push(c.give);pop(o,c.give);bag()}if(c.say)say(tx(c.say));if(c.card)card('paper',tx(c.card));if(c.exit){S.done=true;setTimeout(exit,700)}},d)}
+function hint(){const h=(mode==='pair'&&R.hintsPair)?R.hintsPair:R.hints,cur=h.find(x=>!S.f[x[0]]);if(S.hints>=3){$('erHintBox').innerHTML=`<div class="hint">${T.noHints}</div>`;return}S.hints++;S.hintsAll++;$('erHint').textContent=`💡 Hint (${3-S.hints} left)`;$('erHintBox').innerHTML=`<div class="hint">💡 ${cur?cur[1]:h[h.length-1][1]}</div>`}
+function exit(){clearInterval(timer);tAll+=Math.floor((Date.now()-S.t0)/1000);
+ if(ri<ER.rooms.length-1){$('erR').insertAdjacentHTML('afterend',`<div class="ercover" style="margin-top:12px"><div style="font-size:46px">🚪✨</div><h2>${tx('out')}</h2><div class="actions"><button class="btn gold" id="erNext">Next room ▶</button></div></div>`);if(window.confetti)confetti(90);$('erNext').onclick=()=>{ri++;enter()};setTimeout(()=>document.querySelector('#erBody .ercover').scrollIntoView({behavior:'smooth',block:'nearest'}),300);return}
+ const m=Math.floor(tAll/60),s=tAll%60,lim=ER.rooms.reduce((a,r)=>a+r.mins,0),stars=Math.max(1,3-(tAll>lim*60?1:0)-(S.hintsAll>3?1:0));
+ $('erR').insertAdjacentHTML('afterend',`<div class="ercover" style="margin-top:12px"><div style="font-size:50px">${'⭐'.repeat(stars)}</div><h2>${T.win}</h2><p>Total time: <b>${m}:${String(s).padStart(2,'0')}</b> · Hints used: <b>${S.hintsAll}</b></p><p>${T.winText}</p><div class="actions"><button class="btn gold" id="erAgain">Play again ↺</button></div></div>`);
+ if(window.confetti)confetti(200);$('erAgain').onclick=setup;setTimeout(()=>document.querySelector('#erBody .ercover').scrollIntoView({behavior:'smooth',block:'nearest'}),300)}
+function guide(){go('er');$('erBody').innerHTML=`<div class="erguide"><div class="ercover" style="padding:18px"><div style="font-size:40px">📖</div><h2>The Guide’s clue book</h2><p>${T.guideIntro}</p></div>${T.guide}</div>`}
+document.querySelector('[data-go="er"]').addEventListener('click',setup);
+if(location.hash==='#erguide')setTimeout(guide,50);
 }
 </script>
 </body>
