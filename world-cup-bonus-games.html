@@ -589,8 +589,8 @@ function answer(b){if(busy)return;busy=true;clearInterval(T);const q=Q[qi],el=$(
  setTimeout(()=>{el.classList.add(ok?'out':'outl');setTimeout(next,ok?380:420)},q.k==="tf"?1700:ok?550:1300)}
 function end(win){nrStop();if(score>best){best=score;try{localStorage.setItem('wcBestB',best)}catch(e){}showBest()}
  const right=qi-miss.length;
- over(`<div class="nbig">${win?'🏟️':'🪑'}</div><h2>${win?'Full stadium!':'Empty seats!'}</h2><p>${win?'All 15 fans made it in for kick-off.':'Empty seats hit 100%. The stadium is half empty for kick-off.'}</p>
- <div class="nstats"><span>⭐ ${score}</span><span>✓ ${right}/${qi}</span><span>🪑 Empty seats ${Math.min(100-bat,100)}%</span></div>
+ over(`<div class="nbig">${win?'🏟️':'💺'}</div><h2>${win?'Full stadium!':'Empty seats!'}</h2><p>${win?'All 15 fans made it in for kick-off.':'Empty seats hit 100%. The stadium is half empty for kick-off.'}</p>
+ <div class="nstats"><span>⭐ ${score}</span><span>✓ ${right}/${qi}</span><span>💺 Empty seats ${Math.min(100-bat,100)}%</span></div>
  ${miss.length?`<p><b>Review these:</b></p><div class="nrev">${miss.map(m=>`<div>${m}</div>`).join('')}</div>`:'<p>Perfect: not a single miss! 🏆</p>'}
  <div class="actions"><button class="btn gold" id="nAgain">Play again ↺</button></div>`);$('nAgain').onclick=start;if(win)confetti(160)}
 window.nrStop=()=>{clearInterval(T);clearInterval(clk)};
