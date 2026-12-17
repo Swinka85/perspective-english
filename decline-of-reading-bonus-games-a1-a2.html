@@ -371,6 +371,7 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 @media(max-width:640px){.ddtabs{grid-template-columns:1fr 1fr 1fr;gap:6px}.ddtab{flex-direction:column;align-items:stretch;gap:4px;padding:5px}.ddtab .th{width:100%;height:56px}.ddtab small{display:none}.ddtab b{font-size:13px}.ddtab em{font-size:11px}.mk{width:17%}.slrow span:not(.daypill){font-size:11px}}
 /* cmcss */.gcard.cm{background:linear-gradient(135deg,#0f766e,#14532d)}.gcard.cm .ph{position:relative}.gcard.cm .ph::after{content:"";position:absolute;inset:0;background:url(images/dr-train-2025.webp) center/cover;clip-path:inset(0 0 0 50%)}.gcard.cm .ph::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;z-index:1}#cm .ddtabs{grid-template-columns:repeat(2,minmax(0,1fr))}.wl{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px;background:#fff;z-index:2;box-shadow:0 0 12px rgba(0,0,0,.6);display:none;pointer-events:none}.mode{display:inline-flex;border:2px solid #0f766e;border-radius:10px;overflow:hidden}.mode button{border:0;background:#fff;color:#0f766e;font-weight:800;padding:7px 12px;cursor:pointer;font-family:var(--body);min-height:36px}.mode button.on{background:#0f766e;color:#fff}@media(max-width:760px){#cm .ddtabs{gap:6px}}/* /cmcss */
 </style>
+<style id="emjk-css">img.emj{height:1.15em;width:1.15em;margin:0 .05em;vertical-align:-.2em;display:inline-block;border:0;box-shadow:none;background:none;pointer-events:none}</style>
 </head>
 <body>
 <div class="bg"></div>
@@ -705,5 +706,14 @@ document.querySelector('[data-go="er"]').addEventListener('click',setup);
 if(location.hash==='#erguide')setTimeout(guide,50);
 }
 </script>
+<p id="emjk-credit" style="text-align:center;font-size:11px;opacity:.55;margin:18px 0 8px">Emoji graphics: Twemoji, CC-BY 4.0</p>
+<script id="emjk">(function(){var M={"\ud83d\udd0d": "1f50d", "\ud83d\udcac": "1f4ac", "\ud83d\udcf1": "1f4f1", "\ud83d\udd0e": "1f50e", "\ud83d\udddd\ufe0f": "1f5dd", "\ud83d\udddd": "1f5dd", "\ud83d\udd25": "1f525", "\u2b50": "2b50", "\ud83d\udcda": "1f4da", "\u23f1\ufe0f": "23f1", "\u23f1": "23f1", "\ud83d\udca1": "1f4a1", "\ud83c\udfc6": "1f3c6", "\ud83e\udd14": "1f914", "\ud83c\udf89": "1f389", "\ud83d\ude35": "1f635", "\ud83d\udd0b": "1f50b", "\ud83d\udcc4": "1f4c4", "\ud83d\udcc3": "1f4c3", "\ud83d\uddfa\ufe0f": "1f5fa", "\ud83d\uddfa": "1f5fa", "\ud83d\udd8d\ufe0f": "1f58d", "\ud83d\udd8d": "1f58d", "\ud83d\udcdc": "1f4dc", "\ud83d\udd10": "1f510", "\u260e\ufe0f": "260e", "\u260e": "260e", "\u23f0": "23f0", "\ud83c\udfac": "1f3ac", "\ud83d\udcdd": "1f4dd", "\ud83d\udd12": "1f512", "\ud83d\udd13": "1f513", "\ud83d\udcc5": "1f4c5", "\ud83d\udd22": "1f522", "\ud83d\udc64": "1f464", "\ud83d\udc65": "1f465", "\ud83c\udf92": "1f392", "\ud83d\udeaa": "1f6aa", "\u2728": "2728", "\ud83d\udcd6": "1f4d6"},K=[],k;for(k in M)if(M.hasOwnProperty(k))K.push(k);K.sort(function(a,b){return b.length-a.length});
+var R=new RegExp(K.map(function(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}).join('|'),'g'),SKIP=/^(SCRIPT|STYLE|TEXTAREA|INPUT|OPTION|TITLE|svg|text|tspan)$/i;
+function fix(n){var p=n.parentNode;if(!p||SKIP.test(p.nodeName)||p.namespaceURI==='http://www.w3.org/2000/svg')return;var s=n.nodeValue;R.lastIndex=0;if(!R.test(s))return;R.lastIndex=0;var f=document.createDocumentFragment(),i=0,m;
+while((m=R.exec(s))){if(m.index>i)f.appendChild(document.createTextNode(s.slice(i,m.index)));var im=document.createElement('img');im.className='emj';im.alt=m[0];im.draggable=false;im.setAttribute('aria-hidden','true');im.src='images/emoji/'+M[m[0]]+'.svg';f.appendChild(im);i=m.index+m[0].length}
+if(i<s.length)f.appendChild(document.createTextNode(s.slice(i)));p.replaceChild(f,n)}
+function walk(r){if(!r)return;if(r.nodeType===3){fix(r);return}if(r.nodeType!==1||SKIP.test(r.nodeName))return;var w=document.createTreeWalker(r,4,null,false),L=[],n;while((n=w.nextNode()))L.push(n);for(var j=0;j<L.length;j++)fix(L[j])}
+function go(){walk(document.body);if(window.MutationObserver)new MutationObserver(function(ms){for(var a=0;a<ms.length;a++){var x=ms[a];if(x.type==='characterData')walk(x.target);else for(var b=0;b<x.addedNodes.length;b++)walk(x.addedNodes[b])}}).observe(document.body,{childList:true,subtree:true,characterData:true})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();</script>
 </body>
 </html>
