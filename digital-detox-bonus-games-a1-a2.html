@@ -501,7 +501,7 @@ function app(k){const a=APPS[k];return `<span class="nav" style="background:${a[
 function next(){if(bat<=0)return end(false);if(qi>=Q.length)return end(true);
  const q=Q[qi];busy=false;let head,msg;
  if(q.k==="def"){const [n,a]=av(qi);head=`${a}<div><b>${n}</b><small>Messages</small></div>`;msg=`What’s the word for <q>${q.d}</q>? 🤔`}
- else if(q.k==="gap"){head=`${app('group')}<div><b>Study group</b><small>Ms. Lee: Finish the sentence!</small></div>`;msg=`${q.g[0]} <span class="gap" id="nGap">?</span> ${q.g[2]}`}
+ else if(q.k==="gap"){head=`${app('group')}<div><b>Study group</b><small>Ms. Lee: Finish the sentence!</small></div>`;msg=`${q.g[0]} <span class="gap" id="nGap">?</span>${/^[.,!?:;]/.test(q.g[2])?'':' '}${q.g[2]}`}
  else{head=`${app('news')}<div><b>Daily News</b><small>True or false?</small></div>`;msg=`<q>${q.t[0]}</q>`}
  const el=document.createElement('div');el.className='notif';el.innerHTML=`<div class="nhead">${head}<span class="now">now</span></div><div class="nmsg">${msg}</div><div class="nbar"><i id="nBar"></i></div>`;
  $('nStage').innerHTML='';$('nStage').appendChild(el);
