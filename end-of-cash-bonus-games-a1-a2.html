@@ -369,6 +369,7 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 .win{background:#dcfce7;border-radius:12px;padding:12px;font-weight:800;color:#15803d;margin-top:10px}
 @media(max-width:900px){.ddmain{grid-template-columns:1fr}.feat{grid-template-columns:1fr}.feat .ph{aspect-ratio:16/10;min-height:0}}
 @media(max-width:640px){.ddtabs{grid-template-columns:1fr 1fr 1fr;gap:6px}.ddtab{flex-direction:column;align-items:stretch;gap:4px;padding:5px}.ddtab .th{width:100%;height:56px}.ddtab small{display:none}.ddtab b{font-size:13px}.ddtab em{font-size:11px}.mk{width:17%}.slrow span:not(.daypill){font-size:11px}}
+
 /* cmcss */.gcard.cm{background:linear-gradient(135deg,#0f766e,#14532d)}.gcard.cm .ph{position:relative}.gcard.cm .ph::after{content:"";position:absolute;inset:0;background:url(images/ec-shop-2025.webp) center/cover;clip-path:inset(0 0 0 50%)}.gcard.cm .ph::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;z-index:1}#cm .ddtabs{grid-template-columns:repeat(2,minmax(0,1fr))}.wl{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px;background:#fff;z-index:2;box-shadow:0 0 12px rgba(0,0,0,.6);display:none;pointer-events:none}.mode{display:inline-flex;border:2px solid #0f766e;border-radius:10px;overflow:hidden}.mode button{border:0;background:#fff;color:#0f766e;font-weight:800;padding:7px 12px;cursor:pointer;font-family:var(--body);min-height:36px}.mode button.on{background:#0f766e;color:#fff}@media(max-width:760px){#cm .ddtabs{gap:6px}}/* /cmcss */
 </style>
 </head>
@@ -381,13 +382,13 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 <div class="hero"><img src="images/ec-menu.webp" alt="A customer tapping a phone on a card reader at a market stall, with coins on the counter"><div class="txt">
 <div class="kick">Bonus games · End of Cash · A1–A2</div>
 <div class="title">Ready to play?</div>
-<div class="lead">Six games with the words and sentences from this lesson. Free, no sign-up.</div></div></div>
+<div class="lead">Five games with the words and sentences from this lesson. Free, no sign-up.</div></div></div>
 <div class="games">
-<button class="gcard feat" data-go="jb"><span class="ph" style="background-image:url(images/ec-p1.webp)"></span><span class="badge">💳 SOLO OR CLASS · 10 MIN</span><span class="inner"><h2>Cash or Card?</h2><p>Meet six people with very different lives. Finish what they say, then decide: should they go cashless?</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+<button class="gcard feat cm" data-go="cm"><span class="ph" style="background-image:url(images/ec-shop-2005.webp)"></span><span class="badge">🔍 SOLO OR CLASS · 10 MIN</span><span class="inner"><h2>Corner Shop: 2005 → 2025</h2><p>Slide 20 years forward. Tap what changed in two scenes and answer with the lesson’s words.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 
 <button class="gcard g1" data-go="sb"><span class="ph" style="background-image:url(images/ec-5.webp)"></span><span class="badge">💬 SOLO · 5 MIN</span><span class="inner"><h2>Sentence Builder</h2><p>Rebuild 7 sentences from the lesson, one picture at a time.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 <button class="gcard g2" data-go="nr"><span class="ph" style="background-image:url(images/ec-4.webp)"></span><span class="badge">💸 SOLO · 5 MIN</span><span class="inner"><h2>Payment Rush</h2><p>Your banking app won’t stop pinging! Answer each alert before it times out, or your account freezes.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
-<button class="gcard feat cm" data-go="cm"><span class="ph" style="background-image:url(images/ec-shop-2005.webp)"></span><span class="badge">🔍 SOLO OR CLASS · 10 MIN</span><span class="inner"><h2>Corner Shop: 2005 → 2025</h2><p>Slide 20 years forward. Tap what changed in two scenes and answer with the lesson’s words.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+
 <button class="gcard feat bp" data-go="bp"><span class="ph" style="background-image:url(images/ec-bp.webp)"></span><span class="badge">🔎 SOLO OR CLASS · 10 MIN</span><span class="inner"><h2>The Big Picture</h2><p>One busy scene, 15 things to find. How fast can you spot them all?</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 <button class="gcard feat er" data-go="er"><span class="ph" style="background-image:url(images/ec-esc.webp)"></span><span class="badge">🗝️ SOLO OR PAIRS · 15 MIN</span><span class="inner"><h2>The Blackout</h2><p>A city-wide power cut has trapped you in a corner café. Card machines are dead: only cash and an old till still work. Win over Grandma Joy on the phone and escape. Solo or in pairs.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
 </div>
@@ -423,11 +424,6 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
 </div>
 </section>
 
-<section class="screen" id="jb">
-<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">⭐ <span id="jbScore">0</span>/6</span></div>
-<div class="ddhead"><h1>Cash or Card?</h1><p>Six people, six very different lives. Finish what each one says, then decide: should they go cashless?</p></div>
-<div class="jwrap"><div class="jprog" id="jbProg"></div><div id="jbBody"></div></div>
-</section>
 <section class="screen" id="cm">
 <div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill" id="ddTotal">0 / 16 found</span></div>
 <div class="ddhead"><h1>Corner Shop: 2005 → 2025</h1><p>Slide from 2005 to 2025. Tap how people paid, then what changed. Answer with the lesson’s words.</p></div>
@@ -556,33 +552,7 @@ document.querySelector('[data-go="nr"]').addEventListener('click',()=>{nrStop();
 intro();
 }
 
-{
-const JB=[{"n": "Rosa", "j": "street-food seller", "img": "ec-p1", "b": "My food cart is small. Most of my customers pay in", "a": "cash", "f": ".", "note": "Small sellers pay a fee for every card payment, so cash can be cheaper for them."}, {"n": "Ken", "j": "retired, 80", "img": "ec-p2", "b": "I am 80. I do not", "a": "trust", "f": "machines with my money.", "note": "Many older people find cards and apps hard to use."}, {"n": "Mia", "j": "student, 16", "img": "ec-p3", "b": "I buy everything online with my", "a": "card", "f": ". I never use coins!", "note": "Many young people almost never carry cash."}, {"n": "Omar", "j": "taxi driver", "img": "ec-p4", "b": "Now my taxi can", "a": "accept", "f": "cards and phones.", "note": "Many taxis now take cards, but some drivers still like cash."}, {"n": "Lina", "j": "charity volunteer", "img": "ec-p5", "b": "People put coins in our tin. Without cash, is our charity", "a": "safe", "f": "?", "note": "Some charities now put card readers on their collection tins."}, {"n": "Ben", "j": "café owner", "img": "ec-p6", "b": "My café is card-only. I do not", "a": "accept", "f": "cash any more.", "note": "Some cities say shops must still take cash, so nobody is left out."}],JW=["cash", "card", "accept", "safe", "trust"],JV=["Yes", "Maybe", "No"],JASK="Should this person go cashless?",JDISC="Who needs cash the most? Why?";
-const $=id=>document.getElementById(id),shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-let k=0,sc=0,res=[],votes=[],tried=false;
-function prog(){$('jbProg').innerHTML=JB.map((_,i)=>`<i class="${res[i]===1?'ok':i===k?'on':''}"></i>`).join('');$('jbScore').textContent=sc}
-function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
-function show(){tried=false;prog();const p=JB[k];const opts=shuf([p.a].concat(shuf(JW.filter(w=>w!==p.a)).slice(0,3)));
- const b=p.b?p.b+' ':'';
- $('jbBody').innerHTML=`<div class="jcard"><img src="images/${p.img}.webp" alt="${p.n}, a ${p.j}"><div><div class="jname">${p.n} · ${p.j}</div><div class="jsay">“${b}<span class="gap" id="jbGap">?</span>${/^[.,!?:;]/.test(p.f)?'':' '}${p.f}”</div><div class="jopts" id="jbOpts">${opts.map(o=>`<button data-v="${o}">${o}</button>`).join('')}</div><div id="jbStep2"></div></div></div>`;
- $('jbOpts').querySelectorAll('button').forEach(x=>x.onclick=()=>pick(x))}
-function pick(x){const p=JB[k];if(x.dataset.v===p.a){if(!tried){sc++;res[k]=1}else res[k]=0;
-  $('jbOpts').querySelectorAll('button').forEach(y=>{y.disabled=true;if(y.dataset.v===p.a)y.classList.add('right')});
-  $('jbGap').textContent=((!p.b||/[.?!]$/.test(p.b))?cap(p.a):p.a);prog();if(!tried)confetti(30);
-  $('jbStep2').innerHTML=`<div class="jq">${JASK}</div><div class="jvote">${JV.map((v,i)=>`<button data-i="${i}">${v}</button>`).join('')}</div>`;
-  $('jbStep2').querySelectorAll('button').forEach(y=>y.onclick=()=>vote(y))}
- else{tried=true;x.classList.add('wrong');x.disabled=true}}
-function vote(y){const p=JB[k];votes[k]=+y.dataset.i;$('jbStep2').querySelectorAll('button').forEach(z=>{z.disabled=true;z.classList.toggle('on',z===y)});
- $('jbStep2').insertAdjacentHTML('beforeend',`<div class="jnote">💡 ${p.note}</div><div class="actions"><button class="btn gold" id="jbNext">${k<JB.length-1?'Next person →':'See results'}</button></div>`);
- $('jbNext').onclick=()=>{k++;k<JB.length?show():end()}}
-function end(){prog();$('jbBody').innerHTML=`<div class="jend"><div style="font-size:48px">💳</div><h2>${sc}/6 words right!</h2><p>Here’s what you decided:</p>
- <div class="jsum">${JB.map((p,i)=>`<div><img src="images/${p.img}.webp" alt=""><span><b>${p.n}</b> (${p.j})<br>${JV[votes[i]]}</span></div>`).join('')}</div>
- <p><b>Talk about it:</b> ${JDISC}</p><div class="actions"><button class="btn gold" id="jbAgain">Play again ↺</button></div></div>`;
- $('jbAgain').onclick=start;if(sc>=5)confetti(120)}
-function start(){k=0;sc=0;res=[];votes=[];show()}
-document.querySelector('[data-go="jb"]').addEventListener('click',start);
-start();
-}
+
 
 /*CMSTART*/{
 const Y0=2005,Y1=2025,MID=2015;
