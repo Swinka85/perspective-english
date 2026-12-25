@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Bonus Games (B1–B2) | Perspective English</title>
+<meta name="description" content="Five free bonus games for the Travel ESL lesson. No sign-up.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://perspectiveenglish.com/travel-bonus-games.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1a2a5e;--deep:#0f1a3d;--gold:#ffd54a;--good:#22c55e;--bad:#ef4444;--p1:#38bdf8;--p2:#f472b6;--display:"Playfair Display",Georgia,serif;--body:"Open Sans",Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:var(--body);color:#fff;background:var(--deep);-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+.bg{position:fixed;inset:0;background:url(images/tv-menu.webp) center/cover;filter:blur(6px) brightness(.45);transform:scale(1.05);z-index:-1}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,61,.55),rgba(15,26,61,.92))}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;max-width:900px;margin:0 auto}
+.lv{display:flex;gap:6px;flex-wrap:wrap}.lv a{color:#fff;font-weight:800;font-size:12px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:5px 10px}.lv a.on{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.top{flex-wrap:wrap;gap:8px}
+@media(max-width:520px){.brand{display:none}}
+.brand{font-family:var(--display);letter-spacing:5px;font-size:16px}
+.top a{color:#fff;font-size:14px;opacity:.85}
+.screen{display:none;max-width:900px;margin:0 auto;padding:6px 18px 40px}
+.screen.on{display:block;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:800}
+.title{font-family:var(--display);font-size:clamp(36px,8vw,60px);line-height:1.05;margin:8px 0 10px}
+.lead{font-size:17px;opacity:.9;max-width:560px;line-height:1.5}
+.games{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.hero{position:relative;border-radius:24px;overflow:hidden;min-height:340px;display:flex;align-items:flex-end;box-shadow:0 18px 50px rgba(0,0,0,.5);margin-top:6px}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,61,.05) 0%,rgba(15,26,61,.6) 50%,rgba(15,26,61,.96) 100%)}
+.hero .txt{position:relative;z-index:1;padding:28px}
+.gcard{position:relative;border:0;border-radius:22px;padding:0;overflow:hidden;cursor:pointer;text-align:left;color:#fff;display:flex;flex-direction:column;background:#1a2a5e;box-shadow:0 14px 40px rgba(0,0,0,.45);transition:transform .15s;font-family:var(--body)}
+.gcard:hover{transform:translateY(-4px)}
+.gcard .ph{display:block;aspect-ratio:16/10;background-size:cover;background-position:center;transition:transform .4s}.gcard:hover .ph{transform:scale(1.04)}
+.g2{background:linear-gradient(135deg,#5b21b6,#be185d)}
+.gcard .inner{position:relative;padding:18px 22px 22px;display:flex;flex-direction:column;flex:1}
+.badge{display:inline-block;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:800;letter-spacing:1px;;position:absolute;top:14px;left:14px;z-index:1;background:rgba(15,26,61,.6)}
+.gcard h2{font-family:var(--display);font-size:30px;margin:0 0 6px}
+.gcard p{margin:0 0 14px;opacity:.9;font-size:15px}
+.play{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--deep);font-weight:800;border-radius:999px;padding:10px 18px;align-self:flex-start}
+.hud{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 0 14px}
+.back{background:rgba(255,255,255,.14);border:0;color:#fff;border-radius:999px;padding:9px 14px;font-weight:700;cursor:pointer;min-height:40px;font-family:var(--body)}
+.pill{background:rgba(255,255,255,.14);border-radius:999px;padding:8px 14px;font-weight:800;font-size:14px}
+.dots{display:flex;gap:6px;justify-content:center;margin:4px 0 16px}
+.dot{width:26px;height:6px;border-radius:6px;background:rgba(255,255,255,.22)}
+.dot.ok{background:var(--good)}.dot.no{background:var(--bad)}.dot.now{background:var(--gold)}
+.phone{max-width:420px;margin:0 auto;background:#0b1229;border-radius:38px;padding:14px;box-shadow:0 24px 60px rgba(0,0,0,.6),inset 0 0 0 2px rgba(255,255,255,.08)}
+.pscreen{background:linear-gradient(180deg,#eef2fb,#dfe6f5);border-radius:28px;min-height:430px;padding:16px 14px;color:#1a2a5e;display:flex;flex-direction:column}
+.chathead{display:flex;align-items:center;gap:10px;border-bottom:1px solid #c9d3ea;padding-bottom:10px;margin-bottom:12px}
+.avatar{width:36px;height:36px;border-radius:50%;background:url(images/tv-p1.webp) center/cover;border:2px solid #fff}
+.chathead b{font-size:15px}.chathead span{font-size:12px;color:#5b6785;display:block}
+.prompt{align-self:flex-start;background:#fff;border-radius:18px 18px 18px 4px;padding:10px 14px;font-size:15px;max-width:85%;box-shadow:0 2px 6px rgba(26,42,94,.08)}
+.bubble{align-self:flex-end;margin-top:12px;background:var(--navy);color:#fff;border-radius:18px 18px 4px 18px;padding:10px;min-height:52px;min-width:60%;max-width:100%;display:flex;flex-wrap:wrap;gap:6px;transition:background .25s}
+.bubble.empty::before{content:"Tap the words below…";opacity:.55;font-size:14px;padding:4px}
+.bubble.good{background:var(--good)}.bubble.bad{background:var(--bad);animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.bubble .w{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:10px;padding:7px 10px;font-size:16px;font-weight:700;cursor:pointer;font-family:var(--body)}
+.keys{margin-top:auto;padding-top:16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.keys .w{background:#fff;color:var(--navy);border:0;border-radius:12px;padding:10px 13px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 0 #b8c3de;min-height:44px;transition:transform .1s;font-family:var(--body)}
+.keys .w:active{transform:translateY(2px);box-shadow:0 1px 0 #b8c3de}
+.ans{align-self:flex-start;background:#22c55e;color:#fff;border-radius:18px 18px 18px 4px;padding:10px 14px;font-weight:700;font-size:17px;line-height:1.4;max-width:95%;box-shadow:0 2px 6px rgba(26,42,94,.12);animation:in .3s ease}
+.ans::before{content:"✓ ";font-weight:800}
+.fb{text-align:center;min-height:24px;font-weight:800;margin-top:10px;font-size:15px}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.btn{border:0;border-radius:999px;padding:12px 22px;font-weight:800;font-size:15px;cursor:pointer;min-height:46px;font-family:var(--body)}
+.btn.gold{background:var(--gold);color:var(--deep)}
+.btn.glass{background:rgba(255,255,255,.16);color:#fff}
+.btn:disabled{opacity:.35;cursor:default}
+.toggle{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:14px;font-size:14px;opacity:.9}
+.players{display:flex;gap:12px;justify-content:center}
+.pl{flex:1;max-width:190px;border-radius:18px;padding:10px;text-align:center;background:rgba(255,255,255,.1);border:3px solid transparent;transition:all .2s}
+.pl b{display:block;font-size:34px;line-height:1}
+.pl.p1.turn{border-color:var(--p1);background:rgba(56,189,248,.18)}
+.pl.p2.turn{border-color:var(--p2);background:rgba(244,114,182,.18)}
+.ringwrap{position:relative;width:110px;height:110px;margin:14px auto 6px}
+.ringwrap svg{transform:rotate(-90deg)}
+.ringwrap .num{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800}
+.flash{perspective:1000px;max-width:520px;margin:10px auto 0}
+.fc{position:relative;height:230px;transition:transform .45s;transform-style:preserve-3d}
+.fc.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.front{background:#fff;color:var(--navy)}
+.back2{background:linear-gradient(135deg,#7c3aed,#db2777);transform:rotateY(180deg)}
+.dont{font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:800;color:#8a93ad}
+.word{font-family:var(--display);font-size:clamp(38px,9vw,58px);line-height:1.05;margin:8px 0}
+.hint{font-size:15px;color:#5b6785;min-height:22px}
+.center{text-align:center}
+.bigmsg{font-family:var(--display);font-size:clamp(30px,7vw,44px);margin:20px 0 8px}
+canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:10}
+.foot{max-width:900px;margin:0 auto;padding:0 18px 30px;font-size:14px;opacity:.85}
+.foot a{color:var(--gold)}
+.sbwrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center}
+.scene{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/2;box-shadow:0 18px 50px rgba(0,0,0,.5);background:#0b1229}
+.scene img{width:100%;height:100%;object-fit:cover;display:block;animation:in .4s ease}
+.scene .tag{position:absolute;left:14px;top:14px;background:rgba(15,26,61,.7);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:800}
+.siimg{max-width:560px;margin:10px auto 0;border-radius:22px;overflow:hidden;aspect-ratio:3/2;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.siimg img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:860px){.sbwrap{grid-template-columns:1fr;gap:14px}.scene{aspect-ratio:16/9}.pscreen{min-height:340px}}
+@media(max-width:640px){.games{grid-template-columns:1fr}.hero{min-height:360px}.hero .kick{font-size:11px;letter-spacing:2px}.hero .txt{padding:20px}}
+
+
+
+/* The Big Picture */
+.bp .ph::after,.bp .ph::before{display:none!important}
+.gcard.bp{background:linear-gradient(135deg,#6d28d9,#3b0764)}
+.bpmain{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:16px;align-items:start}
+.bpview{position:relative;border-radius:18px;overflow:auto;box-shadow:0 18px 50px rgba(0,0,0,.5);background:#000;max-height:78vh}
+.bpscene{position:relative;width:100%;cursor:crosshair;user-select:none;-webkit-user-select:none}
+.bpview.zoomed .bpscene{width:230%}
+.bpscene img{display:block;width:100%;pointer-events:none}
+.bpring{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:4px solid #22c55e;box-shadow:0 0 0 3px rgba(255,255,255,.7),0 0 18px rgba(34,197,94,.8);pointer-events:none;animation:bpop .35s ease}
+.bphint{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:4px dashed #ffd54a;pointer-events:none;animation:bpulse 1s 3}
+@keyframes bpop{from{transform:translate(-50%,-50%) scale(.3);opacity:0}}
+@keyframes bpulse{50%{transform:translate(-50%,-50%) scale(1.25);opacity:.4}}
+.bpmiss{position:absolute;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:rgba(239,68,68,.92);display:flex;align-items:center;justify-content:center;font-weight:800;pointer-events:none;animation:fadeout 1s forwards}
+.bpside{background:#fff;color:var(--navy);border-radius:18px;padding:16px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.bpside h3{font-family:var(--display);font-size:24px;margin:0 0 4px}
+.bpside p{margin:0 0 10px;font-size:14px;color:#475569}
+.bplist{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.bplist li{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;background:#f1f5f9;font-weight:700;font-size:15px;cursor:pointer;transition:.3s}
+.bplist li i{width:22px;height:22px;border-radius:50%;border:2px solid #cbd5e1;flex:none;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:12px}
+.bplist li.f{background:#dcfce7;color:#15803d;text-decoration:line-through}
+.bplist li.f i{background:#22c55e;border-color:#22c55e;color:#fff}
+.bpbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.bpbtns .btn{min-height:42px;padding:10px 16px;font-size:14px}
+.bpbtns .glass{background:#eef2ff;color:var(--navy)}
+.bpcard{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#fff;color:var(--navy);border-radius:16px;padding:12px 18px;box-shadow:0 14px 40px rgba(0,0,0,.45);max-width:92vw;z-index:20;text-align:center;animation:in .3s ease}
+.bpcard b{font-family:var(--display);font-size:22px;display:block}
+.bpwin{background:rgba(255,255,255,.1);border-radius:20px;padding:22px;text-align:center;max-width:560px;margin:16px auto 0}
+.bpwin h2{font-family:var(--display);font-size:38px;margin:4px 0}
+@media(max-width:860px){.bpmain{grid-template-columns:1fr}.bpview{max-height:none}.bplist{grid-template-columns:1fr 1fr}.bplist li{font-size:13px;padding:6px 8px}}
+
+
+
+
+/* Escape room (real puzzles) */ /* v2 */
+.gcard.er{background:linear-gradient(135deg,#7c2d12,#1c0a04)}
+.er .ph::after,.er .ph::before{display:none!important}
+.ermok{display:block;margin:8px auto 0;background:#ffd54a;color:#1a2a5e;border:0;border-radius:10px;font:800 15px var(--body);padding:6px 22px;min-height:38px;cursor:pointer}#erMsg .ermsg{position:static;transform:none;max-width:none;margin:10px 0 0;font-size:16px;text-align:left}#erMsg .ermok{margin:8px 0 0}.erstep{background:#fff7d6;color:#1a2a5e;border-radius:14px;padding:10px 14px;margin:0 0 10px;font-size:15px;line-height:1.45;border:2px solid #ffd54a;box-shadow:0 6px 18px rgba(0,0,0,.25)}.erstepn{font:800 12px var(--body);letter-spacing:2px;color:#b45309}.erstept{font:700 19px var(--display);margin:2px 0 4px}.ersay{margin-top:6px;color:#334155;font-size:14px}.ertop{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 10px}
+.ertimer{font-family:var(--display);font-size:26px;background:rgba(0,0,0,.35);padding:4px 14px;border-radius:12px;font-variant-numeric:tabular-nums}
+.ertimer.low{color:#fca5a5}
+.ertop .btn{min-height:40px;padding:8px 14px;font-size:14px}
+.ermain{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+.erroom{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.5);user-select:none;-webkit-user-select:none;background:#000;cursor:pointer;perspective:900px}
+.erroom>img{display:block;width:100%;pointer-events:none;transition:filter 1.2s}
+.erroom.dark>img{filter:brightness(.28) saturate(.6)}
+.erroom.sel{cursor:crosshair}
+.erhole,.erpiece,.eredit,.erglow,.erspot{position:absolute;pointer-events:none}
+.erhole{z-index:1;-webkit-mask-image:radial-gradient(ellipse at center,#000 50%,transparent 78%);mask-image:radial-gradient(ellipse at center,#000 50%,transparent 78%)}
+.erhole.blur{filter:blur(10px) brightness(.6)}.erhole.dark{background:radial-gradient(ellipse,#140a04,#2e1d0f 70%,transparent)}.erhole.light{-webkit-mask-image:none;mask-image:none;background:radial-gradient(ellipse at center,#fffbe6,#ffe08a 55%,#f5b942);box-shadow:0 0 40px 10px rgba(255,214,120,.7)}
+.erpiece{z-index:2;transition:transform 1.1s cubic-bezier(.25,.8,.3,1);filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}
+.eredit{inset:0;z-index:2;background-size:cover;opacity:0;transition:opacity 1.3s ease}
+.eredit.on{opacity:1}
+.erglow{z-index:3;transform:translate(-50%,-50%);width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,230,150,.7),rgba(255,200,90,.2) 35%,transparent 65%);mix-blend-mode:screen;opacity:0;transition:opacity .9s}
+.erglow.on{opacity:1}
+.erspot{z-index:3;transform:translate(-50%,-50%);width:22%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,250,220,.85),rgba(255,240,180,.35) 40%,transparent 70%);mix-blend-mode:screen;animation:erspot 1.6s ease-out}
+@keyframes erfly{0%{transform:translate(-50%,-50%) scale(.6);opacity:0}15%{opacity:1;transform:translate(-50%,-60%) scale(1.2)}100%{transform:translate(250%,-400%) scale(1);opacity:0}}
+@keyframes erspot{0%{opacity:0;transform:translate(-80%,-30%) scale(.6)}60%{opacity:1}100%{transform:translate(-50%,-50%) scale(1)}}
+.erroom.shake{animation:shake .4s}
+.ermsg{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);max-width:88%;background:rgba(15,23,42,.92);color:#fff;font-weight:700;font-size:15px;line-height:1.35;padding:9px 14px;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:6;text-align:center;animation:in .25s ease}
+.erpop{position:absolute;transform:translate(-50%,-50%);font-size:46px;pointer-events:none;z-index:5;animation:espop 1.3s ease forwards}
+@keyframes espop{0%{transform:translate(-50%,-50%) scale(.3);opacity:0}25%{transform:translate(-50%,-70%) scale(1.2);opacity:1}100%{transform:translate(-50%,-150%) scale(1);opacity:0}}
+.erbag{display:flex;align-items:center;gap:8px;margin-top:10px;background:rgba(255,255,255,.1);border-radius:14px;padding:8px 12px;min-height:58px;flex-wrap:wrap}
+.erbag>span{font-weight:800;font-size:13px;letter-spacing:1px;opacity:.8}
+.erbag button{font-size:28px;background:#fff;border:3px solid transparent;border-radius:12px;width:50px;height:50px;cursor:pointer;display:flex;align-items:center;justify-content:center;animation:in .3s ease}
+.erbag button.on{border-color:#ffd54a;box-shadow:0 0 0 3px rgba(255,213,74,.4);transform:translateY(-3px)}
+.erbag small{flex-basis:100%;font-size:13px;color:#fde68a}
+.erside{background:#fff;color:var(--navy);border-radius:18px;padding:16px;box-shadow:0 18px 50px rgba(0,0,0,.35);font-size:15px;line-height:1.45}
+.erside h3{font-family:var(--display);font-size:21px;margin:0 0 6px}
+.erside ul{padding-left:18px;margin:6px 0}
+.erside .hint{background:#fef3c7;color:#92400e;border-radius:12px;padding:10px 12px;margin-top:10px;font-weight:700}
+.erclose{position:fixed;inset:0;z-index:50;background:rgba(5,10,25,.78);display:flex;align-items:center;justify-content:center;padding:16px;animation:in .25s ease}
+.ercard{max-width:440px;width:100%;border-radius:18px;padding:22px;box-shadow:0 24px 60px rgba(0,0,0,.6);position:relative;max-height:92vh;overflow:auto}
+.ercard.paper{background:#fbf3df;color:#3b2a14;font-family:var(--body);font-size:18px;line-height:1.55;transform:rotate(-1deg)}
+.ercard.paper p{margin:0 0 10px}
+.ercard.metal{background:linear-gradient(160deg,#c9a24a,#8a6a22);color:#2a1d05;text-align:center}
+.ercard.metal h4,.ercard.paper h4{font-family:var(--display);font-size:22px;margin:0 0 12px}
+.ercard .x{position:absolute;top:8px;right:10px;border:0;background:rgba(0,0,0,.12);border-radius:50%;width:36px;height:36px;font-size:18px;cursor:pointer}.ercard h4{padding-right:38px}.ercard.metal h4{padding-left:38px}.ersymi{display:inline-flex;gap:3px;vertical-align:middle;white-space:nowrap;margin:0 2px}.ersymi svg{width:1.7em;height:1.7em;vertical-align:middle}.ersep{font-style:normal;align-self:flex-end;margin:0 1px}
+.erwheels{display:flex;gap:8px;justify-content:center;margin:10px 0 14px}
+.erwheel{display:flex;flex-direction:column;align-items:center;gap:4px}
+.erwheel button{border:0;background:rgba(0,0,0,.2);color:#fff;border-radius:8px;width:48px;height:34px;font-size:16px;cursor:pointer}
+.erwheel b{display:flex;align-items:center;justify-content:center;width:48px;height:58px;background:#1f1505;color:#ffd54a;font-family:var(--display);font-size:34px;border-radius:8px;box-shadow:inset 0 3px 8px rgba(0,0,0,.6)}
+.erletters{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin:10px 0 14px}
+.erletters input{width:38px;height:52px;text-align:center;font-family:var(--display);font-size:28px;text-transform:uppercase;background:#1f1505;color:#ffd54a;border:2px solid #5b4310;border-radius:8px;padding:0}
+.erletters input:focus{outline:none;border-color:#ffd54a}
+.ercard .go{border:0;background:#1f1505;color:#ffd54a;font-weight:800;font-size:17px;border-radius:12px;padding:12px 22px;cursor:pointer;min-height:46px}
+.ercard.shake{animation:shake .4s}
+.ercard .wrong{min-height:22px;font-weight:800;color:#7f1d1d;margin-top:8px;font-family:var(--body);font-size:15px}
+.ersym{font-size:44px;letter-spacing:10px;text-align:center;margin:10px 0}
+.erbox{border:2px dashed #b08a4a;border-radius:10px;padding:8px 10px;font-size:22px;margin-top:8px}
+.ercover{text-align:center;padding:30px 20px;max-width:600px;margin:10px auto;background:rgba(255,255,255,.08);border-radius:24px}
+.ercover h2{font-family:var(--display);font-size:clamp(28px,6vw,42px);margin:8px 0}
+.ermodes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.ermodes button{border:0;border-radius:16px;padding:16px;background:#fff;color:var(--navy);cursor:pointer;text-align:left;font-family:var(--body)}
+.ermodes button b{display:block;font-family:var(--display);font-size:20px;margin:4px 0}
+.ermodes button span{font-size:14px;color:#475569}
+.erqr{background:#fff;border-radius:16px;padding:12px;width:210px;margin:12px auto}
+.erqr svg{display:block;width:100%;height:auto}
+.erguide{max-width:560px;margin:0 auto}
+.erguide .pg{background:#fbf3df;color:#3b2a14;border-radius:14px;padding:16px 18px;margin:12px 0;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.erguide .pg h3{font-family:var(--display);margin:0 0 8px;font-size:21px}
+.erguide table{border-collapse:collapse;font-size:24px}.erguide td{padding:4px 12px;border-bottom:1px solid #e5d3a8}
+
+#er.screen{max-width:1480px}
+.ermain{grid-template-columns:minmax(0,calc((100vh - 150px)*16/9)) 330px;justify-content:center}
+.erbag{background:rgba(255,255,255,.1)}
+.erside .erbag{background:#f1f5f9;color:var(--navy);margin:0 0 12px}
+.erside .erbag small{color:#92400e}
+.erfin{margin:14px auto 6px;display:inline-block;max-width:100%;box-sizing:border-box;background:#fff;color:#1a2a5e;border:3px dashed #d4af37;border-radius:16px;padding:10px 26px}.erfin small{display:block;font:800 12px var(--body);letter-spacing:2px;color:#92400e}.erfin b{display:block;font:900 clamp(24px,8vw,40px)/1.1 var(--display,Georgia),serif;letter-spacing:clamp(1px,.8vw,4px);overflow-wrap:anywhere}
+.erside .erbag button{border-color:#e2e8f0;width:auto;min-width:64px;height:auto;flex-direction:column;padding:6px 6px 4px;gap:2px}
+.erbag button .ic{font-size:28px;line-height:1;height:32px;display:flex;align-items:center}
+.erbag button .ic svg,.erpop svg{width:32px;height:32px}
+.erpop svg{width:46px;height:46px}
+.erbag button small{font:700 10.5px/1.15 var(--body);color:#334155;max-width:78px;text-align:center}
+.ertop .fs{margin-left:auto}
+#er:fullscreen{background:var(--deep);overflow:auto;padding:12px 18px;max-width:none}
+#er:fullscreen .ddhead,#er:fullscreen .hud{display:none}
+#er:fullscreen .ermain{grid-template-columns:minmax(0,calc((100vh - 90px)*16/9)) 330px}
+.ercard.erchat{background:#0f172a;color:#e2e8f0;font-family:var(--body);font-size:17px}
+.ercard.erchat .erwho{display:flex;align-items:center;gap:10px;font-weight:800;color:#7dd3fc;margin-bottom:10px;font-size:15px;letter-spacing:1px}
+.ercard.erchat .erwho i{width:14px;height:14px;border-radius:50%;background:#38bdf8;box-shadow:0 0 12px #38bdf8;animation:erpulse 1.4s infinite}
+@keyframes erpulse{50%{opacity:.35}}
+.ercard.erchat .erq{background:#1e293b;border-radius:14px 14px 14px 4px;padding:12px 14px;margin-bottom:14px;line-height:1.45}
+.ercard.erchat .eropts{display:grid;gap:8px}
+.ercard.erchat .eropts button{border:2px solid #334155;background:#fff;color:#0f172a;border-radius:12px;padding:11px 14px;text-align:left;font-size:16px;font-weight:700;cursor:pointer;font-family:var(--body)}
+.ercard.erchat .eropts button:hover{border-color:#38bdf8}
+.ercard.erchat .eropts button.no{background:#fee2e2;border-color:#fca5a5;color:#7f1d1d}
+.ercard.erchat .err{min-height:22px;margin-top:10px;color:#fca5a5;font-weight:700}
+.erseq{display:grid;gap:8px;margin:10px 0 14px;text-align:left}
+.erseq button{border:2px solid #5b4310;background:#fbf3df;color:#3b2a14;border-radius:12px;padding:10px 12px 10px 46px;font-size:16px;font-weight:700;cursor:pointer;position:relative;font-family:var(--body);min-height:48px}
+.erseq button b{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:#1f1505;color:#ffd54a;display:flex;align-items:center;justify-content:center;font-size:14px}
+.erseq button:not(.on) b{background:transparent;border:2px dashed #b08a4a}
+.ercard .q2{margin:0 0 6px;font-weight:700}
+@media(max-width:860px){#er .ermain{grid-template-columns:1fr}.ertop .fs{display:none}}
+@media(max-width:860px){.ermain{grid-template-columns:1fr}.ermodes{grid-template-columns:1fr}.erletters{gap:4px}.erletters input{width:29px;height:44px;font-size:22px}}
+
+/* Notification Rush */
+.nrwrap{display:grid;grid-template-columns:minmax(0,420px) minmax(0,280px);gap:28px;justify-content:center;align-items:start}
+.nphone{background:#0b1229;border-radius:44px;padding:12px;box-shadow:0 28px 70px rgba(0,0,0,.65),inset 0 0 0 2px rgba(255,255,255,.1)}
+.nscreen{position:relative;height:min(740px,calc(100vh - 140px));min-height:600px;border-radius:34px;overflow:hidden;background:url(images/tv-7.webp) center/cover;display:flex;flex-direction:column;padding:12px 14px 16px}
+.nscreen::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,45,.35),rgba(10,18,45,.15) 35%,rgba(10,18,45,.85));pointer-events:none}
+.nscreen>*{position:relative}
+.nstatus{display:flex;justify-content:space-between;font-weight:800;font-size:14px;padding:2px 10px}
+.nbat{display:flex;align-items:center;gap:6px}
+.batt{width:28px;height:13px;border:2px solid #fff;border-radius:4px;padding:1px;position:relative}
+.batt::after{content:"";position:absolute;right:-5px;top:3px;width:3px;height:5px;background:#fff;border-radius:0 2px 2px 0}
+#nBat{display:block;height:100%;width:100%;background:#22c55e;border-radius:1px;transition:width .4s,background .4s}
+.nclock{font-size:72px;font-weight:300;text-align:center;line-height:1;margin-top:18px;letter-spacing:-2px;text-shadow:0 2px 20px rgba(0,0,0,.4)}
+.ndate{text-align:center;font-weight:700;font-size:15px;opacity:.9;margin-bottom:14px}
+.nstage{flex:1;position:relative}
+.notif{position:absolute;left:0;right:0;top:0;background:rgba(255,255,255,.93);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#0f172a;border-radius:20px;padding:12px 14px 14px;box-shadow:0 12px 30px rgba(0,0,0,.35);animation:nin .45s cubic-bezier(.2,1.3,.4,1)}
+@keyframes nin{from{transform:translateY(-120%) scale(.9);opacity:0}}
+.notif.out{animation:nout .45s forwards}.notif.outl{animation:noutl .5s forwards}
+@keyframes nout{to{transform:translateX(120%);opacity:0}}@keyframes noutl{to{transform:translateY(40px) scale(.9);opacity:0}}
+.notif.ok{box-shadow:0 0 0 4px #22c55e,0 12px 30px rgba(0,0,0,.35)}.notif.no{box-shadow:0 0 0 4px #ef4444,0 12px 30px rgba(0,0,0,.35);animation:shake .35s}
+.nhead{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.nav{width:38px;height:38px;border-radius:11px;flex:none;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center}
+.nav.round{border-radius:50%}
+.nhead b{font-size:15px;display:block}.nhead small{font-size:12px;color:#64748b}
+.nhead .now{margin-left:auto;font-size:12px;color:#64748b;align-self:flex-start}
+.nmsg{font-size:17px;line-height:1.4}
+.nmsg q{font-weight:700}.nmsg .gap{display:inline-block;min-width:70px;border-bottom:3px solid #94a3b8;text-align:center;font-weight:800;color:#0f766e}
+.nwhy{margin-top:8px;font-size:14px;color:#334155;background:#f1f5f9;border-radius:10px;padding:8px 10px}
+.nbar{height:5px;border-radius:5px;background:#e2e8f0;margin-top:10px;overflow:hidden}.nbar i{display:block;height:100%;background:#0ea5e9;width:100%}
+.nbar i.low{background:#ef4444}
+.nkeys{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nk{min-height:54px;border:0;border-radius:16px;background:rgba(255,255,255,.92);color:#0f172a;font-weight:800;font-size:17px;cursor:pointer;font-family:var(--body);box-shadow:0 4px 0 rgba(0,0,0,.25);transition:transform .08s}
+.nk:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.nk.right{background:#22c55e;color:#fff}.nk.wrong{background:#ef4444;color:#fff}
+.nk.t{background:#22c55e;color:#fff}.nk.f{background:#ef4444;color:#fff}
+.nover{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;padding:26px;background:rgba(10,18,45,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);text-align:center;z-index:5}
+.nover.on{display:flex;animation:in .35s ease}
+.nover h2{font-family:var(--display);font-size:40px;margin:6px 0}
+.nover p{margin:6px 0;opacity:.95}
+.nbig{font-size:64px;line-height:1}
+.nstats{display:flex;justify-content:center;gap:10px;margin:12px 0}
+.nstats span{background:rgba(255,255,255,.14);border-radius:12px;padding:8px 12px;font-weight:800}
+.nrev{text-align:left;max-height:200px;overflow:auto;background:rgba(255,255,255,.1);border-radius:12px;padding:8px 12px;font-size:14px;margin:8px 0}
+.nrev div{padding:5px 0;border-bottom:1px solid rgba(255,255,255,.12)}.nrev b{color:var(--gold)}
+.nside{background:rgba(255,255,255,.1);border-radius:20px;padding:18px 20px;backdrop-filter:blur(6px)}
+.nside h3{font-family:var(--display);font-size:24px;margin:0 0 8px}.nside ol{padding-left:20px;line-height:1.7;margin:0}
+.nbest{margin-top:14px;font-size:15px}
+@media(max-width:760px){.nrwrap{grid-template-columns:1fr}.nside{display:none}.nphone{border-radius:36px;padding:8px}.nscreen{border-radius:28px;height:calc(100svh - 120px);min-height:560px}.nclock{font-size:58px;margin-top:10px}}
+
+
+/* AI Friend or Not? */
+.jwrap{max-width:900px;margin:0 auto;padding:0 16px 30px}
+.jprog{display:flex;gap:6px;justify-content:center;margin:6px 0 14px}.jprog i{width:34px;height:6px;border-radius:9px;background:rgba(255,255,255,.2)}.jprog i.on{background:var(--gold)}.jprog i.ok{background:#22c55e}
+.jcard{display:grid;grid-template-columns:260px 1fr;gap:18px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:16px;animation:jin .35s ease}
+@keyframes jin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.jcard img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+.jname{font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.jsay{background:#fff;color:#1a1a1a;border-radius:16px 16px 16px 4px;padding:14px 16px;font-size:18px;line-height:1.5}
+.jsay .gap{display:inline-block;min-width:90px;border-bottom:3px solid #d4af37;text-align:center;font-weight:800;color:#1a2a5e;padding:0 4px}
+.jopts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.jopts button,.jvote button{min-height:48px;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer;padding:8px}
+.jopts button.right{background:#16a34a;border-color:#16a34a}.jopts button.wrong{background:#dc2626;border-color:#dc2626}
+.jq{margin:14px 0 8px;font-weight:800}.jvote{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.jvote button.on{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.jnote{margin-top:10px;font-size:14px;opacity:.9;background:rgba(0,0,0,.2);border-radius:10px;padding:10px 12px}
+.jend{text-align:center}.jend .jsum{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0;text-align:left}
+.jend .jsum div{background:rgba(255,255,255,.08);border-radius:12px;padding:8px;display:flex;gap:8px;align-items:center;font-size:14px}
+.jend .jsum img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+@media(max-width:700px){.jcard{grid-template-columns:1fr}.jcard img{max-width:220px;margin:0 auto}.jsay{font-size:16px}.jend .jsum{grid-template-columns:1fr 1fr}}
+/* Detox Days */
+.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);background:linear-gradient(135deg,#0f766e,#14532d)}
+.feat .ph{aspect-ratio:auto;min-height:240px;position:relative}
+.feat .ph::after{content:"";position:absolute;inset:0;background:url(images/tv-5.webp) center/cover;clip-path:inset(0 0 0 50%)}
+.feat .ph::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;z-index:1;box-shadow:0 0 12px rgba(0,0,0,.5)}
+.feat h2{font-size:34px}
+.new{display:inline-block;background:var(--gold);color:var(--deep);font-size:11px;font-weight:800;letter-spacing:1px;border-radius:6px;padding:3px 8px;margin-bottom:8px;align-self:flex-start}
+.ddhead h1{font-family:var(--display);font-size:clamp(30px,6vw,44px);margin:0}
+.ddhead p{margin:4px 0 14px;opacity:.9}
+.ddtabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.ddtab{display:flex;gap:12px;align-items:center;background:#fff;color:var(--navy);border:3px solid transparent;border-radius:16px;padding:8px;cursor:pointer;text-align:left;font-family:var(--body)}
+.ddtab.on{border-color:#14b8a6}
+.ddtab .th{width:78px;height:52px;border-radius:10px;background-size:cover;background-position:center;flex:none}
+.ddtab b{display:block;font-size:16px}.ddtab small{display:block;color:#5b6785;font-size:13px}.ddtab em{display:block;font-style:normal;color:#0f766e;font-weight:800;font-size:13px}
+.ddmain{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+.stage{position:relative;aspect-ratio:3/2;border-radius:18px;overflow:hidden;cursor:crosshair;box-shadow:0 18px 50px rgba(0,0,0,.5);background:#0b1229;user-select:none;-webkit-user-select:none}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.daytag{position:absolute;left:12px;top:12px;background:rgba(15,26,61,.75);border-radius:8px;padding:5px 10px;font-weight:800;font-size:13px;letter-spacing:1px;z-index:3}
+.mk{position:absolute;width:13%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;z-index:2;pointer-events:none;transition:opacity .3s}
+.mk.hint{border:3px dashed #ffd54a;animation:pulse 1.4s infinite}
+.mk.done{border:4px solid #22c55e;background:rgba(34,197,94,.18)}
+.mk.done::after{content:"✓";position:absolute;right:-6px;top:-6px;width:28px;height:28px;border-radius:50%;background:#22c55e;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:16px}
+.mk.sel{border:4px solid #fff;box-shadow:0 0 0 4px rgba(20,184,166,.8)}
+@keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.08);opacity:.6}}
+.miss{position:absolute;transform:translate(-50%,-50%);z-index:3;color:#fff;background:rgba(239,68,68,.9);border-radius:50%;width:34px;height:34px;display:flex;align-items:center;justify-content:center;font-weight:800;animation:fadeout 1s forwards;pointer-events:none}
+@keyframes fadeout{to{opacity:0;transform:translate(-50%,-90%)}}
+.slbar{background:#fff;color:var(--navy);border-radius:18px;padding:14px 16px;margin-top:12px}
+.slrow{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:13px;gap:8px}
+.daypill{background:#e8edfb;border-radius:999px;padding:6px 18px;font-size:20px}
+#day{width:100%;margin:12px 0 8px;-webkit-appearance:none;appearance:none;height:10px;border-radius:10px;background:linear-gradient(90deg,#b45309,#14b8a6);outline:none}
+#day::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:#fff;border:4px solid var(--navy);cursor:grab}
+#day::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:4px solid var(--navy);cursor:grab}
+.slfoot{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px}
+.side{border:2px solid #cbd5e1;border-radius:999px;padding:4px 10px;font-weight:800;color:#64748b}
+.side.full{border-color:#22c55e;color:#15803d;background:#dcfce7}
+.tip{flex:1;min-width:150px;color:#475569}
+.sm{padding:8px 14px;min-height:38px;font-size:13px}
+.slbar .glass{background:#eef2ff;color:var(--navy)}
+.panel{background:#fff;color:var(--navy);border-radius:18px;padding:18px;min-height:300px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.panel h3{font-family:var(--display);font-size:26px;margin:4px 0 10px}
+.ptop{display:flex;justify-content:space-between;font-size:12px;font-weight:800;letter-spacing:1px;color:#64748b;gap:8px}
+.ptop button{background:none;border:0;color:#0f766e;font-weight:800;cursor:pointer;padding:0;font-size:13px;font-family:var(--body)}
+.crop{height:150px;border-radius:12px;background-repeat:no-repeat;background-size:300%;margin-bottom:12px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+.gapline{font-size:18px;line-height:1.9;margin:6px 0 12px}
+.blank{display:inline-block;min-width:110px;border-bottom:3px solid #94a3b8;text-align:center;font-weight:800;color:#0f766e}
+.blank.ok{border-color:#22c55e;background:#dcfce7;border-radius:6px 6px 0 0}
+.opts,.ptiles{display:flex;flex-wrap:wrap;gap:8px}
+.opt,.pt{background:#fff;border:2px solid #cbd5e1;border-radius:12px;padding:9px 14px;font-weight:800;font-size:16px;color:var(--navy);cursor:pointer;min-height:44px;font-family:var(--body)}
+.opt.no{border-color:#ef4444;color:#ef4444;animation:shake .35s}.opt:disabled{opacity:.45}
+.buildline{min-height:56px;border:2px dashed #cbd5e1;border-radius:12px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.buildline.ok{border:2px solid #22c55e;background:#dcfce7}.buildline.no{border-color:#ef4444;animation:shake .35s}
+.buildline .pt{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pact{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.pact .btn{min-height:42px;padding:10px 18px}
+.pbtn{background:#0f766e;color:#fff}.pbtn2{background:#eef2ff;color:var(--navy)}
+.plist{list-style:none;padding:0;margin:10px 0 0}
+.plist li{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid #e2e8f0;font-weight:700}
+.plist li span{width:26px;height:26px;border-radius:50%;background:#e2e8f0;display:flex;align-items:center;justify-content:center;font-size:13px;flex:none}
+.plist li.f span{background:#22c55e;color:#fff}
+.steps{padding-left:20px;line-height:1.7;margin:8px 0}
+.win{background:#dcfce7;border-radius:12px;padding:12px;font-weight:800;color:#15803d;margin-top:10px}
+@media(max-width:900px){.ddmain{grid-template-columns:1fr}.feat{grid-template-columns:1fr}.feat .ph{aspect-ratio:16/10;min-height:0}}
+@media(max-width:640px){.ddtabs{grid-template-columns:1fr 1fr 1fr;gap:6px}.ddtab{flex-direction:column;align-items:stretch;gap:4px;padding:5px}.ddtab .th{width:100%;height:56px}.ddtab small{display:none}.ddtab b{font-size:13px}.ddtab em{font-size:11px}.mk{width:17%}.slrow span:not(.daypill){font-size:11px}}
+/* cmcss */.gcard.cm{background:linear-gradient(135deg,#0f766e,#14532d)}.gcard.cm .ph{position:relative}.gcard.cm .ph::after{content:"";position:absolute;inset:0;background:url(images/tv-way-2025.webp) center/cover;clip-path:inset(0 0 0 50%)}.gcard.cm .ph::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;z-index:1}#cm .ddtabs{grid-template-columns:repeat(2,minmax(0,1fr))}.wl{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px;background:#fff;z-index:2;box-shadow:0 0 12px rgba(0,0,0,.6);display:none;pointer-events:none}.mode{display:inline-flex;border:2px solid #0f766e;border-radius:10px;overflow:hidden}.mode button{border:0;background:#fff;color:#0f766e;font-weight:800;padding:7px 12px;cursor:pointer;font-family:var(--body);min-height:36px}.mode button.on{background:#0f766e;color:#fff}@media(max-width:760px){#cm .ddtabs{gap:6px}}/* /cmcss */
+</style>
+<style id="emjk-css">img.emj{height:1.15em;width:1.15em;margin:0 .05em;vertical-align:-.2em;display:inline-block;border:0;box-shadow:none;background:none;pointer-events:none}</style>
+</head>
+<body>
+<div class="bg"></div>
+<canvas id="conf"></canvas>
+<div class="top"><span class="brand">PERSPECTIVE</span><nav class="lv"><a href="travel-bonus-games-a1-a2.html">A1–A2</a><a href="travel-bonus-games.html" class="on">B1–B2</a><a href="travel-bonus-games-c1-c2.html">C1–C2</a></nav><a href="travel-practice-room.html">← Practice Room</a></div>
+
+<section class="screen on" id="menu">
+<div class="hero"><img src="images/tv-menu.webp" alt="A passport, a hotel key card, sunglasses, a paper map, Thai baht and a coconut on a wooden table"><div class="txt">
+<div class="kick">Bonus games · Travel · B1–B2</div>
+<div class="title">Ready to play?</div>
+<div class="lead">Five games with the words and sentences from this lesson. Free, no sign-up.</div></div></div>
+<div class="games">
+<button class="gcard feat cm" data-go="cm"><span class="ph" style="background-image:url(images/tv-way-1995.webp)"></span><span class="badge">🔍 SOLO OR CLASS · 10 MIN</span><span class="inner"><h2>Then & Now: Travel</h2><p>Slide from 1995 to 2025. Tap what changed when travelers find their way and take holiday photos, and answer with the lesson’s words.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+
+<button class="gcard g1" data-go="sb"><span class="ph" style="background-image:url(images/tv-1.webp)"></span><span class="badge">💬 SOLO · 5 MIN</span><span class="inner"><h2>Sentence Builder</h2><p>Rebuild 7 sentences from the lesson, one picture at a time.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+<button class="gcard g2" data-go="nr"><span class="ph" style="background-image:url(images/tv-7.webp)"></span><span class="badge">🌴 SOLO · 5 MIN</span><span class="inner"><h2>Day Out Chat Rush</h2><p>You’re Greg, and today you’re finally leaving the resort. Your daughter, your tour guide, a street-food cook and a backpacker are all messaging at once! Answer each message before it times out, or your battery dies.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+<button class="gcard feat bp" data-go="bp"><span class="ph" style="background-image:url(images/tv-bp.webp)"></span><span class="badge">🔎 SOLO OR CLASS · 10 MIN</span><span class="inner"><h2>The Big Picture</h2><p>One busy scene, 15 things to find. How fast can you spot them all?</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+<button class="gcard feat er" data-go="er"><span class="ph" style="background-image:url(images/tv-room.webp)"></span><span class="badge">🗝️ SOLO OR PAIRS · 15 MIN</span><span class="inner"><h2>Checked Out</h2><p>Greg has spent six days at his resort and never left. Now he’s gone into town, and his smart door has locked you in. Work out his budget, follow his map and crack his phrasebook to get out in 15 minutes. Solo or in pairs.</p><span class="play" style="margin-top:auto">Play ▶</span></span></button>
+</div>
+</section>
+
+<section class="screen" id="sb">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">🔥 Streak <span id="streak">0</span></span><span class="pill">⭐ <span id="score">0</span>/7</span></div>
+<div class="dots" id="dots"></div>
+<div class="sbwrap"><div class="scene"><img id="scene" src="images/tv-1.webp" alt=""><span class="tag" id="sceneTag">Sentence 1 of 7</span></div>
+<div class="phone"><div class="pscreen">
+<div class="chathead"><span class="avatar"></span><div><b>Emma</b><span id="sbN">online</span></div></div>
+<div class="prompt">Look at the photo and rebuild my message! Tap the words in order. 🌴</div>
+<div class="bubble empty" id="bubble"></div>
+<div class="fb" id="fb"></div>
+<div class="ans" id="ans" hidden></div>
+<div class="keys" id="keys"></div>
+</div></div></div>
+<div class="actions"><button class="btn gold" id="check">Send ➤</button><button class="btn glass" id="show">Show answer</button><button class="btn glass" id="next">Next →</button></div>
+<label class="toggle"><input type="checkbox" id="hard"> ⏱️ Challenge mode: 30 seconds a sentence <span id="tm"></span></label>
+</section>
+
+<section class="screen" id="nr">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">⭐ <span id="nrScore">0</span></span><span class="pill">🔥 <span id="nrCombo">×1</span></span><span class="pill"><span id="nrProg">0</span>/20</span></div>
+<div class="nrwrap">
+<div class="nphone"><div class="nscreen" id="nscreen">
+<div class="nstatus"><span id="nTime">09:00</span><span class="nbat"><span id="nBatTxt">100%</span><span class="batt"><span id="nBat"></span></span></span></div>
+<div class="nclock" id="nClock">09:00</div><div class="ndate">Sunday · Day 7</div>
+<div class="nstage" id="nStage"></div>
+<div class="nkeys" id="nKeys"></div>
+<div class="nover" id="nOver"></div>
+</div></div>
+<aside class="nside"><h3>How to play</h3><ol><li>A message or alert slides in.</li><li>Tap the right answer before its bar runs out.</li><li>Each miss costs <b>25%</b> of your battery.</li><li>Clear all 20 to catch up!</li></ol><div class="nbest">Best score: <b id="nBest">–</b></div></aside>
+</div>
+</section>
+
+<section class="screen" id="cm">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill" id="ddTotal">0 / 16 found</span></div>
+<div class="ddhead"><h1>Then & Now: Travel</h1><p>Slide from then to now. Tap how people traveled back then, then what has changed. Answer with the lesson’s words.</p></div>
+<div class="ddtabs" id="ddTabs"></div>
+<div class="ddmain">
+<div>
+<div class="stage" id="stage"><img id="imgA" alt=""><img id="imgB" alt=""><span class="daytag" id="dayTag">THEN</span><span class="wl" id="wl"></span><div id="marks"></div></div>
+<div class="slbar">
+<div class="slrow"><span>◀ THEN</span><span class="daypill" id="dayPill">Then</span><span>NOW ▶</span></div>
+<input type="range" id="day" min="1995" max="2025" value="1995" aria-label="Then to now">
+<div class="slfoot"><span class="side" id="side1">Then 0/4</span><span class="side" id="side30">Now 0/4</span><span class="tip" id="tip"></span><button class="btn glass sm" id="hintBtn">Show hints</button><span class="mode"><button id="mFade" class="on">Fade</button><button id="mWipe">Wipe</button></span></div>
+</div>
+</div>
+<div class="panel" id="panel"></div>
+</div>
+</section>
+<section class="screen" id="bp">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">⏱️ <span id="bpTime">0:00</span></span><span class="pill">🔎 <span id="bpCnt">0</span>/15</span><span class="pill">💡 <span id="bpHl">3</span></span></div>
+<div class="ddhead"><h1>The Big Picture: Pool Party Chaos</h1><p>Find all 15 things in the picture. Tap them. Wrong taps add 5 seconds!</p></div>
+<div class="bpmain">
+<div class="bpview" id="bpView"><div class="bpscene" id="bpScene"><img src="images/tv-bp.webp" alt="A cartoon of a crowded tropical resort pool: a sunburned sleeper, a flamingo float, a cannonball splash and a monkey stealing a sandwich"></div></div>
+<aside class="bpside"><h3>Find these</h3><p>Tap a word to hear it. Use 🔍 Zoom on a phone.</p><ul class="bplist" id="bpList"></ul>
+<div class="bpbtns"><button class="btn gold" id="bpHint">💡 Hint</button><button class="btn glass" id="bpZoom">🔍 Zoom in</button><button class="btn glass" id="bpRe">↺ Restart</button></div></aside>
+</div>
+<div id="bpEnd"></div>
+</section>
+<section class="screen" id="er">
+<div class="hud"><button class="back" data-go="menu">← Games</button><span class="pill">🗝️ Escape Room</span></div>
+<div class="ddhead"><h1>Checked Out</h1><p>Greg has spent six days at his resort and never left. Now he’s gone into town, and his smart door has locked you in. Work out his budget, follow his map, crack his phrasebook and get out. Solo, or in pairs with the clue book on a second phone.</p></div>
+<div id="erBody"></div>
+</section>
+
+<div class="foot">These games use the language from the <a href="travel-esl-lesson.html">Travel lesson</a>. Want the article, audio, worksheet, slides and teacher guide? <a href="travel-esl-lesson.html#buy">See the full lesson →</a></div>
+
+<script>
+const BONUS={
+ sentences:["Staying by the pool is convenient, but Greg sees nothing of Thailand.", "Emma tells her dad to immerse himself in the culture.", "Nok helps visitors find authentic places, away from the crowds.", "Watching the cook, Greg feels a new curiosity about Thai food.", "Sofia is an independent traveler who plans everything herself.", "Ton explains that most guests never leave because the resort is so convenient.", "A tuk-tuk ride is a great way to immerse yourself in the city."],
+ words:[{"w": "authentic", "h": "real and true to its origins, not made for tourists"}, {"w": "curiosity", "h": "a strong wish to know or learn about something"}, {"w": "immerse", "h": "to involve yourself deeply in something"}, {"w": "convenient", "h": "easy to use and saving you time or effort"}, {"w": "independent", "h": "not organized or controlled by anyone else"}],
+ alts:["A sunburned tourist on a pool lounger with a cocktail", "A young woman laughing at a holiday photo on her phone", "A Thai tour guide with a small flag pointing at a temple", "A street-food cook tossing noodles in a flaming wok", "A young backpacker with a paper map on a busy street", "A hotel receptionist offering a key card in an open-air lobby", "Tourists laughing in a colorful tuk-tuk on a busy street"],
+ challenge:[{"w": "authentic", "h": "real and true to its origins, not made for tourists"}, {"w": "curiosity", "h": "a strong wish to know or learn about something"}, {"w": "immerse", "h": "to involve yourself deeply in something"}, {"w": "convenient", "h": "easy to use and saving you time or effort"}, {"w": "independent", "h": "not organized or controlled by anyone else"}]
+};
+const $=id=>document.getElementById(id);
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function go(id){if(window.bpStop&&id!=='bp')bpStop();document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo(0,0);if(id!=='sb')stopT();if(id!=='nr')nrStop()}
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+const cv=$('conf'),cx=cv.getContext('2d');let parts=[];function size(){cv.width=innerWidth;cv.height=innerHeight}size();addEventListener('resize',size);
+function confetti(n=80){const c=['#ffd54a','#22c55e','#38bdf8','#f472b6','#fff'],start=!parts.length;for(let i=0;i<n;i++)parts.push({x:innerWidth/2,y:innerHeight/2.2,vx:(Math.random()-.5)*14,vy:Math.random()*-12-4,s:Math.random()*7+4,c:c[i%5],r:Math.random()*6,l:90});if(start)tick()}
+function tick(){cx.clearRect(0,0,cv.width,cv.height);parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.45;p.l--;p.r+=.2;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);cx.restore()});parts=parts.filter(p=>p.l>0);if(parts.length)requestAnimationFrame(tick);else cx.clearRect(0,0,cv.width,cv.height)}
+let order=shuffle(BONUS.sentences.map((_,i)=>i)),cur=0,score=0,streak=0,locked=false,res=[],T=null,left=30;
+function dots(){$('dots').innerHTML=order.map((_,i)=>`<span class="dot ${res[i]===1?'ok':res[i]===0?'no':i===cur?'now':''}"></span>`).join('')}
+function render(){
+ const s=BONUS.sentences[order[cur]],tk=s.split(' ');let sh=shuffle(tk);if(sh.join(' ')===s)sh=sh.reverse();
+ $('bubble').innerHTML='';$('bubble').className='bubble empty';$('bubble').style.display='';$('ans').hidden=true;$('keys').innerHTML='';$('fb').textContent='';locked=false;
+ sh.forEach(w=>{const b=document.createElement('button');b.className='w';b.textContent=w;b.onclick=()=>{if(locked)return;const tgt=b.parentNode.id==='keys'?$('bubble'):$('keys');tgt.appendChild(b);$('bubble').classList.toggle('empty',!$('bubble').children.length)};$('keys').appendChild(b)});
+ $('sceneTag').textContent=`Sentence ${cur+1} of ${order.length}`;const im=$('scene');im.src=`images/tv-${order[cur]+1}.webp`;im.alt=BONUS.alts[order[cur]];im.style.animation='none';im.offsetWidth;im.style.animation='';if(order[cur+1]!==undefined)new Image().src=`images/tv-${order[cur+1]+1}.webp`;$('check').disabled=false;$('show').disabled=false;dots();startT();
+}
+function finish(ok,shown){
+ locked=true;stopT();$('check').disabled=true;$('show').disabled=true;res[cur]=ok?1:0;
+ const s=BONUS.sentences[order[cur]];
+ if(ok){score++;streak++;$('bubble').className='bubble good';$('fb').style.color='#15803d';$('fb').textContent=streak>=3?`🔥 ${streak} in a row!`:'Correct! ✓';confetti(streak>=3?120:60)}
+ else{streak=0;$('bubble').className='bubble bad';if(!$('bubble').children.length)$('bubble').style.display='none';$('ans').textContent=s;$('ans').hidden=false;$('fb').style.color='#b91c1c';$('fb').textContent=shown?'Here’s the right order:':'Not quite. Here’s the right order:'}
+ $('score').textContent=score;$('streak').textContent=streak;dots();
+}
+$('check').onclick=()=>{if(locked)return;if($('keys').children.length){$('fb').style.color='#b45309';$('fb').textContent='Use all the words first!';return}finish([...$('bubble').children].map(b=>b.textContent).join(' ')===BONUS.sentences[order[cur]])};
+$('show').onclick=()=>{if(!locked)finish(false,true)};
+$('next').onclick=()=>{if(cur<order.length-1){cur++;render();return}stopT();$('keys').innerHTML='';$('bubble').className='bubble good';$('bubble').innerHTML=`<span class="w">🏆 ${score} out of ${order.length}!</span>`;$('fb').style.color='#15803d';$('fb').textContent=score===order.length?'Perfect score!':'Play again to beat it.';$('check').disabled=true;$('show').disabled=true;$('next').textContent='Play again ↺';confetti(160);$('next').onclick=()=>location.reload()};
+function startT(){stopT();if(!$('hard').checked){$('tm').textContent='';return}left=30;$('tm').textContent=left+'s';T=setInterval(()=>{left--;$('tm').textContent=left+'s';if(left<=0){stopT();if(!locked)finish(false)}},1000)}
+function stopT(){if(T){clearInterval(T);T=null}}
+$('hard').onchange=()=>{if(!locked)startT()};
+render();
+{
+const W5=[{"w": "authentic", "d": "real and true to its origins, not made for tourists"}, {"w": "curiosity", "d": "a strong wish to know or learn about something"}, {"w": "immerse", "d": "to involve yourself deeply in something"}, {"w": "convenient", "d": "easy to use and saving you time or effort"}, {"w": "independent", "d": "not organized or controlled by anyone else"}];
+const A5=[{"w": "authentic", "d": "real and true, not made for tourists"}, {"w": "explore", "d": "to travel around a place to learn about it"}, {"w": "convenient", "d": "easy to use, and saving you time"}, {"w": "foreign", "d": "from another country"}, {"w": "independent", "d": "doing things alone, without help from others"}];
+const GAPS=[["We wanted an", "authentic", "experience, not a show for tourists."], ["She looked around the market with real", "curiosity", "."], ["The best way to learn is to", "immerse", "yourself in the culture."], ["An all-inclusive resort is very", "convenient", "."], ["She’s an", "independent", "traveler who books everything herself."]];
+const TF=[["Phuket receives more than 10 million visitors a year.", true, "Thailand receives around 35 million visitors a year, and Phuket alone takes over 10 million of them."], ["Resorts are surprised when guests never leave the property.", false, "…the industry does not hide it — guests who stay inside spend more inside."], ["Most of the money spent on a package holiday stays in the host country.", false, "…as little as 20–30 cents of every tourist dollar stays in the host economy…"], ["The article says backpackers always experience a country properly.", false, "The easy answer is that independent travelers do it properly, but that is not quite true either."], ["Someone on a package tour can learn a lot in a single afternoon.", true, "…a guest on a package tour might join a cooking class, talk to the staff, and learn more in one afternoon than the independent traveler did in four weeks."]];
+const PEOPLE=[["Emma", "tv-p1", 50, 25], ["Nok", "tv-p2", 50, 25], ["Lek", "tv-p3", 50, 25], ["Sofia", "tv-p4", 50, 25], ["Ton", "tv-p5", 50, 25], ["TripMap", "tv-p6", 50, 25]];
+const APPS={news:["#ef4444",'<path d="M7 8h14v12H7z M10 11h8M10 14h8M10 17h5" stroke="#fff" stroke-width="2" fill="none"/>'],dict:["#7c3aed",'<path d="M9 7h9a2 2 0 0 1 2 2v12H11a2 2 0 0 1-2-2z M9 19a2 2 0 0 1 2-2h9" stroke="#fff" stroke-width="2" fill="none"/>'],group:["#0ea5e9",'<path d="M6 9h16v9H12l-4 3v-3H6z" fill="#fff"/>']};
+const $=id=>document.getElementById(id),shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ALL=W5.concat(A5).map(x=>x.w);
+const opts=(ans,pool)=>shuf([ans].concat(shuf(pool.filter(w=>w!==ans)).slice(0,3)));
+function build(){const q=[];
+ shuf(A5).slice(0,3).forEach(x=>q.push({k:"def",a:x.w,d:x.d,o:opts(x.w,A5.map(y=>y.w))}));
+ shuf(W5).forEach(x=>q.push({k:"def",a:x.w,d:x.d,o:opts(x.w,W5.map(y=>y.w))}));
+ const mid=shuf(GAPS.map(g=>({k:"gap",a:g[1],g,o:opts(g[1],W5.map(y=>y.w))})).concat(TF.map(t=>({k:"tf",a:t[1],t}))));
+ q.push(...mid);
+ shuf(A5).slice(0,2).forEach(x=>q.push({k:"def",a:x.w,d:x.d,o:opts(x.w,ALL)}));
+ return q}
+let Q=[],qi=0,bat=100,score=0,combo=0,best=0,miss=[],T=null,tleft=0,tmax=0,busy=false,clk=null,mins=30;
+try{best=+localStorage.getItem('tvNrBestB')||0}catch(e){}
+const showBest=()=>$('nBest').textContent=best?best:'–';showBest();
+function setBat(){$('nBat').style.width=bat+'%';$('nBat').style.background=bat>50?'#22c55e':bat>25?'#f59e0b':'#ef4444';$('nBatTxt').textContent=bat+'%'}
+function hud(){$('nrScore').textContent=score;$('nrCombo').textContent='×'+(combo>=6?3:combo>=3?2:1);$('nrProg').textContent=qi}
+function tick(){mins++;const h=9+Math.floor(mins/60),m=String(mins%60).padStart(2,'0');$('nTime').textContent=$('nClock').textContent=h+':'+m}
+function over(html){$('nOver').innerHTML=html;$('nOver').classList.add('on')}
+function intro(){over(`<div class="nbig">🌴</div><h2>Day Out Chat Rush</h2><p>You’re Greg. After six days at the pool, you’re finally exploring Thailand, and everyone is messaging you! Answer each message before its bar runs out.</p><p>Every miss costs <b>25%</b> of your battery. Clear all <b>20</b> and you can enjoy your day!</p><div class="actions"><button class="btn gold" id="nGo">Start ▶</button></div>`);$('nGo').onclick=start}
+function start(){$('nOver').classList.remove('on');Q=build();qi=0;bat=100;score=0;combo=0;miss=[];mins=-1;tick();setBat();hud();$('nStage').innerHTML='';nrStop();clk=setInterval(tick,6000);next()}
+function av(i){const p=PEOPLE[i%PEOPLE.length];return [p[0],`<span class="nav round" style="background-image:url(images/${p[1]}.webp);background-size:cover;background-position:${p[2]}% ${p[3]}%"></span>`]}
+function app(k){const a=APPS[k];return `<span class="nav" style="background:${a[0]}"><svg width="28" height="28" viewBox="0 0 28 28">${a[1]}</svg></span>`}
+function next(){if(bat<=0)return end(false);if(qi>=Q.length)return end(true);
+ const q=Q[qi];busy=false;let head,msg;
+ if(q.k==="def"){const [n,a]=av(qi);head=`${a}<div><b>${n}</b><small>Text message</small></div>`;msg=`What’s the word for <q>${q.d}</q>? 🤔`}
+ else if(q.k==="gap"){head=`${app('group')}<div><b>Family chat</b><small>Emma: Finish the sentence!</small></div>`;msg=`${q.g[0]} <span class="gap" id="nGap">?</span>${/^[.,!?:;]/.test(q.g[2])?'':' '}${q.g[2]}`}
+ else{head=`${app('news')}<div><b>Travel News</b><small>True or false?</small></div>`;msg=`<q>${q.t[0]}</q>`}
+ const el=document.createElement('div');el.className='notif';el.innerHTML=`<div class="nhead">${head}<span class="now">now</span></div><div class="nmsg">${msg}</div><div class="nbar"><i id="nBar"></i></div>`;
+ $('nStage').innerHTML='';$('nStage').appendChild(el);
+ $('nKeys').innerHTML=q.k==="tf"?`<button class="nk t" data-v="true">True</button><button class="nk f" data-v="false">False</button>`:q.o.map(o=>`<button class="nk" data-v="${o}">${o}</button>`).join('');
+ $('nKeys').querySelectorAll('.nk').forEach(b=>b.onclick=()=>answer(b));
+ tmax=tleft=Math.max(8,15-qi*.35);clearInterval(T);T=setInterval(()=>{tleft-=.1;const w=Math.max(0,tleft/tmax*100);const bar=$('nBar');if(bar){bar.style.width=w+'%';bar.classList.toggle('low',w<30)}if(tleft<=0)answer(null)},100)}
+function answer(b){if(busy)return;busy=true;clearInterval(T);const q=Q[qi],el=$('nStage').firstChild,v=b?b.dataset.v:null,ok=v===String(q.a);
+ $('nKeys').querySelectorAll('.nk').forEach(k=>{k.disabled=true;if(k.dataset.v===String(q.a)&&q.k!=="tf")k.classList.add('right')});
+ if(b&&!ok&&q.k!=="tf")b.classList.add('wrong');
+ if(q.k==="gap"&&$('nGap'))$('nGap').textContent=q.a;
+ if(q.k==="tf"){const w=document.createElement('div');w.className='nwhy';w.textContent=(q.a?'✓ True. ':'✗ False. ')+q.t[2];el.appendChild(w)}
+ if(ok){combo++;const mult=combo>=6?3:combo>=3?2:1;score+=Math.round((100+tleft*10)*mult);el.classList.add('ok');if(combo===3||combo===6)confetti(50)}
+ else{combo=0;bat-=25;setBat();el.classList.add('no');if(navigator.vibrate)try{navigator.vibrate(120)}catch(e){};miss.push(q.k==="def"?`<b>${q.a}</b>: ${q.d}`:q.k==="gap"?`${q.g[0]} <b>${q.a}</b> ${q.g[2]}`:`<b>${q.a?'True':'False'}</b>: ${q.t[0]}`)}
+ qi++;hud();
+ setTimeout(()=>{el.classList.add(ok?'out':'outl');setTimeout(next,ok?380:420)},q.k==="tf"?1700:ok?550:1300)}
+function end(win){nrStop();if(score>best){best=score;try{localStorage.setItem('tvNrBestB',best)}catch(e){}showBest()}
+ const right=qi-miss.length;
+ over(`<div class="nbig">${win?'🎉':'😵'}</div><h2>${win?'All caught up!':'Battery dead!'}</h2><p>${win?'All 20 messages answered. Now look up and enjoy Thailand!':'Too many messages got away from you.'}</p>
+ <div class="nstats"><span>⭐ ${score}</span><span>✓ ${right}/${qi}</span><span>🔋 ${Math.max(bat,0)}%</span></div>
+ ${miss.length?`<p><b>Review these:</b></p><div class="nrev">${miss.map(m=>`<div>${m}</div>`).join('')}</div>`:'<p>Perfect: not a single miss! 🏆</p>'}
+ <div class="actions"><button class="btn gold" id="nAgain">Play again ↺</button></div>`);$('nAgain').onclick=start;if(win)confetti(160)}
+window.nrStop=()=>{clearInterval(T);clearInterval(clk)};
+document.querySelector('[data-go="nr"]').addEventListener('click',()=>{nrStop();intro()});
+intro();
+}
+
+
+/*CMSTART*/{
+const Y0=1995,Y1=2025,MID=2010;
+const DD=[{"id": "way", "name": "Finding your way", "sub": "Paper map, or GPS?", "img": "way", "spots": {"1": [{"x": 22, "y": 67, "t": "The paper map", "g": ["The map let them", "immerse", "themselves in the city."], "o": ["immerse", "authentic", "convenient", "independent"], "b": "A huge paper map that never folds back."}, {"x": 42, "y": 47, "t": "The guidebook", "g": ["They asked locals for directions out of", "curiosity", "."], "o": ["curiosity", "authentic", "independent", "convenient"], "b": "A thick guidebook full of tips."}, {"x": 87, "y": 33, "t": "The phone box", "g": ["Traveling without phones made you", "independent", "."], "o": ["independent", "curiosity", "immerse", "convenient"], "b": "A phone box for calling home."}, {"x": 70, "y": 55, "t": "The helpful vendor", "g": ["The vendor recommended an", "authentic", "noodle stall."], "o": ["authentic", "immerse", "curiosity", "independent"], "b": "A local vendor points the way."}], "30": [{"x": 60, "y": 52, "t": "The GPS app", "g": ["The GPS app is incredibly", "convenient", "."], "o": ["convenient", "immerse", "authentic", "independent"], "b": "A blue dot shows exactly where they are."}, {"x": 38, "y": 36, "t": "The earbuds", "g": ["Earbuds make it hard to", "immerse", "yourself in the street."], "o": ["immerse", "curiosity", "independent", "authentic"], "b": "Earbuds in: they don’t hear the street."}, {"x": 46, "y": 66, "t": "The translation app", "g": ["Apps can kill your", "curiosity", ": you never get lost."], "o": ["curiosity", "immerse", "authentic", "independent"], "b": "An app translates the menu."}, {"x": 85, "y": 65, "t": "The ride-app scooter", "g": ["Are they", "independent", "travelers if an app decides everything?"], "o": ["independent", "immerse", "authentic", "convenient"], "b": "A scooter from a ride app arrives in minutes."}]}}, {"id": "photos", "name": "Holiday photos", "sub": "Film camera, or selfie stick?", "img": "photos", "spots": {"1": [{"x": 74, "y": 23, "t": "The film camera", "g": ["With only 36 photos, every shot felt", "authentic", "."], "o": ["authentic", "immerse", "curiosity", "convenient"], "b": "Only 36 photos on a roll of film."}, {"x": 68, "y": 86, "t": "The disposable camera", "g": ["The camera wasn’t", "convenient", ", but it was fun."], "o": ["convenient", "independent", "authentic", "immerse"], "b": "A cheap camera you use once."}, {"x": 58, "y": 90, "t": "The film rolls", "g": ["They waited for their photos with real", "curiosity", "."], "o": ["curiosity", "immerse", "convenient", "authentic"], "b": "Film rolls to develop back home."}, {"x": 20, "y": 89, "t": "The postcard", "g": ["Writing postcards helped them", "immerse", "themselves in the moment."], "o": ["immerse", "convenient", "curiosity", "authentic"], "b": "A postcard takes a week to arrive."}], "30": [{"x": 31, "y": 27, "t": "The selfie stick", "g": ["A phone camera is very", "convenient", "."], "o": ["convenient", "immerse", "independent", "authentic"], "b": "The perfect selfie, take after take."}, {"x": 15, "y": 36, "t": "The action camera", "g": ["The selfie looks posed, not", "authentic", "."], "o": ["authentic", "immerse", "curiosity", "independent"], "b": "He films every moment."}, {"x": 73, "y": 8, "t": "The drone", "g": ["Filming everything makes it hard to", "immerse", "yourself in the place."], "o": ["immerse", "convenient", "independent", "curiosity"], "b": "A drone films the beach from above."}, {"x": 78, "y": 50, "t": "The story", "g": ["Even an", "independent", "traveler wants likes."], "o": ["independent", "convenient", "authentic", "curiosity"], "b": "She posts a story for her friends."}]}}];
+const $=id=>document.getElementById(id), shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let found={};try{found=JSON.parse(localStorage.getItem("tvFoundB")||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem("tvFoundB",JSON.stringify(found))}catch(e){}};
+let sc=0,day=Y0,act=null,hints=false,wipe=false;
+const side=()=>day<=MID?1:30, yr=s=>s===1?Y0:Y1, lab=s=>s===1?'Then':'Now', key=(s,i)=>DD[sc].id+'-'+s+'-'+i, cnt=(k,s)=>DD[k].spots[s].filter((_,i)=>found[DD[k].id+'-'+s+'-'+i]).length;
+const total=()=>DD.reduce((n,_,k)=>n+cnt(k,1)+cnt(k,30),0);
+function tabs(){$('ddTabs').innerHTML=DD.map((d,k)=>`<button class="ddtab ${k===sc?'on':''}" data-k="${k}"><span class="th" style="background-image:url(images/tv-${d.img}-1995.webp)"></span><span><b>${d.name}</b><small>${d.sub}</small><em>${cnt(k,1)+cnt(k,30)} of 8 found</em></span></button>`).join('');
+ $('ddTabs').querySelectorAll('.ddtab').forEach(b=>b.onclick=()=>{sc=+b.dataset.k;act=null;setDay(Y0);load()});$('ddTotal').textContent=`${total()} / 16 found`}
+function load(){const d=DD[sc];$('imgA').src=`images/tv-${d.img}-1995.webp`;$('imgB').src=`images/tv-${d.img}-2025.webp`;$('imgA').alt=d.name+' back then';$('imgB').alt=d.name+' today';tabs();draw();panel()}
+function setDay(v){day=v;$('day').value=v;const f=(v-Y0)/(Y1-Y0),B=$('imgB'),L=$('wl');
+ if(wipe){B.style.opacity=1;B.style.clipPath=`inset(0 ${(1-f)*100}% 0 0)`;L.style.display=f>0&&f<1?'block':'none';L.style.left=f*100+'%'}else{B.style.opacity=f;B.style.clipPath='none';L.style.display='none'}
+ $('dayPill').textContent=v<=MID?'Then':'Now';$('dayTag').textContent=v<=MID?'THEN':'NOW';draw()}
+function draw(){const s=side(),d=DD[sc];
+ $('marks').innerHTML=d.spots[s].map((p,i)=>{const f=found[key(s,i)],sel=act&&act.s===s&&act.i===i;return (f||sel||hints)?`<span class="mk ${sel?'sel':f?'done':'hint'}" style="left:${p.x}%;top:${p.y}%"></span>`:''}).join('');
+ [1,30].forEach(n=>{const c=cnt(sc,n);$('side'+n).textContent=`${lab(n)} ${c}/4${c===4?' ✓':''}`;$('side'+n).classList.toggle('full',c===4)});
+ $('tip').textContent=s===1?"Then: tap something from the past.":"Now: tap something that changed.";
+ $('hintBtn').textContent=hints?'Hide hints':'Show hints'}
+function idle(){const s=side(),d=DD[sc];
+ return `<div class="ptop"><span>${d.name.toUpperCase()}</span><span>${lab(s)}</span></div><h3>${s===1?"What was it like then?":"What has changed now?"}</h3>
+ <ol class="steps"><li>Slide between then and now.</li><li>Tap the picture where you see ${s===1?"the past":"a change"}.</li><li>Choose the word, then build the sentence.</li></ol>
+ <ul class="plist">${d.spots[s].map((p,i)=>found[key(s,i)]?`<li class="f"><span>✓</span>${p.t}</li>`:`<li><span>${i+1}</span>? ? ?</li>`).join('')}</ul>
+ ${cnt(sc,1)+cnt(sc,30)===8?`<div class="win">🏆 Scene complete! ${total()<16?'Try the other scene above.':'You found all 16 changes!'}</div>`:cnt(sc,s)===4?`<div class="win">All found! ${s===1?'Slide to Now →':'Now check Then.'}</div>`:''}`}
+function panel(){const P=$('panel');if(!act){P.innerHTML=idle();return}
+ const d=DD[sc],p=d.spots[act.s][act.i],img=`images/tv-${d.img}-${yr(act.s)}.webp`;
+ const bx=Math.min(100,Math.max(0,(p.x/100-1/6)/(2/3)*100)),by=Math.min(100,Math.max(0,(p.y/100-.2)/.6*100));
+ let h=`<div class="ptop"><button id="pBack">← All spots</button><span>${lab(act.s)} · STEP ${act.step} OF 2</span></div><h3>${p.t}</h3><div class="crop" style="background-image:url(${img});background-position:${bx}% ${by}%"></div>`;
+ if(act.step===1){h+=`<div><b>Choose the word.</b></div><div class="gapline">${p.g[0]} <span class="blank" id="blank">&nbsp;</span>${/^[.,:;?]/.test(p.g[2])?'':' '}${p.g[2]}</div><div class="opts">${shuf(p.o).map(o=>`<button class="opt">${o}</button>`).join('')}</div>`}
+ else if(act.step===2){h+=`<div><b>Now build the sentence. Tap the words.</b></div><div class="buildline" id="bl"></div><div class="ptiles" id="pt">${(()=>{const w=p.b.split(' ');let x=shuf(w);if(x.join(' ')===p.b)x=x.reverse();return x.map(t=>`<button class="pt">${t}</button>`).join('')})()}</div><div class="pact"><button class="btn pbtn" id="pCheck">Check</button><button class="btn pbtn2" id="pClear">Clear</button><button class="btn pbtn2" id="pShow">Show answer</button></div>`}
+ else{const done=cnt(sc,act.s)===4;h+=`<div class="buildline ok">${p.b}</div><div class="win">✓ Spot found!</div><div class="pact"><button class="btn pbtn" id="pNext">${done?(act.s===1?'Go to Now →':'Back to spots'):'Find the next one →'}</button></div>`}
+ P.innerHTML=h;$('pBack').onclick=()=>{act=null;draw();panel()};
+ if(act.step===1)P.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(b.textContent===p.g[1]){$('blank').textContent=p.g[1];$('blank').classList.add('ok');P.querySelectorAll('.opt').forEach(x=>x.disabled=true);setTimeout(()=>{act.step=2;panel()},700)}else{b.classList.add('no');b.disabled=true}});
+ if(act.step===2){const bl=$('bl'),pt=$('pt');P.querySelectorAll('.pt').forEach(b=>b.onclick=()=>{(b.parentNode===pt?bl:pt).appendChild(b);bl.classList.remove('no')});
+  $('pClear').onclick=()=>{[...bl.children].forEach(b=>pt.appendChild(b));bl.classList.remove('no')};
+  const win=()=>{found[key(act.s,act.i)]=1;save();act.step=3;tabs();draw();panel();if(window.confetti)confetti(70)};
+  $('pCheck').onclick=()=>{if(pt.children.length){bl.classList.add('no');return}[...bl.children].map(b=>b.textContent).join(' ')===p.b?win():bl.classList.add('no')};
+  $('pShow').onclick=()=>{bl.innerHTML=p.b.split(' ').map(t=>`<button class="pt">${t}</button>`).join('');pt.innerHTML='';setTimeout(win,900)}}
+ if(act.step===3)$('pNext').onclick=()=>{const s=act.s,done=cnt(sc,s)===4;act=null;if(done&&s===1)slideTo(Y1);else{draw();panel()}}}
+function slideTo(t){const f=day,st=performance.now();(function a(n){const k=Math.min(1,(n-st)/450);setDay(Math.round(f+(t-f)*k));if(k<1)requestAnimationFrame(a);else{act=null;panel()}})(st)}
+$('day').oninput=e=>{const o=side();setDay(+e.target.value);if(side()!==o){act=null;panel()}};
+$('day').onchange=e=>{const v=+e.target.value;if(!wipe&&v>Y0&&v<Y1)slideTo(v<=MID?Y0:Y1)};
+const mode=w=>{wipe=w;$('mFade').classList.toggle('on',!w);$('mWipe').classList.toggle('on',w);setDay(day)};
+$('mFade').onclick=()=>mode(false);$('mWipe').onclick=()=>mode(true);
+$('hintBtn').onclick=()=>{hints=!hints;draw()};
+$('stage').onclick=e=>{const r=$('stage').getBoundingClientRect(),x=(e.clientX-r.left)/r.width*100,y=(e.clientY-r.top)/r.height*100,s=side(),sp=DD[sc].spots[s];
+ let best=-1,bd=1e9;sp.forEach((p,i)=>{const dd=Math.hypot((p.x-x)*r.width,(p.y-y)*r.height)/100;if(dd<bd){bd=dd;best=i}});
+ if(bd<r.width*.085){act={s,i:best,step:found[key(s,best)]?3:1};draw();panel();if(innerWidth<900)$('panel').scrollIntoView({behavior:'smooth',block:'start'})}
+ else{const m=document.createElement('span');m.className='miss';m.textContent='✕';m.style.left=x+'%';m.style.top=y+'%';$('stage').appendChild(m);setTimeout(()=>m.remove(),1000);$('tip').textContent='Nothing there. Try another spot!'}};
+load();setDay(Y0);
+}
+/*CMEND*/
+{
+const IT=[{"w": "a sunburned man asleep", "x": 12, "y": 42, "r": 6, "s": "A sunburned man has fallen asleep with a book on his face."}, {"w": "a flamingo float", "x": 73, "y": 43, "r": 6, "s": "A man is floating on a giant flamingo."}, {"w": "a cannonball splash", "x": 49, "y": 22, "r": 5, "s": "A boy is doing a cannonball and soaking everyone."}, {"w": "a selfie with a giant cocktail", "x": 57, "y": 63, "r": 5, "s": "She’s taking a selfie with an enormous cocktail."}, {"w": "a man with an unread guidebook", "x": 29, "y": 41, "r": 3.5, "s": "His guidebook is still in the wrapper: he never leaves the pool."}, {"w": "a monkey stealing a sandwich", "x": 86, "y": 10, "r": 5, "s": "A monkey is making off with someone’s sandwich."}, {"w": "a waiter with a tower of drinks", "x": 25, "y": 21, "r": 5, "s": "A waiter is balancing a tower of drinks."}, {"w": "a lady in a huge sun hat", "x": 41, "y": 58, "r": 5, "s": "She’s wearing a gigantic sun hat."}, {"w": "a fight over a sunbed", "x": 20, "y": 74, "r": 7, "s": "Two guests are fighting over the same sunbed."}, {"w": "a kid with a snorkel", "x": 72, "y": 61, "r": 4, "s": "A boy is snorkeling in the pool."}, {"w": "a swim-up bar", "x": 88, "y": 54, "r": 5, "s": "A couple is ordering drinks at the swim-up bar."}, {"w": "a dog on a sunbed", "x": 88, "y": 82, "r": 6, "s": "Even the dog is relaxing on a sunbed."}, {"w": "a falling coconut", "x": 74, "y": 13, "r": 3, "s": "A coconut is falling from a palm tree."}, {"w": "a lifeguard asleep", "x": 12, "y": 9, "r": 5, "s": "The lifeguard has fallen asleep on duty."}, {"w": "socks with sandals", "x": 27, "y": 60, "r": 3, "s": "Someone is wearing socks with sandals."}];
+const $=id=>document.getElementById(id);
+let found=new Set(),hints=3,t0=0,pen=0,T=null;
+const fmt=x=>Math.floor(x/60)+':'+String(x%60).padStart(2,'0'),secs=()=>Math.floor((Date.now()-t0)/1000)+pen;
+function upd(){$('bpTime').textContent=fmt(secs());$('bpCnt').textContent=found.size;$('bpHl').textContent=hints;$('bpHint').disabled=!hints}
+function speak(w){try{const u=new SpeechSynthesisUtterance(w);u.lang='en-US';speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function start(){found=new Set();hints=3;pen=0;t0=Date.now();$('bpEnd').innerHTML='';document.querySelectorAll('.bpring,.bphint').forEach(e=>e.remove());
+ $('bpList').innerHTML=IT.map((it,i)=>`<li data-i="${i}"><i></i>${it.w}</li>`).join('');
+ $('bpList').querySelectorAll('li').forEach(li=>li.onclick=()=>speak(IT[+li.dataset.i].w));clearInterval(T);T=setInterval(upd,500);upd()}
+function card(it){document.querySelectorAll('.bpcard').forEach(c=>c.remove());const c=document.createElement('div');c.className='bpcard';c.innerHTML=`<b>${it.w}</b>${it.s}`;document.body.appendChild(c);setTimeout(()=>c.remove(),2800)}
+$('bpScene').onclick=e=>{const r=$('bpScene').getBoundingClientRect(),x=(e.clientX-r.left)/r.width*100,y=(e.clientY-r.top)/r.height*100;let hit=-1;
+ IT.forEach((it,i)=>{if(found.has(i))return;if(Math.hypot((it.x-x)*r.width,(it.y-y)*r.height)/100<it.r/100*r.width)hit=i});
+ if(hit>=0){const it=IT[hit];found.add(hit);const g=document.createElement('span');g.className='bpring';g.style.cssText=`left:${it.x}%;top:${it.y}%;width:${it.r*2}%;aspect-ratio:1`;$('bpScene').appendChild(g);
+  $('bpList').querySelector(`[data-i="${hit}"]`).classList.add('f');card(it);speak(it.w);upd();
+  if(found.size===IT.length){clearInterval(T);$('bpEnd').innerHTML=`<div class="bpwin"><div style="font-size:54px">🔎</div><h2>You saw the big picture!</h2><p>All ${IT.length} found in ${fmt(secs())}. Can you beat it?</p><button class="btn gold" id="bpAgain">Play again ↺</button></div>`;$('bpAgain').onclick=start;if(window.confetti)confetti(160);setTimeout(()=>$('bpEnd').scrollIntoView({behavior:'smooth',block:'center'}),600)}}
+ else{pen+=5;const m=document.createElement('span');m.className='bpmiss';m.textContent='✕';m.style.left=x+'%';m.style.top=y+'%';$('bpScene').appendChild(m);setTimeout(()=>m.remove(),1000);upd()}};
+$('bpHint').onclick=()=>{if(!hints)return;const left=IT.map((_,i)=>i).filter(i=>!found.has(i));if(!left.length)return;hints--;const it=IT[left[Math.floor(Math.random()*left.length)]];const h=document.createElement('span');h.className='bphint';h.style.cssText=`left:${it.x}%;top:${it.y}%;width:${it.r*3}%;aspect-ratio:1`;$('bpScene').appendChild(h);setTimeout(()=>h.remove(),3200);upd()};
+$('bpZoom').onclick=()=>{const z=$('bpView').classList.toggle('zoomed');$('bpZoom').textContent=z?'🔍 Zoom out':'🔍 Zoom in'};
+$('bpRe').onclick=start;
+window.bpStop=()=>clearInterval(T);
+document.querySelector('[data-go="bp"]').addEventListener('click',start);
+}
+{
+const ER={"rooms": [{"id": "room1", "name": "Greg’s resort room", "img": "tv-room", "mins": 15, "alt": "A bright luxury resort room in Thailand: a door with a keypad, a desk with a paper planner, a wardrobe with a small safe, a suitcase with a lock, a big bed with towel swans, a bedside drawer, a room-service tray, a minibar and a balcony over the sea", "objects": [{"id": "door", "n": "Room door", "x": 3.3, "y": 32, "r": 3.5}, {"id": "keypad", "n": "Door keypad", "x": 9.4, "y": 25, "r": 1.8}, {"id": "desk", "n": "Desk and planner", "x": 9, "y": 75, "r": 5}, {"id": "safe", "n": "Room safe", "x": 18, "y": 40.5, "r": 3}, {"id": "suitcase", "n": "Suitcase", "x": 28.3, "y": 43, "r": 3.5}, {"id": "drawer", "n": "Bedside drawer", "x": 39, "y": 48, "r": 3}, {"id": "bed", "n": "Bed", "x": 64, "y": 50, "r": 7}, {"id": "tray", "n": "Room-service tray", "x": 90, "y": 78, "r": 5}, {"id": "minibar", "n": "Minibar", "x": 79.7, "y": 35, "r": 2.8}, {"id": "balcony", "n": "Balcony", "x": 94, "y": 22, "r": 5}], "combine": [], "rules": {"tray": [{"not": ["readNote"], "set": "readNote", "card": "start2"}, {"card": "start2"}], "desk": [{"not": ["readNote"], "say": "deskLook"}, {"not": ["readPlan"], "set": "readPlan", "card": "plan"}, {"card": "plan"}], "safe": [{"if": ["readPlan"], "not": ["safeOpen"], "lock": {"t": "digit", "code": "170", "title": "sfT", "q": "sfQ"}, "set": "safeOpen", "anim": {"edit": "tv-room-safe", "mask": [12, 33, 24, 47], "alt": {"t": "glow"}}, "card": "map"}, {"if": ["safeOpen"], "card": "map"}, {"say": "sfLocked"}], "suitcase": [{"if": ["safeOpen"], "not": ["caseOpen"], "lock": {"t": "digit", "code": "239", "title": "scT", "q": "scQ"}, "set": "caseOpen", "card": "phrase"}, {"if": ["caseOpen"], "card": "phrase"}, {"say": "scLocked"}], "drawer": [{"if": ["caseOpen"], "not": ["drawerOpen"], "lock": {"t": "digit", "code": "132", "title": "drT", "q": "drQ"}, "set": "drawerOpen", "card": "post"}, {"if": ["drawerOpen"], "card": "post"}, {"say": "drLocked"}], "door": [{"if": ["drawerOpen"], "lock": {"t": "word", "code": "IMMERSE", "title": "doorT", "q": "doorQ"}, "exit": 1, "anim": {"edit": "tv-room-out", "mask": [0, 0, 100, 100], "alt": {"t": "glow"}}, "say": "escape"}, {"say": "doorLocked"}], "keypad": [{"if": ["drawerOpen"], "lock": {"t": "word", "code": "IMMERSE", "title": "doorT", "q": "doorQ"}, "exit": 1, "anim": {"edit": "tv-room-out", "mask": [0, 0, 100, 100], "alt": {"t": "glow"}}, "say": "escape"}, {"say": "doorLocked"}], "bed": [{"say": "look_bed"}], "minibar": [{"say": "look_minibar"}], "balcony": [{"say": "look_balcony"}]}, "read": {}, "hints": [["readNote", "Start with the room-service tray. Greg left a note there."], ["readPlan", "Look at Greg’s day-out plan on the desk."], ["safeOpen", "Add up everything Greg will spend, including both tuk-tuks. Take it away from 1,000. Type what’s left on the room safe."], ["caseOpen", "Follow Greg’s route on the map, starting at the hotel. Type the numbers of his three stops, in order, on the suitcase."], ["drawerOpen", "Choose the right phrase for each thing on Greg’s list. Type the phrase numbers, in order, on the bedside drawer."], ["zz", "Read Emma’s postcard. Which word is missing? The words on Greg’s note can help. Type it on the door."]], "text": {"start": "Greg asked you to meet him at his resort room in Thailand. He’s gone ahead into town. Click! The smart door locks behind you…", "start2": "<h4>📝 Greg’s note</h4><p>“Six days at the pool and I haven’t seen Thailand once. Today that changes! I’ve gone ahead. Careful: the smart door locks automatically. The override word is on Emma’s postcard, in my bedside drawer. Start with my plan on the desk. Greg”</p><p>Under the note, Greg has written some words from his travel guide:</p><div style=\"background:#fff;border:2px dashed #94a3b8;border-radius:10px;padding:8px;margin:8px 0;text-align:center\"><span style=\"display:inline-block;white-space:nowrap;background:#f1f5f9;border:1px solid #cbd5e1;border-radius:8px;padding:3px 10px;margin:4px;font-weight:700;font-size:18px\">authentic</span><span style=\"display:inline-block;white-space:nowrap;background:#f1f5f9;border:1px solid #cbd5e1;border-radius:8px;padding:3px 10px;margin:4px;font-weight:700;font-size:18px\">curiosity</span><span style=\"display:inline-block;white-space:nowrap;background:#f1f5f9;border:1px solid #cbd5e1;border-radius:8px;padding:3px 10px;margin:4px;font-weight:700;font-size:18px\">immerse</span><span style=\"display:inline-block;white-space:nowrap;background:#f1f5f9;border:1px solid #cbd5e1;border-radius:8px;padding:3px 10px;margin:4px;font-weight:700;font-size:18px\">convenient</span><span style=\"display:inline-block;white-space:nowrap;background:#f1f5f9;border:1px solid #cbd5e1;border-radius:8px;padding:3px 10px;margin:4px;font-weight:700;font-size:18px\">independent</span></div>", "plan": "<h4>🗒️ Greg’s day-out plan</h4><p>On the desk, Greg’s budget for his first real day in Thailand.</p><div style=\"background:#fff;border:2px solid #94a3b8;border-radius:10px;padding:8px 12px;margin:8px 0;font-size:18px;line-height:1.5\">I have <b>1,000 baht</b> in cash.<br><b>Boat trip</b>: 450 baht<br><b>Temple ticket</b>: 100 baht<br><b>Street food lunch</b>: 120 baht<br><b>Tuk-tuk</b>: 80 baht there, 80 baht back</div><p>📝 At the bottom: “Room safe: the baht I’ll have left at the end of the day.”</p>", "map": "<h4>🗺️ The map</h4><p>Folded in the safe: a hand-drawn map of the town, nine blocks around the resort.</p><div style=\"background:#fff;border:2px solid #94a3b8;border-radius:10px;padding:8px 12px;margin:8px 0;font-size:18px;line-height:1.5\"><div style=\"text-align:center;font-weight:800\">⬆ N</div><table style=\"width:100%;border-collapse:collapse\"><tr><td style=\"border:1px solid #94a3b8;padding:6px 4px;text-align:center;width:33%;font-size:15px;\"><b>1</b><br>Temple</td><td style=\"border:1px solid #94a3b8;padding:6px 4px;text-align:center;width:33%;font-size:15px;\"><b>2</b><br>Night market</td><td style=\"border:1px solid #94a3b8;padding:6px 4px;text-align:center;width:33%;font-size:15px;\"><b>3</b><br>Pier</td></tr><tr><td style=\"border:1px solid #94a3b8;padding:6px 4px;text-align:center;width:33%;font-size:15px;\"><b>4</b><br>Cooking school</td><td style=\"border:1px solid #94a3b8;padding:6px 4px;text-align:center;width:33%;font-size:15px;\"><b>5</b><br>Park</td><td style=\"border:1px solid #94a3b8;padding:6px 4px;text-align:center;width:33%;font-size:15px;\"><b>6</b><br>Museum</td></tr><tr><td style=\"border:1px solid #94a3b8;padding:6px 4px;text-align:center;width:33%;font-size:15px;\"><b>7</b><br>Café</td><td style=\"border:1px solid #94a3b8;padding:6px 4px;text-align:center;width:33%;font-size:15px;background:#fde68a;\"><b>🏨 HOTEL</b></td><td style=\"border:1px solid #94a3b8;padding:6px 4px;text-align:center;width:33%;font-size:15px;\"><b>9</b><br>Beach</td></tr></table></div><p>On the back, Greg has written his route:</p><div style=\"background:#fff;border:2px solid #94a3b8;border-radius:10px;padding:8px 12px;margin:8px 0;font-size:18px;line-height:1.5\">“I’ll walk north two blocks for my first stop. Then I’ll turn right and walk one block. Last, I’ll walk south two blocks.”</div><p>📝 A note: “Suitcase: my three stops, as numbers, in the order I’ll visit them.”</p>", "phrase": "<h4>📖 The phrasebook</h4><p>Inside the suitcase, a Thai phrasebook, open at a well-thumbed page.</p><div style=\"background:#fff;border:2px solid #94a3b8;border-radius:10px;padding:8px 12px;margin:8px 0;font-size:18px;line-height:1.5\"><b>1. Sawasdee</b> = Hello<br><b>2. Khop khun</b> = Thank you<br><b>3. Tao rai?</b> = How much?<br><b>4. Mai phet</b> = Not spicy<br><b>5. Hong nam yoo tee nai?</b> = Where is the toilet?<br><b>6. Aroi</b> = Delicious</div><p>Greg’s list for today:</p><div style=\"background:#fff;border:2px solid #94a3b8;border-radius:10px;padding:8px 12px;margin:8px 0;font-size:18px;line-height:1.5\">1. First, I greet the tuk-tuk driver.<br>2. Then I ask how much a silk scarf costs.<br>3. Finally, I thank the friendly vendor.</div><p>📝 A note: “Bedside drawer: the number of the phrase for each moment on my list, in order.”</p>", "post": "<h4>💌 Emma’s postcard</h4><p>In the bedside drawer: a postcard from Greg’s daughter. The sea air has smudged one word:</p><div style=\"background:#fff;border:2px solid #94a3b8;border-radius:10px;padding:8px 12px;margin:8px 0;font-size:18px;line-height:1.5;font-weight:800\">“Don’t just watch Thailand from your sunbed, Dad. ______ yourself in it! Love, Emma”</div><p>The words on Greg’s note might help.</p>", "deskLook": "A desk with a paper planner. Read the note on the room-service tray first.", "sfT": "Room safe", "sfQ": "Type the 3-number code.", "sfLocked": "A small digital safe in the wardrobe. Read Greg’s plan first.", "scT": "Suitcase", "scQ": "Type the 3-number code.", "scLocked": "Greg’s suitcase has a number lock. Open the room safe first.", "drT": "Bedside drawer", "drQ": "Type the 3-number code.", "drLocked": "The bedside drawer has a number lock. Open the suitcase first.", "doorT": "The room door", "doorQ": "The keypad asks for the missing word from Emma’s postcard.", "doorLocked": "The keypad needs a word. It’s on Emma’s postcard.", "escape": "The door opens. Outside, a tuk-tuk is waiting. Time to see the real Thailand!", "look_bed": "A huge bed with towel swans. Greg has slept here for six days straight.", "look_minibar": "The minibar is empty. Greg has been busy.", "look_balcony": "A view of the pool and the sea. Lovely, but Thailand is out there.", "planPair": "<h4>🗒️ Greg’s day-out plan</h4><p>On the desk, Greg’s budget for his first real day in Thailand.</p><div style=\"background:#fff;border:2px solid #94a3b8;border-radius:10px;padding:8px 12px;margin:8px 0;font-size:18px;line-height:1.5\">I have <b>1,000 baht</b> in cash.<br><b>Boat trip</b>: 450 baht<br><b>Temple ticket</b>: 100 baht<br><b>Street food lunch</b>: 120 baht<br><b>Tuk-tuk</b>: 80 baht there, 80 baht back</div><p><b>Greg’s note about the safe code is in his travel journal. Your Guide has it. Ask!</b></p>", "startPair": "Greg asked you to meet him at his resort room in Thailand. He’s gone ahead into town. Click! The smart door locks behind you… Your Guide has Greg’s travel journal: ask them!"}, "hintsPair": [["readNote", "Start with the room-service tray. Greg left a note there."], ["readPlan", "Look at Greg’s day-out plan on the desk."], ["safeOpen", "Read Greg’s plan to your Guide. Your Guide has Greg’s note about the safe code. Work it out together and type it on the room safe."], ["caseOpen", "Follow Greg’s route on the map, starting at the hotel. Type the numbers of his three stops, in order, on the suitcase."], ["drawerOpen", "Choose the right phrase for each thing on Greg’s list. Type the phrase numbers, in order, on the bedside drawer."], ["zz", "Read Emma’s postcard. Which word is missing? The words on Greg’s note can help. Type it on the door."]], "steps": [{"f": "readNote", "t": "Read Greg’s note", "d": "Ask your Guide to read you the mission. Then: tap the room-service tray. Read Greg’s note to your Guide.", "s": "The note says…"}, {"f": "safeOpen", "t": "The day-out budget", "d": "Tap the desk and read Greg’s plan to your Guide. Your Guide has Greg’s note about the safe code. Work it out and type it on the room safe.", "s": "The boat trip costs…"}, {"f": "caseOpen", "t": "The map", "d": "Read the map and Greg’s route to your Guide. Follow it together from the hotel. Type the numbers of his three stops on the suitcase.", "s": "Greg starts at the hotel…"}, {"f": "drawerOpen", "t": "The phrasebook", "d": "Read the phrasebook and Greg’s list to your Guide. Choose the right phrase for each moment. Type the phrase numbers on the bedside drawer.", "s": "Phrase 1 is…"}, {"f": "__done", "t": "Emma’s postcard", "d": "Read Emma’s postcard to your Guide. Which word is missing? The words on Greg’s note can help. Type it on the door.", "s": "The postcard says…"}]}], "icons": {}, "edits": ["tv-room-safe", "tv-room-out"], "items": {}, "text": {"talkDone": "", "title": "Checked Out", "intro": "Greg has spent six days at his resort and never left. Now he’s gone into town, and his smart door has locked you in. Work out his budget, follow his map, crack his phrasebook and get out. Solo, or in pairs with the clue book on a second phone.", "story": "You’re locked in a resort room. Find the code and get out!", "rule": "One room. 15 minutes. Hints cost 1 minute each.", "soloHow": "Tap things to look at them. Read everything carefully!", "pairHow": "You’re the <b>Explorer</b>. You can see the room. Your <b>Guide</b> has Greg’s travel journal. Talk!", "how": ["Tap an object to look at it or open it.", "Look at small details. They matter!", "Check the math and the map!", "Hints are free… but each one costs 1 minute."], "tooDark": "It’s too dark to see.", "nothingThere": "There’s nothing there.", "nothingSpecial": "Nothing special here.", "cantUse": "That doesn’t work there.", "cantCombine": "Those two things don’t go together.", "timeup": "⏰ Time’s up! But you can still solve it. Keep going!", "wrongCode": "Wrong code. Check again.", "wrongWord": "Not quite. Try again.", "wrongOrder": "That’s not right. Try again!", "seqShort": "Finish first.", "tryAgain": "Try again.", "wordLock": "It needs a word with {n} letters.", "noHints": "", "win": "You’re out! 🌴", "winText": "The real trip starts now.", "finish": "AUTHENTIC", "combineTip": "", "guideIntro": "Your partner is locked in a resort room. You have Greg’s travel journal. Follow the steps together!", "guide": "<style>.gstep h3{cursor:pointer}.gstep .gn{display:inline-block;background:#92400e;color:#fff;border-radius:999px;font:800 13px var(--body);padding:3px 10px;margin-right:8px;vertical-align:middle}.gstep.closed .gb{display:none}.gstep.closed{opacity:.75}.gstep.ok h3:after{content:' ✓';color:#15803d}.gsay{background:#fff;border-left:4px solid #92400e;border-radius:8px;padding:8px 12px;margin:10px 0}.gdone{display:block;width:100%;margin-top:12px;font:800 16px var(--body);padding:12px;border:0;border-radius:12px;background:#15803d;color:#fff;min-height:48px;cursor:pointer}</style><div class=\"pg gstep\"><h3 onclick=\"this.parentNode.classList.toggle('closed')\"><span class=\"gn\">STEP 1</span>Greg’s note</h3><div class=\"gb\"><p style=\"font-size:18px\"><b>Read this first:</b> You’re locked in a resort room. Find the code and get out!</p><p>Your partner reads you the note. Listen!</p><div class=\"gsay\">💬 What does the note say, please?</div><button class=\"gdone\" type=\"button\" onclick=\"var p=this.closest('.gstep');p.classList.add('closed','ok');var n=p.nextElementSibling;while(n&&!(n.classList&&n.classList.contains('gstep')))n=n.nextElementSibling;if(n){n.classList.remove('closed');n.scrollIntoView({behavior:'smooth',block:'start'})}\">Done ✓ Next step</button></div></div><div class=\"pg gstep closed\"><h3 onclick=\"this.parentNode.classList.toggle('closed')\"><span class=\"gn\">STEP 2</span>Greg’s travel journal</h3><div class=\"gb\"><div style=\"background:#fff;border:2px solid #94a3b8;border-radius:10px;padding:8px 12px;margin:8px 0;font-size:18px;line-height:1.5\">At the bottom: “Room safe: the baht I’ll have left at the end of the day.”</div><p>The code is <b>170</b>. Let your partner find it first!</p><div class=\"gsay\">💬 Read me the plan, please.</div><button class=\"gdone\" type=\"button\" onclick=\"var p=this.closest('.gstep');p.classList.add('closed','ok');var n=p.nextElementSibling;while(n&&!(n.classList&&n.classList.contains('gstep')))n=n.nextElementSibling;if(n){n.classList.remove('closed');n.scrollIntoView({behavior:'smooth',block:'start'})}\">Done ✓ Next step</button></div></div><div class=\"pg gstep closed\"><h3 onclick=\"this.parentNode.classList.toggle('closed')\"><span class=\"gn\">STEP 3</span>The suitcase code</h3><div class=\"gb\"><p>The code is <b>239</b>. Let your partner find it first!</p><div class=\"gsay\">💬 Where does Greg go first?</div><button class=\"gdone\" type=\"button\" onclick=\"var p=this.closest('.gstep');p.classList.add('closed','ok');var n=p.nextElementSibling;while(n&&!(n.classList&&n.classList.contains('gstep')))n=n.nextElementSibling;if(n){n.classList.remove('closed');n.scrollIntoView({behavior:'smooth',block:'start'})}\">Done ✓ Next step</button></div></div><div class=\"pg gstep closed\"><h3 onclick=\"this.parentNode.classList.toggle('closed')\"><span class=\"gn\">STEP 4</span>The drawer code</h3><div class=\"gb\"><p>The code is <b>132</b>. Let your partner find it first!</p><div class=\"gsay\">💬 What does Greg need to say first?</div><button class=\"gdone\" type=\"button\" onclick=\"var p=this.closest('.gstep');p.classList.add('closed','ok');var n=p.nextElementSibling;while(n&&!(n.classList&&n.classList.contains('gstep')))n=n.nextElementSibling;if(n){n.classList.remove('closed');n.scrollIntoView({behavior:'smooth',block:'start'})}\">Done ✓ Next step</button></div></div><div class=\"pg gstep closed\"><h3 onclick=\"this.parentNode.classList.toggle('closed')\"><span class=\"gn\">STEP 5</span>The missing word</h3><div class=\"gb\"><p>The word is <b>IMMERSE</b>. Let your partner try first!</p><div class=\"gsay\">💬 Read me the postcard, please.</div></div></div><div class=\"pg\"><h3>💬 Tips for the Guide</h3><p>Your partner can see the room. You have the information. Talk all the time! Ask: What can you see? Read it to me, please. How many letters?</p><p>Never look at your partner’s screen!</p></div>"}, "qr": "<svg width=\"37mm\" height=\"37mm\" version=\"1.1\" viewBox=\"0 0 37 37\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M2,2H3V3H2zM3,2H4V3H3zM4,2H5V3H4zM5,2H6V3H5zM6,2H7V3H6zM7,2H8V3H7zM8,2H9V3H8zM11,2H12V3H11zM18,2H19V3H18zM19,2H20V3H19zM20,2H21V3H20zM21,2H22V3H21zM22,2H23V3H22zM23,2H24V3H23zM25,2H26V3H25zM28,2H29V3H28zM29,2H30V3H29zM30,2H31V3H30zM31,2H32V3H31zM32,2H33V3H32zM33,2H34V3H33zM34,2H35V3H34zM2,3H3V4H2zM8,3H9V4H8zM12,3H13V4H12zM13,3H14V4H13zM14,3H15V4H14zM16,3H17V4H16zM17,3H18V4H17zM18,3H19V4H18zM24,3H25V4H24zM26,3H27V4H26zM28,3H29V4H28zM34,3H35V4H34zM2,4H3V5H2zM4,4H5V5H4zM5,4H6V5H5zM6,4H7V5H6zM8,4H9V5H8zM10,4H11V5H10zM13,4H14V5H13zM14,4H15V5H14zM18,4H19V5H18zM21,4H22V5H21zM22,4H23V5H22zM23,4H24V5H23zM24,4H25V5H24zM26,4H27V5H26zM28,4H29V5H28zM30,4H31V5H30zM31,4H32V5H31zM32,4H33V5H32zM34,4H35V5H34zM2,5H3V6H2zM4,5H5V6H4zM5,5H6V6H5zM6,5H7V6H6zM8,5H9V6H8zM10,5H11V6H10zM13,5H14V6H13zM14,5H15V6H14zM15,5H16V6H15zM16,5H17V6H16zM19,5H20V6H19zM21,5H22V6H21zM24,5H25V6H24zM26,5H27V6H26zM28,5H29V6H28zM30,5H31V6H30zM31,5H32V6H31zM32,5H33V6H32zM34,5H35V6H34zM2,6H3V7H2zM4,6H5V7H4zM5,6H6V7H5zM6,6H7V7H6zM8,6H9V7H8zM10,6H11V7H10zM12,6H13V7H12zM14,6H15V7H14zM15,6H16V7H15zM18,6H19V7H18zM20,6H21V7H20zM21,6H22V7H21zM22,6H23V7H22zM23,6H24V7H23zM25,6H26V7H25zM28,6H29V7H28zM30,6H31V7H30zM31,6H32V7H31zM32,6H33V7H32zM34,6H35V7H34zM2,7H3V8H2zM8,7H9V8H8zM10,7H11V8H10zM11,7H12V8H11zM13,7H14V8H13zM14,7H15V8H14zM16,7H17V8H16zM17,7H18V8H17zM18,7H19V8H18zM19,7H20V8H19zM23,7H24V8H23zM24,7H25V8H24zM28,7H29V8H28zM34,7H35V8H34zM2,8H3V9H2zM3,8H4V9H3zM4,8H5V9H4zM5,8H6V9H5zM6,8H7V9H6zM7,8H8V9H7zM8,8H9V9H8zM10,8H11V9H10zM12,8H13V9H12zM14,8H15V9H14zM16,8H17V9H16zM18,8H19V9H18zM20,8H21V9H20zM22,8H23V9H22zM24,8H25V9H24zM26,8H27V9H26zM28,8H29V9H28zM29,8H30V9H29zM30,8H31V9H30zM31,8H32V9H31zM32,8H33V9H32zM33,8H34V9H33zM34,8H35V9H34zM10,9H11V10H10zM11,9H12V10H11zM13,9H14V10H13zM14,9H15V10H14zM16,9H17V10H16zM17,9H18V10H17zM22,9H23V10H22zM23,9H24V10H23zM24,9H25V10H24zM2,10H3V11H2zM4,10H5V11H4zM5,10H6V11H5zM6,10H7V11H6zM7,10H8V11H7zM8,10H9V11H8zM15,10H16V11H15zM19,10H20V11H19zM24,10H25V11H24zM25,10H26V11H25zM28,10H29V11H28zM29,10H30V11H29zM30,10H31V11H30zM31,10H32V11H31zM32,10H33V11H32zM4,11H5V12H4zM5,11H6V12H5zM9,11H10V12H9zM10,11H11V12H10zM11,11H12V12H11zM12,11H13V12H12zM14,11H15V12H14zM18,11H19V12H18zM19,11H20V12H19zM20,11H21V12H20zM21,11H22V12H21zM22,11H23V12H22zM23,11H24V12H23zM25,11H26V12H25zM28,11H29V12H28zM29,11H30V12H29zM31,11H32V12H31zM32,11H33V12H32zM34,11H35V12H34zM2,12H3V13H2zM3,12H4V13H3zM5,12H6V13H5zM7,12H8V13H7zM8,12H9V13H8zM11,12H12V13H11zM12,12H13V13H12zM13,12H14V13H13zM16,12H17V13H16zM17,12H18V13H17zM18,12H19V13H18zM22,12H23V13H22zM23,12H24V13H23zM30,12H31V13H30zM32,12H33V13H32zM33,12H34V13H33zM2,13H3V14H2zM3,13H4V14H3zM5,13H6V14H5zM7,13H8V14H7zM11,13H12V14H11zM12,13H13V14H12zM13,13H14V14H13zM14,13H15V14H14zM16,13H17V14H16zM20,13H21V14H20zM22,13H23V14H22zM23,13H24V14H23zM24,13H25V14H24zM25,13H26V14H25zM26,13H27V14H26zM28,13H29V14H28zM30,13H31V14H30zM31,13H32V14H31zM32,13H33V14H32zM34,13H35V14H34zM3,14H4V15H3zM4,14H5V15H4zM7,14H8V15H7zM8,14H9V15H8zM10,14H11V15H10zM11,14H12V15H11zM12,14H13V15H12zM14,14H15V15H14zM17,14H18V15H17zM19,14H20V15H19zM20,14H21V15H20zM22,14H23V15H22zM24,14H25V15H24zM26,14H27V15H26zM27,14H28V15H27zM29,14H30V15H29zM30,14H31V15H30zM31,14H32V15H31zM2,15H3V16H2zM7,15H8V16H7zM9,15H10V16H9zM12,15H13V16H12zM13,15H14V16H13zM14,15H15V16H14zM15,15H16V16H15zM18,15H19V16H18zM19,15H20V16H19zM20,15H21V16H20zM21,15H22V16H21zM22,15H23V16H22zM23,15H24V16H23zM25,15H26V16H25zM26,15H27V16H26zM28,15H29V16H28zM32,15H33V16H32zM33,15H34V16H33zM34,15H35V16H34zM3,16H4V17H3zM6,16H7V17H6zM7,16H8V17H7zM8,16H9V17H8zM9,16H10V17H9zM10,16H11V17H10zM13,16H14V17H13zM14,16H15V17H14zM16,16H17V17H16zM17,16H18V17H17zM18,16H19V17H18zM27,16H28V17H27zM28,16H29V17H28zM31,16H32V17H31zM32,16H33V17H32zM33,16H34V17H33zM2,17H3V18H2zM6,17H7V18H6zM7,17H8V18H7zM13,17H14V18H13zM16,17H17V18H16zM17,17H18V18H17zM18,17H19V18H18zM20,17H21V18H20zM23,17H24V18H23zM24,17H25V18H24zM25,17H26V18H25zM26,17H27V18H26zM27,17H28V18H27zM28,17H29V18H28zM30,17H31V18H30zM31,17H32V18H31zM32,17H33V18H32zM2,18H3V19H2zM4,18H5V19H4zM7,18H8V19H7zM8,18H9V19H8zM10,18H11V19H10zM14,18H15V19H14zM16,18H17V19H16zM17,18H18V19H17zM19,18H20V19H19zM21,18H22V19H21zM24,18H25V19H24zM27,18H28V19H27zM29,18H30V19H29zM30,18H31V19H30zM31,18H32V19H31zM34,18H35V19H34zM4,19H5V20H4zM6,19H7V20H6zM10,19H11V20H10zM12,19H13V20H12zM14,19H15V20H14zM15,19H16V20H15zM18,19H19V20H18zM20,19H21V20H20zM21,19H22V20H21zM22,19H23V20H22zM24,19H25V20H24zM25,19H26V20H25zM27,19H28V20H27zM28,19H29V20H28zM29,19H30V20H29zM31,19H32V20H31zM32,19H33V20H32zM33,19H34V20H33zM34,19H35V20H34zM3,20H4V21H3zM4,20H5V21H4zM8,20H9V21H8zM9,20H10V21H9zM10,20H11V21H10zM11,20H12V21H11zM13,20H14V21H13zM16,20H17V21H16zM17,20H18V21H17zM19,20H20V21H19zM20,20H21V21H20zM22,20H23V21H22zM23,20H24V21H23zM24,20H25V21H24zM26,20H27V21H26zM27,20H28V21H27zM28,20H29V21H28zM29,20H30V21H29zM30,20H31V21H30zM32,20H33V21H32zM33,20H34V21H33zM3,21H4V22H3zM4,21H5V22H4zM5,21H6V22H5zM6,21H7V22H6zM10,21H11V22H10zM11,21H12V22H11zM13,21H14V22H13zM18,21H19V22H18zM22,21H23V22H22zM23,21H24V22H23zM24,21H25V22H24zM25,21H26V22H25zM26,21H27V22H26zM27,21H28V22H27zM28,21H29V22H28zM29,21H30V22H29zM30,21H31V22H30zM31,21H32V22H31zM32,21H33V22H32zM2,22H3V23H2zM3,22H4V23H3zM4,22H5V23H4zM5,22H6V23H5zM6,22H7V23H6zM7,22H8V23H7zM8,22H9V23H8zM10,22H11V23H10zM11,22H12V23H11zM14,22H15V23H14zM16,22H17V23H16zM18,22H19V23H18zM19,22H20V23H19zM24,22H25V23H24zM27,22H28V23H27zM29,22H30V23H29zM30,22H31V23H30zM31,22H32V23H31zM33,22H34V23H33zM2,23H3V24H2zM3,23H4V24H3zM7,23H8V24H7zM9,23H10V24H9zM13,23H14V24H13zM18,23H19V24H18zM19,23H20V24H19zM20,23H21V24H20zM21,23H22V24H21zM22,23H23V24H22zM23,23H24V24H23zM25,23H26V24H25zM28,23H29V24H28zM29,23H30V24H29zM31,23H32V24H31zM32,23H33V24H32zM34,23H35V24H34zM2,24H3V25H2zM4,24H5V25H4zM6,24H7V25H6zM8,24H9V25H8zM11,24H12V25H11zM12,24H13V25H12zM16,24H17V25H16zM17,24H18V25H17zM18,24H19V25H18zM20,24H21V25H20zM23,24H24V25H23zM24,24H25V25H24zM29,24H30V25H29zM33,24H34V25H33zM2,25H3V26H2zM4,25H5V26H4zM5,25H6V26H5zM7,25H8V26H7zM12,25H13V26H12zM13,25H14V26H13zM15,25H16V26H15zM16,25H17V26H16zM18,25H19V26H18zM21,25H22V26H21zM22,25H23V26H22zM23,25H24V26H23zM30,25H31V26H30zM31,25H32V26H31zM32,25H33V26H32zM34,25H35V26H34zM2,26H3V27H2zM6,26H7V27H6zM8,26H9V27H8zM10,26H11V27H10zM11,26H12V27H11zM12,26H13V27H12zM13,26H14V27H13zM16,26H17V27H16zM17,26H18V27H17zM19,26H20V27H19zM21,26H22V27H21zM24,26H25V27H24zM26,26H27V27H26zM27,26H28V27H27zM28,26H29V27H28zM29,26H30V27H29zM30,26H31V27H30zM33,26H34V27H33zM34,26H35V27H34zM10,27H11V28H10zM21,27H22V28H21zM22,27H23V28H22zM23,27H24V28H23zM25,27H26V28H25zM26,27H27V28H26zM30,27H31V28H30zM32,27H33V28H32zM33,27H34V28H33zM34,27H35V28H34zM2,28H3V29H2zM3,28H4V29H3zM4,28H5V29H4zM5,28H6V29H5zM6,28H7V29H6zM7,28H8V29H7zM8,28H9V29H8zM12,28H13V29H12zM13,28H14V29H13zM14,28H15V29H14zM17,28H18V29H17zM23,28H24V29H23zM24,28H25V29H24zM25,28H26V29H25zM26,28H27V29H26zM28,28H29V29H28zM30,28H31V29H30zM32,28H33V29H32zM33,28H34V29H33zM2,29H3V30H2zM8,29H9V30H8zM10,29H11V30H10zM15,29H16V30H15zM17,29H18V30H17zM21,29H22V30H21zM22,29H23V30H22zM23,29H24V30H23zM24,29H25V30H24zM25,29H26V30H25zM26,29H27V30H26zM30,29H31V30H30zM31,29H32V30H31zM32,29H33V30H32zM33,29H34V30H33zM34,29H35V30H34zM2,30H3V31H2zM4,30H5V31H4zM5,30H6V31H5zM6,30H7V31H6zM8,30H9V31H8zM10,30H11V31H10zM11,30H12V31H11zM12,30H13V31H12zM15,30H16V31H15zM16,30H17V31H16zM19,30H20V31H19zM24,30H25V31H24zM26,30H27V31H26zM27,30H28V31H27zM28,30H29V31H28zM29,30H30V31H29zM30,30H31V31H30zM31,30H32V31H31zM33,30H34V31H33zM34,30H35V31H34zM2,31H3V32H2zM4,31H5V32H4zM5,31H6V32H5zM6,31H7V32H6zM8,31H9V32H8zM10,31H11V32H10zM11,31H12V32H11zM12,31H13V32H12zM13,31H14V32H13zM14,31H15V32H14zM16,31H17V32H16zM18,31H19V32H18zM21,31H22V32H21zM24,31H25V32H24zM25,31H26V32H25zM26,31H27V32H26zM27,31H28V32H27zM30,31H31V32H30zM31,31H32V32H31zM32,31H33V32H32zM33,31H34V32H33zM34,31H35V32H34zM2,32H3V33H2zM4,32H5V33H4zM5,32H6V33H5zM6,32H7V33H6zM8,32H9V33H8zM10,32H11V33H10zM12,32H13V33H12zM13,32H14V33H13zM14,32H15V33H14zM16,32H17V33H16zM17,32H18V33H17zM19,32H20V33H19zM20,32H21V33H20zM22,32H23V33H22zM23,32H24V33H23zM25,32H26V33H25zM26,32H27V33H26zM28,32H29V33H28zM29,32H30V33H29zM31,32H32V33H31zM32,32H33V33H32zM2,33H3V34H2zM8,33H9V34H8zM12,33H13V34H12zM14,33H15V34H14zM15,33H16V34H15zM21,33H22V34H21zM23,33H24V34H23zM24,33H25V34H24zM25,33H26V34H25zM27,33H28V34H27zM28,33H29V34H28zM30,33H31V34H30zM31,33H32V34H31zM32,33H33V34H32zM2,34H3V35H2zM3,34H4V35H3zM4,34H5V35H4zM5,34H6V35H5zM6,34H7V35H6zM7,34H8V35H7zM8,34H9V35H8zM10,34H11V35H10zM12,34H13V35H12zM15,34H16V35H15zM17,34H18V35H17zM19,34H20V35H19zM22,34H23V35H22zM24,34H25V35H24zM25,34H26V35H25zM26,34H27V35H26zM28,34H29V35H28zM29,34H30V35H29zM33,34H34V35H33z\" id=\"qr-path\" fill=\"#000000\" fill-opacity=\"1\" fill-rule=\"nonzero\" stroke=\"none\"/></svg>"};
+const $=id=>document.getElementById(id);
+let S={},timer=null,mode='solo',ri=0,R=null,tAll=0;
+const T=ER.text,RT=()=>R.text,tx=k=>{const r=RT();return (mode==='pair'&&r[k+'Pair']!=null)?r[k+'Pair']:(r[k]!=null?r[k]:(mode==='pair'&&T[k+'Pair']!=null?T[k+'Pair']:T[k]))};
+function setup(){clearInterval(timer);$('erBody').innerHTML=`<div class="ercover"><div style="font-size:54px">🗝️</div><h2>${T.title}</h2><p>${T.story}</p>
+ <div class="ermodes"><button id="erSolo"><span>👤 ON YOUR OWN</span><b>Solo</b><span>Find the clues, crack the locks and escape on your own.</span></button><button id="erPair"><span>👥 TWO PLAYERS</span><b>Pair</b><span>The Explorer has the rooms. The Guide has the clue book on a phone. Talk to escape!</span></button></div><p style="opacity:.8;font-size:14px">${T.rule}</p></div>`;
+ $('erSolo').onclick=()=>{mode='solo';begin()};$('erPair').onclick=pairSetup}
+function pairSetup(){$('erBody').innerHTML=`<div class="ercover"><div style="font-size:44px">📱</div><h2>Guide, scan this</h2><p>The <b>Guide</b> scans the code to open the clue book on their phone. The <b>Explorer</b> keeps this screen. Don’t show each other your screens. Talk!</p><div class="erqr">${ER.qr}</div><p style="font-size:13px;opacity:.75">No phone? Open this page on another device and add <b>#erguide</b> to the end of the address.</p><div class="actions"><button class="btn gold" id="erGo">The Guide is ready ▶</button></div></div>`;$('erGo').onclick=()=>{mode='pair';begin()}}
+function begin(){ri=0;tAll=0;S.hintsAll=0;enter()}
+function enter(){clearInterval(timer);R=ER.rooms[ri];const n=ER.rooms.length;
+ $('erBody').innerHTML=`<div class="ercover">${n>1?`<span class="esrole" style="background:#ffedd5;color:#9a3412;display:inline-block;font-size:12px;font-weight:800;letter-spacing:2px;padding:4px 10px;border-radius:999px">ROOM ${ri+1} OF ${n}</span>`:''}<div style="display:flex;gap:8px;justify-content:center;margin:14px 0">${ER.rooms.map((r,i)=>`<span style="width:30%;max-width:140px;aspect-ratio:3/2;border-radius:10px;background:url(images/${r.img}.webp) center/cover;border:3px solid ${i<ri?'#22c55e':i===ri?'#ffd54a':'rgba(255,255,255,.25)'};${i>ri?'filter:brightness(.35)':''}"></span>`).join('')}</div><h2>${R.name}</h2><p>${tx('intro')}</p><div class="actions"><button class="btn gold" id="erIn">Go in ▶</button></div></div>`;
+ $('erIn').onclick=start;scrollTo(0,0)}
+function start(){const hl=S.hintsAll||0;S={f:{},bag:[],sel:null,hints:0,hintsAll:hl,t:R.mins*60,t0:Date.now(),pen:0,done:false};
+ $('erBody').innerHTML=`<div class="ertop"><span class="ertimer" id="erT">${R.mins}:00</span><button class="btn glass" id="erHint">💡 Hint (−1:00)</button><button class="btn glass" id="erLog">📜 Messages</button><button class="btn glass" id="erQuit">↺ Restart</button>${ER.rooms.length>1?`<span style="font-weight:800;opacity:.8">Room ${ri+1}/${ER.rooms.length} · ${R.name}</span>`:''}<button class="btn glass fs" id="erFs">⛶ Full screen</button></div>
+ <div class="ermain"><div><div id="erStep"></div><div class="erroom${R.dark?' dark':''}" id="erR"><img src="images/${R.img}.webp" alt="${R.alt}"></div><div id="erMsg" aria-live="polite"></div></div>
+ <aside class="erside"><div class="erbag"><span>🎒 BACKPACK</span><span id="erBag" style="display:flex;gap:8px;flex-wrap:wrap"></span><small id="erSelTip"></small></div><h3>${R.name}</h3><p>${mode==='pair'?T.pairHow:T.soloHow}</p><ul>${T.how.map(x=>`<li>${x}</li>`).join('')}</ul><div id="erHintBox"></div></aside></div>`;
+ $('erR').onclick=tap;$('erHint').onclick=hint;$('erLog').onclick=()=>{const L=(S.log||[]).slice(-15).reverse();card('paper','<h4>📜 Messages</h4>'+(L.length?L.map(x=>'<p>'+x+'</p>').join('<hr style="border:0;border-top:1px solid #e5d3a8">'):'<p>No messages yet.</p>'))};$('erQuit').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();setup()};$('erFs').onclick=()=>{const e=$('er');if(document.fullscreenElement)document.exitFullscreen();else if(e.requestFullscreen)e.requestFullscreen().catch(()=>{});else if(e.webkitRequestFullscreen)e.webkitRequestFullscreen()};
+ timer=setInterval(()=>{const left=Math.max(0,S.t-S.pen-Math.floor((Date.now()-S.t0)/1000));$('erT').textContent=`${Math.floor(left/60)}:${String(left%60).padStart(2,'0')}`;$('erT').classList.toggle('low',left<120);if(!left&&!S.over){S.over=1;say(T.timeup)}step()},500);
+ const st=tx('start');if(st)setTimeout(()=>say(st),400)}
+function say(t){const r=$('erMsg')||$('erR');if(!r||!t)return;r.querySelectorAll('.ermsg').forEach(x=>x.remove());(S.log=S.log||[]).push(t);const d=document.createElement('div');d.className='ermsg';d.innerHTML=t+'<button class="ermok" type="button">OK</button>';d.onclick=e=>{e.stopPropagation();if(e.target.closest('.ermok'))d.remove()};r.appendChild(d);setTimeout(step,30)}function step(){const el=$('erStep');if(!el)return;if(mode!=='pair'||!R.steps){el.innerHTML='';return}const i=R.steps.findIndex(s=>s.f==='__done'?!S.done:!S.f[s.f]);if(i<0){el.innerHTML='';return}const s=R.steps[i];if(el.dataset.i==String(i))return;el.dataset.i=i;el.innerHTML=`<div class="erstep"><div class="erstepn">STEP ${i+1} OF ${R.steps.length}</div><div class="erstept">${s.t}</div><div>${s.d}</div><div class="ersay">💬 Try saying: ${s.s}</div></div>`}
+const ico=i=>(ER.icons&&ER.icons[i])||i;
+function bag(){$('erBag').innerHTML=S.bag.map(i=>`<button data-i="${i}" class="${S.sel===i?'on':''}" title="${ER.items[i]||''}"><span class="ic">${ico(i)}</span><small>${ER.items[i]||''}</small></button>`).join('');$('erSelTip').textContent=S.sel?`${ER.items[S.sel]||S.sel} selected: tap where to use it, or tap another item to combine them.`:(S.bag.length?'Tap an item to select it, then tap where to use it.':'');
+ $('erBag').querySelectorAll('button').forEach(b=>b.onclick=()=>{const i=b.dataset.i;
+  if(S.sel&&S.sel!==i){const a=S.sel,cb=(R.combine||[]).find(c=>(c.a===a&&c.b===i)||(c.a===i&&c.b===a));S.sel=null;$('erR').classList.remove('sel');
+   if(cb){S.bag=S.bag.filter(x=>x!==a&&x!==i);S.bag.push(cb.give);if(cb.set)S.f[cb.set]=true;bag();say(tx(cb.say))}else{bag();say(T.cantCombine)}return}if(R.read&&R.read[i]){S.sel=null;$('erR').classList.remove('sel');bag();card('paper',tx(R.read[i]));return}S.sel=S.sel===i?null:i;$('erR').classList.toggle('sel',!!S.sel);bag()})}
+function pop(o,e){const p=document.createElement('span');p.className='erpop';p.innerHTML=ico(e);p.style.left=o.x+'%';p.style.top=o.y+'%';$('erR').appendChild(p);setTimeout(()=>p.remove(),1300)}
+function shake(){const r=$('erR');r.classList.remove('shake');void r.offsetWidth;r.classList.add('shake')}
+function anim(a,o){const r=$('erR');if(!a)return;
+ if(a.edit&&ER.edits.includes(a.edit)){const d=document.createElement('div');d.className='eredit';d.style.backgroundImage=`url(images/${a.edit}.webp)`;const[x0,y0,x1,y1]=a.mask,cx=(x0+x1)/2,cy=(y0+y1)/2,m=`radial-gradient(ellipse ${x1-x0+8}% ${y1-y0+8}% at ${cx}% ${cy}%,#000 60%,transparent 72%)`;d.style.webkitMaskImage=m;d.style.maskImage=m;r.appendChild(d);requestAnimationFrame(()=>requestAnimationFrame(()=>d.classList.add('on')));return}
+ if(a.edit&&a.alt)return anim(a.alt,o);
+ if(a.t==='glow'){const g=document.createElement('div');g.className='erglow';g.style.left=o.x+'%';g.style.top=o.y+'%';r.appendChild(g);requestAnimationFrame(()=>requestAnimationFrame(()=>g.classList.add('on')));return}
+ if(a.t==='spot'){const g=document.createElement('div');g.className='erspot';g.style.left=o.x+'%';g.style.top=(o.y+8)+'%';r.appendChild(g);setTimeout(()=>g.remove(),1700);return}
+ if(a.t==='fly'){const p=document.createElement('span');p.className='erpop';p.style.animation='erfly 1.8s ease-in forwards';p.textContent=a.e;p.style.left=o.x+'%';p.style.top=o.y+'%';r.appendChild(p);setTimeout(()=>p.remove(),1900);return}
+ if(a.t==='shake'){shake();return}
+ const[x0,y0,x1,y1]=a.box,w=x1-x0,h=y1-y0,bg=`background-image:url(images/${R.img}.webp);background-size:${10000/w}% ${10000/h}%;background-position:${x0/(100-w)*100}% ${y0/(100-h)*100}%`,pos=`left:${x0}%;top:${y0}%;width:${w}%;height:${h}%`,hole=a.hole||'blur';
+ r.insertAdjacentHTML('beforeend',`<div class="erhole ${hole}" style="${pos};${hole==='blur'?bg:''}"></div><div class="erpiece" style="${pos};${bg}"></div>`);
+ const p=r.lastElementChild,M={swingL:['left center','rotateY(-78deg)'],swingR:['right center','rotateY(78deg)'],lid:['center top','rotateX(75deg)'],slide:['center','translateY(18%) scale(1.18)'],lift:['center bottom','translateY(-40%) rotate(-7deg)'],shiftL:['center','translateX(-45%)'],shiftR:['center','translateX(45%)'],curl:['left bottom','rotateY(-62deg) rotateZ(-4deg)'],jump:['center bottom','translate(-60%,-30%) rotate(-12deg) scale(.9)']}[a.t];
+ p.style.transformOrigin=M[0];requestAnimationFrame(()=>requestAnimationFrame(()=>p.style.transform=M[1]));if(a.back)setTimeout(()=>{p.style.transform='none';setTimeout(()=>{p.previousElementSibling&&p.previousElementSibling.remove();p.remove()},1150)},a.back)}
+function close(){document.querySelectorAll('.erclose').forEach(x=>x.remove())}
+function card(cls,html,after){close();const d=document.createElement('div');d.className='erclose';d.innerHTML=`<div class="ercard ${cls}"><button class="x" aria-label="Close">✕</button>${html}</div>`;(document.fullscreenElement||document.body).appendChild(d);d.onclick=e=>{if(e.target===d||e.target.classList.contains('x'))close()};if(after)after(d.querySelector('.ercard'));return d}
+function digitLock(title,code,ok,L){const n=code.length;card('metal',`<h4>${title}</h4>${L&&L.q?`<p class="q2">${tx(L.q)}</p>`:''}<div class="erwheels">${Array.from({length:n},(_,i)=>`<div class="erwheel"><button data-i="${i}" data-d="1">▲</button><b id="erw${i}">0</b><button data-i="${i}" data-d="-1">▼</button></div>`).join('')}</div><button class="go">Try the code</button><div class="wrong"></div>`,c=>{const v=Array(n).fill(0);
+  c.querySelectorAll('.erwheel button').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;v[i]=(v[i]+ +b.dataset.d+10)%10;c.querySelector('#erw'+i).textContent=v[i]});
+  c.querySelector('.go').onclick=()=>{if(v.join('')===code){close();ok()}else{c.classList.remove('shake');void c.offsetWidth;c.classList.add('shake');c.querySelector('.wrong').textContent=T.wrongCode}}})}
+function wordLock(title,word,ok,L){const n=word.length;card('metal',`<h4>${title}</h4>${L&&L.q?`<p class="q2">${tx(L.q)}</p>`:''}<p style="margin:0;font-weight:700">${T.wordLock.replace('{n}',n)}</p><div class="erletters">${Array.from({length:n},(_,i)=>`<input maxlength="1" data-i="${i}" autocomplete="off" autocapitalize="characters" aria-label="Letter ${i+1}">`).join('')}</div><button class="go">Open it</button><div class="wrong"></div>`,c=>{const ins=[...c.querySelectorAll('input')];ins[0].focus();
+  ins.forEach((x,i)=>{x.oninput=()=>{x.value=x.value.replace(/[^a-z]/gi,'').slice(-1);if(x.value&&ins[i+1])ins[i+1].focus()};x.onkeydown=e=>{if(e.key==='Backspace'&&!x.value&&ins[i-1])ins[i-1].focus();if(e.key==='Enter')c.querySelector('.go').click()}});
+  c.querySelector('.go').onclick=()=>{if(ins.map(x=>x.value).join('').toUpperCase()===word){close();ok()}else{c.classList.remove('shake');void c.offsetWidth;c.classList.add('shake');c.querySelector('.wrong').textContent=T.wrongWord}}})}
+function obj(x,y){const r=$('erR').getBoundingClientRect();let best=null,bd=1e9;R.objects.forEach(o=>{const d=Math.hypot((o.x-x)*r.width,(o.y-y)*r.height)/100;if(d<bd){bd=d;best=o}});return best&&bd<r.width*(best.r/100+.03)?best:null}
+function tap(e){if(S.done)return;const r=$('erR').getBoundingClientRect(),x=(e.clientX-r.left)/r.width*100,y=(e.clientY-r.top)/r.height*100,o=obj(x,y);
+ if(S.sel){const it=S.sel;S.sel=null;$('erR').classList.remove('sel');bag();if(!o){say(T.nothingThere);return}run(o,it);return}
+ if(!o){say(R.dark&&!S.f.lit?T.tooDark:T.nothingThere);return}
+ if(R.dark&&!S.f.lit&&!(R.darkOk||[]).includes(o.id)){say(T.tooDark);return}
+ run(o,null)}
+const ok=(c)=>(c.if||[]).every(f=>S.f[f])&&!(c.not||[]).some(f=>S.f[f]);
+function run(o,it){const rules=(R.rules[o.id]||[]).filter(c=>(c.use||null)===it&&ok(c));
+ if(!rules.length){if(it){say(T.cantUse);shake()}else say(tx('look_'+o.id)||T.nothingSpecial);return}
+ const c=rules[0];if(c.talk){talk(c.talk,()=>act(o,c));return}if(c.lock){const fn={digit:digitLock,word:wordLock,seq:seqLock}[c.lock.t];fn(tx(c.lock.title),c.lock.code,()=>act(o,c),c.lock)}else act(o,c)}
+function talk(k,ok){const d=tx(k);if(typeof d==='string'){card('paper',d+`<div class="actions" style="margin-top:14px"><button class="go">${T.talkDone||'Done ✓'}</button></div>`,c=>{c.querySelector('.go').onclick=()=>{close();ok()}});return}card('erchat',`<div class="erwho"><i></i>${d.who}</div><div class="erq">${d.q}</div><div class="eropts">${d.opts.map((x,i)=>`<button data-i="${i}">${x.t}</button>`).join('')}</div><div class="err"></div>`,c=>{
+  c.querySelectorAll('.eropts button').forEach(b=>b.onclick=()=>{const x=d.opts[+b.dataset.i];if(x.ok){close();ok()}else{b.classList.add('no');c.querySelector('.err').innerHTML=x.r||T.tryAgain}})})}
+function seqLock(title,code,ok,L){const items=tx(L.items),pick=[];card('metal',`<h4>${title}</h4>${L.q?`<p class="q2">${tx(L.q)}</p>`:''}<div class="erseq">${items.map((x,i)=>`<button data-i="${i}"><b></b>${x}</button>`).join('')}</div><button class="go">Check the order</button><div class="wrong"></div>`,c=>{
+  const bs=[...c.querySelectorAll('.erseq button')],draw=()=>bs.forEach((b,i)=>{const k=pick.indexOf(i);b.classList.toggle('on',k>=0);b.querySelector('b').textContent=k>=0?k+1:''});
+  bs.forEach((b,i)=>b.onclick=()=>{const k=pick.indexOf(i);if(k>=0)pick.splice(k);else pick.push(i);draw()});
+  c.querySelector('.go').onclick=()=>{if(pick.join('')===code){close();ok()}else{c.classList.remove('shake');void c.offsetWidth;c.classList.add('shake');c.querySelector('.wrong').textContent=pick.length<items.length?T.seqShort:T.wrongOrder;pick.length=0;draw()}}})}
+function act(o,c){if(c.set)S.f[c.set]=true;if(c.take){S.bag=S.bag.filter(i=>i!==c.take);bag()}
+ if(c.light){S.f.lit=true;$('erR').classList.remove('dark')}
+ anim(c.anim,o);const d=c.anim?900:0;
+ setTimeout(()=>{if(c.give){S.bag.push(c.give);pop(o,c.give);bag()}if(c.say)say(tx(c.say));if(c.give&&!S.tipC&&T.combineTip&&(R.combine||[]).some(k=>S.bag.includes(k.a)&&S.bag.includes(k.b))){S.tipC=1;setTimeout(()=>say(T.combineTip),2600)}if(c.card)card('paper',tx(c.card));if(c.exit){S.done=true;setTimeout(exit,700)}},d)}
+function hint(){const h=(mode==='pair'&&R.hintsPair)?R.hintsPair:R.hints,cur=h.find(x=>!S.f[x[0]]);S.hints++;S.hintsAll++;S.pen+=60;$('erHintBox').innerHTML=`<div class="hint">💡 ${cur?cur[1]:h[h.length-1][1]}<br><small style="font-weight:600">−1:00 on the clock</small></div>`;const t=$('erT');t.classList.add('low');setTimeout(()=>t.classList.remove('low'),900)}
+function exit(){clearInterval(timer);tAll+=Math.floor((Date.now()-S.t0)/1000)+S.pen;
+ if(ri<ER.rooms.length-1){$('erR').insertAdjacentHTML('afterend',`<div class="ercover" style="margin-top:12px"><div style="font-size:46px">🚪✨</div><h2>${tx('out')}</h2><div class="actions"><button class="btn gold" id="erNext">Next room ▶</button></div></div>`);if(window.confetti)confetti(90);$('erNext').onclick=()=>{ri++;enter()};setTimeout(()=>document.querySelector('#erBody .ercover').scrollIntoView({behavior:'smooth',block:'nearest'}),300);return}
+ const m=Math.floor(tAll/60),s=tAll%60,lim=ER.rooms.reduce((a,r)=>a+r.mins,0),stars=Math.max(1,3-(tAll>lim*60?1:0)-(S.hintsAll>2?1:0));
+ $('erR').insertAdjacentHTML('afterend',`<div class="ercover" style="margin-top:12px"><div style="font-size:50px">${'⭐'.repeat(stars)}</div><h2>${T.win}</h2><p>Total time: <b>${m}:${String(s).padStart(2,'0')}</b> (hint minutes included) · Hints used: <b>${S.hintsAll}</b></p><p>${T.winText}</p>${T.finish?`<div class="erfin"><small>FINISH WORD · show your teacher</small><b>${T.finish}</b></div>`:''}<div class="actions"><button class="btn gold" id="erAgain">Play again ↺</button></div></div>`);
+ if(window.confetti)confetti(200);$('erAgain').onclick=setup;setTimeout(()=>document.querySelector('#erBody .ercover').scrollIntoView({behavior:'smooth',block:'nearest'}),300)}
+function guide(){go('er');$('erBody').innerHTML=`<div class="erguide"><div class="ercover" style="padding:18px"><div style="font-size:40px">📖</div><h2>The Guide’s clue book</h2><p>${T.guideIntro}</p></div>${T.guide}</div>`}
+document.querySelector('[data-go="er"]').addEventListener('click',setup);
+if(location.hash==='#erguide')setTimeout(guide,50);
+}
+</script>
+<p id="emjk-credit" style="text-align:center;font-size:11px;opacity:.55;margin:18px 0 8px">Emoji graphics: Twemoji, CC-BY 4.0</p>
+<script id="emjk">(function(){var M={"\ud83d\udd0d": "1f50d", "\ud83d\udcac": "1f4ac", "\ud83c\udf34": "1f334", "\ud83d\udd0e": "1f50e", "\ud83d\udddd\ufe0f": "1f5dd", "\ud83d\udddd": "1f5dd", "\ud83d\udd25": "1f525", "\u2b50": "2b50", "\u23f1\ufe0f": "23f1", "\u23f1": "23f1", "\ud83d\udca1": "1f4a1", "\ud83c\udfc6": "1f3c6", "\ud83e\udd14": "1f914", "\ud83c\udf89": "1f389", "\ud83d\ude35": "1f635", "\ud83d\udd0b": "1f50b", "\ud83d\udcdd": "1f4dd", "\ud83d\uddd2\ufe0f": "1f5d2", "\ud83d\uddd2": "1f5d2", "\ud83d\uddfa\ufe0f": "1f5fa", "\ud83d\uddfa": "1f5fa", "\ud83c\udfe8": "1f3e8", "\ud83d\udcd6": "1f4d6", "\ud83d\udc8c": "1f48c", "\u23f0": "23f0", "\ud83d\udc64": "1f464", "\ud83d\udc65": "1f465", "\ud83d\udcf1": "1f4f1", "\ud83d\udcdc": "1f4dc", "\ud83c\udf92": "1f392", "\ud83d\udeaa": "1f6aa", "\u2728": "2728"},K=[],k;for(k in M)if(M.hasOwnProperty(k))K.push(k);K.sort(function(a,b){return b.length-a.length});
+var R=new RegExp(K.map(function(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}).join('|'),'g'),SKIP=/^(SCRIPT|STYLE|TEXTAREA|INPUT|OPTION|TITLE|svg|text|tspan)$/i;
+function fix(n){var p=n.parentNode;if(!p||SKIP.test(p.nodeName)||p.namespaceURI==='http://www.w3.org/2000/svg')return;var s=n.nodeValue;R.lastIndex=0;if(!R.test(s))return;R.lastIndex=0;var f=document.createDocumentFragment(),i=0,m;
+while((m=R.exec(s))){if(m.index>i)f.appendChild(document.createTextNode(s.slice(i,m.index)));var im=document.createElement('img');im.className='emj';im.alt=m[0];im.draggable=false;im.setAttribute('aria-hidden','true');im.onerror=function(){var t=document.createTextNode(this.alt);if(this.parentNode)this.parentNode.replaceChild(t,this)};im.src='images/'+M[m[0]]+'.svg';f.appendChild(im);i=m.index+m[0].length}
+if(i<s.length)f.appendChild(document.createTextNode(s.slice(i)));p.replaceChild(f,n)}
+function walk(r){if(!r)return;if(r.nodeType===3){fix(r);return}if(r.nodeType!==1||SKIP.test(r.nodeName))return;var w=document.createTreeWalker(r,4,null,false),L=[],n;while((n=w.nextNode()))L.push(n);for(var j=0;j<L.length;j++)fix(L[j])}
+function go(){walk(document.body);if(window.MutationObserver)new MutationObserver(function(ms){for(var a=0;a<ms.length;a++){var x=ms[a];if(x.type==='characterData')walk(x.target);else for(var b=0;b<x.addedNodes.length;b++)walk(x.addedNodes[b])}}).observe(document.body,{childList:true,subtree:true,characterData:true})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();</script>
+</body>
+</html>
